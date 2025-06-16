@@ -1,0 +1,41 @@
+image: node:18.20.0
+
+stages:
+  - build
+  - test
+  - deploy
+
+cache:
+  key: ${CI_COMMIT_REF_SLUG}
+  paths:
+    - node_modules/
+    - .cache/
+
+npm:install:
+  stage: build
+  script:
+    - npm install
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: $CI_MERGE_REQUEST_ID
+
+test:gatsby:
+  stage: test
+  needs: ["npm:install"]
+  script:
+    - ./node_modules/.bin/gatsby info
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: $CI_MERGE_REQUEST_ID
+
+pages:
+  stage: deploy
+  needs:
+    - npm:install
+  script:
+    - ./node_modules/.bin/gatsby build --prefix-paths
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
