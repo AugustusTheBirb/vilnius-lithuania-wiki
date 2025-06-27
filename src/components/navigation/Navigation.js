@@ -4,7 +4,6 @@ import { Link } from "gatsby"
 import { useState } from "react";
 import logo from "../../images/juodas.svg"
 
-
 function Navigation() {
     
     const [activeDropdown, setActiveDropdown] = useState(null);
@@ -17,7 +16,8 @@ function Navigation() {
     }}
     
     return (
-        <nav className="sticky bg-igem-blue flex justify-between h-16 items-center pr-8 w-screen">
+      
+        <nav className="sticky top-0 bg-igem-blue flex justify-between h-16 items-center pr-8 drop-shadow-xl">
             <Link to="/" className="flex align-center">
                 <img src={logo} alt="igem logo" className="h-16 w-16" />
             </Link>
