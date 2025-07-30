@@ -2,7 +2,11 @@ import React from "react";
 import { navigationData } from "./navigationData.js"
 import { Link } from "gatsby"
 import { useState } from "react";
-import logo from "../../images/juodas.svg"
+import {
+  header_1_wave,
+  header_waves,
+  ixpose
+} from "../../static/images";
 
 
 function Navigation() {
@@ -17,9 +21,10 @@ function Navigation() {
     }}
     
     return (
-        <nav className="sticky bg-igem-blue flex justify-between h-16 items-center pr-8 w-screen">
+      
+        <nav className="sticky top-0 bg-igem-blue flex justify-between h-16 items-center pr-8 drop-shadow-xl">
             <Link to="/" className="flex align-center">
-                <img src={logo} alt="igem logo" className="h-16 w-16" />
+                <img src={ixpose} alt="igem logo" className="h-16 w-16" />
             </Link>
             <ul className="flex justify-around gap-8">
           {navigationData.map((item, index) => (
