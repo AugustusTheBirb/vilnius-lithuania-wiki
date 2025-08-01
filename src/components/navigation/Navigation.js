@@ -8,6 +8,9 @@ import { navigate } from "gatsby";
 function Navigation() {
   const [activeDropdown, setActiveDropdown] = useState(null);
   const [hovered, setHovered] = useState(null);
+  
+  const delay = (ms) => new Promise(resolve => setTimeout(resolve, ms));
+
   const toggleDropdown = (index) => {
     if (activeDropdown === index) {
       setActiveDropdown(null);
@@ -15,6 +18,8 @@ function Navigation() {
       setActiveDropdown(index);
     }
   };
+
+
 
   const calculateOffset = (items) => {
     let totalLength = 0;
@@ -43,13 +48,31 @@ function Navigation() {
           className="mt-2 h-20 object-cover z-30"
         />
         <ul className="flex z-30 gap-5">
+          
           {navigationData.map((item, index) => (
             <div key={index} className="flex">
-              {activeDropdown === index && (
+              <li
+                className={`${
+                  activeDropdown === index ? "underline" : "font-bold"
+                } text-2xl text-igem-white z-50`}
+              >
+                <button
+                  className={`${
+                    activeDropdown === index
+                      ? "underline font-bold"
+                      : "font-bold"
+                  } z-50 relative p-2 rounded-2xl`}
+                  onClick={() => toggleDropdown(index)}
+                >
+                  {item.category}
+                </button>
+              </li>
+
+              {(
                 <svg
                   preserveAspectRatio="xMidYMid slice"
                   viewBox="0 0 1280 448.83"
-                  className="absolute top-0 left-0 w-full h-100 object-cover z-29 max-w-full"
+                  className={` ${activeDropdown === index ? "z-40" : "z-30"} absolute top-0 left-0 w-full h-100 object-cover z-29 max-w-full`}
                 >
                   <path
                     id="curve"
@@ -111,23 +134,6 @@ function Navigation() {
                   </text>
                 </svg>
               )}
-
-              <li
-                className={`${
-                  activeDropdown === index ? "underline" : "font-bold"
-                } text-2xl text-igem-white z-30`}
-              >
-                <button
-                  className={`${
-                    activeDropdown === index
-                      ? "underline font-bold"
-                      : "font-bold"
-                  } z-30 relative p-2 rounded-2xl`}
-                  onClick={() => toggleDropdown(index)}
-                >
-                  {item.category}
-                </button>
-              </li>
             </div>
           ))}
         </ul>
