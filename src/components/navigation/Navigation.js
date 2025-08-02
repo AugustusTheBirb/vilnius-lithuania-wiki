@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-import { Link } from "gatsby";
 import { motion, AnimatePresence } from "framer-motion";
 import { navigationData } from "./navigationData.js";
 import { header_1_wave, header_waves, ixpose } from "../../static/images.js";
@@ -9,8 +8,6 @@ function Navigation() {
   const [activeDropdown, setActiveDropdown] = useState(null);
   const [hovered, setHovered] = useState(null);
   
-  const delay = (ms) => new Promise(resolve => setTimeout(resolve, ms));
-
   const toggleDropdown = (index) => {
     if (activeDropdown === index) {
       setActiveDropdown(null);
@@ -29,14 +26,6 @@ function Navigation() {
       totalLength += element.label.length + 1; // label + spacing
     });
     return `${center - (totalLength * character_weight) / 2}%`;
-  };
-
-  const sumNames = (items) => {
-    let total = "";
-    items.forEach((element) => {
-      total += element.label + "   ";
-    });
-    return total;
   };
 
   return (
