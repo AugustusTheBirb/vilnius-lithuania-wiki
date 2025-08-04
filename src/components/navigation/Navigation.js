@@ -29,7 +29,8 @@ function Navigation() {
   };
 
   return (
-    <nav className="relative w-full h-20">
+    
+    <nav id="top" className="relative w-full h-20">
       <div className="p-10 pt-5 w-full flex justify-between z-30">
         <img
           src={ixpose}
