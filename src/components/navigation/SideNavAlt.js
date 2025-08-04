@@ -55,15 +55,15 @@ export function SideNav({ className }) {
   return (
     
 
-    <div ref={containerRef} className={`relative ${className || ""}`}>
+    <div ref={containerRef} className={`relative col-start-1 col-end-3 w-full flex justify-center`}>
       
       
       <div
         className={`
-          ml-16 sticky top-24 z-40 h-auto max-h-[calc(100vh-120px)] overflow-y-auto
+          px-2 sticky top-24 z-40 h-auto max-h-[calc(100vh-120px)] overflow-y-auto
         `}
       >
-        <div className="px-4">
+        
           <nav>
             <ul className="space-y-1">
               {sections.map((section) => (
@@ -80,16 +80,18 @@ export function SideNav({ className }) {
                         px-3 py-2 rounded-md flex items-center
                         ${
                           currentSection === section.to
-                            ? "font-semibold text-igem-dred"
+                            ? "font-semibold text-igem-dred hover:bg-gray-100"
                             : "text-igem-black hover:text-gray-900 hover:bg-gray-100"
                         }
                       `}
                     >
 
                       <svg
-                        className={`h-4`}
+                        className={`h-4 transition-all duration-300 ${
+                          currentSection === section.to ? "translate-x-6 opacity-100" : "opacity-0"
+                        }`}
                         viewBox="0 0 14 10"
-                        fill="#003049"
+                        fill={currentSection === section.to ? "var(--color-igem-dred)" : "var(--color-igem-dblue)"}
                         xmlns="http://www.w3.org/2000/svg"
                       >
                         <path d="M8 0 10 0 14 5 10 10 8 10 12 5 8 0" />
@@ -98,10 +100,10 @@ export function SideNav({ className }) {
                       </svg>
 
                       <svg
-                        className={`mr-2 h-4 transition-transform duration-300 ${
+                        className={`mr-2 h-4 transition-all duration-300 ${
                           currentSection === section.to ? "translate-x-5" : ""
                         }`}
-                        fill="#003049"
+                        fill={currentSection === section.to ? "var(--color-igem-dred)" : "var(--color-igem-dblue)"}
                         viewBox="0 0 10 10"
                         xmlns="http://www.w3.org/2000/svg"
                       >
@@ -111,7 +113,7 @@ export function SideNav({ className }) {
                       <span
                         className={`${
                           currentSection === section.to ? "translate-x-4" : ""
-                        } transition-transform text-lg leading-relaxed`}
+                        } transition-transform text-xl leading-relaxed`}
                       >
                         {section.name}
                       </span>
@@ -121,7 +123,7 @@ export function SideNav({ className }) {
               ))}
             </ul>
           </nav>
-        </div>
+        
       </div>
     </div>
   );
