@@ -13,7 +13,7 @@ module.exports = {
     {
       resolve: 'gatsby-plugin-manifest',
       options: {
-        "icon": "src/static/favicon.svg"
+        "icon": "src/static/tick.svg"
       }
     },
   ],
