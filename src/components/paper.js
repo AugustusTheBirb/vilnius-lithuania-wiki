@@ -1,6 +1,6 @@
 import React from "react";
+import SideNav from "./navigation/SideNav"
 
-import SideNav from "../components/navigation/SideNavAlt"
 function Paper({ children }) {
     return (
       <>

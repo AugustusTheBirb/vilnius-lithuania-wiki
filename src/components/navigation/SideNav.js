@@ -1,15 +1,13 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useState, useRef } from "react";
 import { Link as ScrollLink } from "react-scroll";
 
 export function SideNav({ className }) {
   const [sections, setSections] = useState([]);
   const [currentSection, setCurrentSection] = useState("");
-  const [sidebarPosition, setSidebarPosition] = useState("static");
-  const [sidebarTop, setSidebarTop] = useState(0);
 
-  const sidebarRef = useRef(null);
+  const containerRef = useRef(null);
 
-  // Discover sections on mount
+
   useEffect(() => {
     const sectionElements = document.querySelectorAll("h2[id]");
     const sectionLinks = Array.from(sectionElements).map((section) => ({
@@ -19,63 +17,30 @@ export function SideNav({ className }) {
     setSections(sectionLinks);
   }, []);
 
-  // Handle scroll for sticky behavior and current section tracking
+
   useEffect(() => {
     const handleScroll = () => {
-      if (!sidebarRef.current) return;
+      if (sections.length === 0) return;
 
-      const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-      const sidebarHeight = sidebarRef.current.offsetHeight;
-      const footerElement = document.querySelector(".footer");
+      const sectionElements = sections.map((section) =>
+        document.getElementById(section.to)
+      );
 
-      const heightoffset = 200;
+      const sectionsAbove = sectionElements.filter((section) => {
+        if (!section) return false;
+        const rect = section.getBoundingClientRect();
+        return rect.top <= 150;
+      });
 
-      // Calculate positions
-      const headerElement =
-        document.querySelector("header") || document.querySelector(".header");
-      const stickyThreshold = headerElement ? headerElement.offsetHeight : 200;
-      const footerTop = footerElement
-        ? footerElement.getBoundingClientRect().top + scrollTop
-        : document.documentElement.scrollHeight;
-      const maxStickyPosition = footerTop - sidebarHeight - 20; // Stop 20px before footer
+      const current =
+        sectionsAbove.length > 0
+          ? sectionsAbove[sectionsAbove.length - 1]?.id || ""
+          : sections[0]?.to || "";
 
-      // Determine sidebar positioning
-      if (scrollTop < stickyThreshold + heightoffset) {
-        // Not scrolled enough - static positioning
-        setSidebarPosition("static");
-        setSidebarTop(0);
-      } else if (scrollTop + stickyThreshold <= maxStickyPosition) {
-        // In sticky zone
-        setSidebarPosition("fixed");
-        setSidebarTop(stickyThreshold - heightoffset);
-      } else {
-        // Near footer - absolute positioning to stop before footer
-        setSidebarPosition("absolute");
-        setSidebarTop(maxStickyPosition);
-      }
-
-      // Track current section
-      if (sections.length > 0) {
-        const sectionElements = sections.map((section) =>
-          document.getElementById(section.to)
-        );
-
-        const sectionsAbove = sectionElements.filter((section) => {
-          if (!section) return false;
-          const sectionRect = section.getBoundingClientRect();
-          return sectionRect.top <= 150; // Slightly lower threshold for better UX
-        });
-
-        setCurrentSection(
-          sectionsAbove.length > 0
-            ? sectionsAbove[sectionsAbove.length - 1]?.id || ""
-            : sections[0]?.to || ""
-        );
-      }
+      setCurrentSection(current);
     };
 
-    window.addEventListener("scroll", handleScroll);
-    // Run once on mount to set initial state
+    window.addEventListener("scroll", handleScroll, { passive: true });
     handleScroll();
 
     return () => {
@@ -83,40 +48,22 @@ export function SideNav({ className }) {
     };
   }, [sections]);
 
-  // Don't render if no sections found
-  if (sections.length === 0) {
-    return null;
-  }
+  if (sections.length === 0) return null;
+
+
 
   return (
-    <div
-      ref={sidebarRef}
-      className={`
-        ml-[calc(100vw/64)] lg:ml-[calc(100vw/24)]
-         z-40 flex
-         
-        ${
-          sidebarPosition === "fixed"
-            ? "fixed"
-            : sidebarPosition === "absolute"
-            ? "absolute"
-            : "relative mt-8"
-        }
-        ${className || ""}
-      `}
-      style={
-        sidebarPosition === "fixed"
-          ? { top: `${sidebarTop}px` }
-          : sidebarPosition === "absolute"
-          ? { top: `${sidebarTop}px` }
-          : {}
-      }
-    >
-      <div className="h-auto max-h-[calc(100vh-120px)] overflow-y-auto">
-        <div className="px-4">
-          <h3 className="text-2xl font-semibold text-gray-800 mb-4">
-            Table of Contents
-          </h3>
+    
+
+    <div ref={containerRef} className={`relative col-start-1 col-end-3 w-full flex justify-center`}>
+      
+      
+      <div
+        className={`
+          px-2 sticky top-24 z-40 h-auto max-h-[calc(100vh-120px)] overflow-y-auto
+        `}
+      >
+        
           <nav>
             <ul className="space-y-1">
               {sections.map((section) => (
@@ -133,22 +80,41 @@ export function SideNav({ className }) {
                         px-3 py-2 rounded-md flex items-center
                         ${
                           currentSection === section.to
-                            ? "font-semibold text-blue-600 bg-blue-50"
-                            : "text-gray-700 hover:text-gray-900 hover:bg-gray-100"
+                            ? "font-semibold text-igem-dred hover:bg-gray-100"
+                            : "text-igem-black hover:text-gray-900 hover:bg-gray-100"
                         }
                       `}
                     >
-                      <div
-                        className={`
-                          w-2 h-2 rounded-full mr-3 flex-shrink-0
-                          ${
-                            currentSection === section.to
-                              ? "bg-blue-500"
-                              : "bg-gray-300"
-                          }
-                        `}
-                      />
-                      <span className="text-sm leading-relaxed">
+
+                      <svg
+                        className={`h-4 transition-all duration-300 ${
+                          currentSection === section.to ? "translate-x-6 opacity-100" : "opacity-0"
+                        }`}
+                        viewBox="0 0 14 10"
+                        fill={currentSection === section.to ? "var(--color-igem-dred)" : "var(--color-igem-dblue)"}
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d="M8 0 10 0 14 5 10 10 8 10 12 5 8 0" />
+                        <path d="M4 0 6 0 10 5 6 10 4 10 8 5 4 0" />
+                        <path d="M0 0 2 0 6 5 2 10 0 10 4 5 0 0" />
+                      </svg>
+
+                      <svg
+                        className={`mr-2 h-4 transition-all duration-300 ${
+                          currentSection === section.to ? "translate-x-5" : ""
+                        }`}
+                        fill={currentSection === section.to ? "var(--color-igem-dred)" : "var(--color-igem-dblue)"}
+                        viewBox="0 0 10 10"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path d={`M0 0 5 0 9 5 5 10 0 10 4 5 0 0`} />
+                      </svg>
+
+                      <span
+                        className={`${
+                          currentSection === section.to ? "translate-x-4" : ""
+                        } transition-transform text-xl leading-relaxed`}
+                      >
                         {section.name}
                       </span>
                     </div>
@@ -157,7 +123,7 @@ export function SideNav({ className }) {
               ))}
             </ul>
           </nav>
-        </div>
+        
       </div>
     </div>
   );
