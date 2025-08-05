@@ -5,9 +5,9 @@ function Paper({ children }) {
     return (
       <>
 
-        <div className="grid grid-cols-8 w-full justify-center pb-8 bg-igem-white">
+        <div className="grid grid-cols-18 lg:grid-cols-8 w-full justify-center pb-8 bg-igem-white">
           <SideNav />
-          <main className="pr-16 col-start-3 col-end-9 w-full border-igem-black">{children}</main>
+          <main className="z-50 col-start-2 md:col-start-6 col-end-18 lg:col-start-3 lg:col-end-8 text-justify w-full rounded-3xl">{children}</main>
         </div>
       </>
     );

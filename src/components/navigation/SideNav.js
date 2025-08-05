@@ -56,7 +56,7 @@ export function SideNav({ className }) {
   return (
     <div
       ref={containerRef}
-      className={`relative col-start-1 col-end-3 w-full flex justify-center`}
+      className={`col-start-1 col-end-6 lg:col-end-3 hidden md:flex relative w-full justify-center`}
     >
       <div
         className={`

@@ -1,7 +1,7 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { navigationData } from "./navigationData.js";
-import { header_1_wave, header_waves, ixpose } from "../../static/images.js";
+import { header_1_wave, header_waves, header_1_wave_alt, header_waves_alt, ixpose } from "../../static/images.js";
 import { navigate } from "gatsby";
 
 function Navigation() {
@@ -17,16 +17,32 @@ function Navigation() {
   };
 
 
+  function useWindowWidth() {
+  const [width, setWidth] = useState(typeof window !== 'undefined' ? window.innerWidth : 0);
+
+  useEffect(() => {
+    const handleResize = () => setWidth(window.innerWidth);
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
+
+  return width;
+  }
+
+  const width = useWindowWidth()
 
   const calculateOffset = (items) => {
     let totalLength = 0;
-    const center = 75;
+    const center = `${width < 1500 ? 16 : 22}`;
     const character_weight = 0.25;
     items.forEach((element) => {
       totalLength += element.label.length + 1; // label + spacing
     });
     return `${center - (totalLength * character_weight) / 2}%`;
   };
+
+  
+
 
   return (
     
@@ -62,17 +78,17 @@ function Navigation() {
               {(
                 <svg
                   preserveAspectRatio="xMidYMid slice"
-                  viewBox="0 0 1280 448.83"
-                  className={` ${activeDropdown === index ? "z-40" : "z-30"} absolute top-0 left-0 w-full h-100 object-cover z-29 max-w-full`}
+                  viewBox="0 0 1920 1080"
+                  className={` ${activeDropdown === index ? "z-40" : "z-30"} ${width < 1700 ? width < 1300 ? "h-140" : "h-155" : "h-170"} absolute top-0 left-0 w-full object-cover`}
                 >
                   <path
                     id="curve"
                     fill="transparent"
-                    d="M1431.96,51.74c-11.04-23.14-30.85-41.14-52.66-54.63-38.31-23.69-82.94-34.75-127.01-44.1-310.79-65.91-631.42-63.12-949.13-64.42-77.06-.32-156.14-.55-228.3,26.49S-62.15,2.92-70.71,79.5c-6.69,59.8,20.87,121.55,10.6,179.64l-2.03-.99c-.07,5.68-.17,11.36-.21,17.04,10.88,10.97,30.65,16.6,47.32,17.71,41.14,2.75,82.63.1,123.08-7.84,101.77-19.98,194.07-72.56,293.47-102.16,102-30.38,211.29-35.99,315.87-16.22,49.08,9.28,96.97,24.01,145.76,34.72,166.25,36.47,342.77,24.83,502.79-33.17,24.77-8.98,50.77-20.35,64.66-42.74,13.52-21.79,12.42-50.6,1.38-73.74ZM-51.83,263.18s.01-.01.02-.02c.76.38,1.52.76,2.28,1.15l-2.3-1.12Z"
+                    d="M0,325.08c56.57,21.36,140.32,47.57,211.62,53.84,155.02,13.63,231.13-16.09,379.29-60.22,152.05-45.29,314.95-53.65,470.84-24.18,73.16,13.83,144.54,35.8,217.27,51.75,211.05,46.3,433.19,40.58,641.8-15.53,0,0,114.04-35.15,96.9-172.3C1999.43,12.15,1920.82-2,1920.82-2H-.43"
                   />
                   <text
                     style={{
-                      fontSize: "20px",
+                      fontSize: `${width < 1500 ? "40px" : "30px"}`,
                       fontWeight: 500,
                       bottom: "10px",
                     }}
@@ -82,14 +98,15 @@ function Navigation() {
                         <motion.textPath
                           key={`textpath-${index}`}
                           href="#curve"
+                          side="left"
                           fill="white"
-                          initial={{ startOffset: "50%", opacity: 0 }}
+                          initial={{ startOffset: "0%", opacity: 0 }}
                           animate={{
                             startOffset: calculateOffset(item.items),
                             opacity: 1,
                           }}
-                          exit={{ startOffset: "85%", opacity: 0 }}
-                          transition={{ duration: 0.6, ease: "easeInOut" }}
+                          exit={{ startOffset: "30%", opacity: 0 }}
+                          transition={{ duration: 0.5, ease: "easeInOut" }}
                           style={{
                             pointerEvents: "none",
                             baselineShift: "8px",
@@ -131,14 +148,19 @@ function Navigation() {
       </div>
 
       <img
-        src={header_waves}
+        src={header_waves_alt}
         alt="waves"
-        className="absolute -top-50 left-0 w-full h-160 object-fill z-10 overflow-visible"
+        className="absolute -top-50 left-0 w-full h-270 object-fill z-10 overflow-visible"
       />
-      <img
+      {/* <img
         src={header_1_wave}
         alt="wave1"
         className="absolute top-0 left-0 w-full h-100 object-cover z-20"
+      /> */}
+      <img
+        src={header_1_wave_alt}
+        alt="wave1"
+        className={` ${width < 1700 ? width < 1300 ? "h-140" : "h-155" : "h-170"} absolute top-0 left-0  w-full object-cover z-20`}
       />
     </nav>
   );
