@@ -44,14 +44,15 @@ function Navigation() {
               <li
                 className={`${
                   activeDropdown === index ? "underline" : "font-bold"
-                } text-2xl text-igem-white z-50`}
+                } text-2xl text-igem-white z-50 hover:"drop-shadow(0 0 3px white)"
+                                    : "none"`}
               >
                 <button
                   className={`${
                     activeDropdown === index
                       ? "underline font-bold"
                       : "font-bold"
-                  } z-50 relative p-2 rounded-2xl`}
+                  } z-50 relative p-2 rounded-2xl cursor-pointer hover:bg-igem-dblue-highlight transition-colors ease duration-200`}
                   onClick={() => toggleDropdown(index)}
                 >
                   {item.category}
