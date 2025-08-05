@@ -1,0 +1,163 @@
+import React, { useState, useEffect } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import { navigationData } from "./navigationData.js";
+import {header_1_wave_alt, header_waves_alt, ixpose } from "../../static/images.js";
+import { navigate } from "gatsby";
+
+function NavigationDesktop() {
+  const [activeDropdown, setActiveDropdown] = useState(null);
+  const [hovered, setHovered] = useState(null);
+  
+  const toggleDropdown = (index) => {
+    if (activeDropdown === index) {
+      setActiveDropdown(null);
+    } else {
+      setActiveDropdown(index);
+    }
+  };
+
+
+  function useWindowWidth() {
+  const [width, setWidth] = useState(typeof window !== 'undefined' ? window.innerWidth : 0);
+
+  useEffect(() => {
+    const handleResize = () => setWidth(window.innerWidth);
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
+
+  return width;
+  }
+
+  const width = useWindowWidth()
+
+  const calculateOffset = (items) => {
+    let totalLength = 0;
+    const center = `${width < 1500 ? 16 : 22}`;
+    const character_weight = 0.25;
+    items.forEach((element) => {
+      totalLength += element.label.length + 1; // label + spacing
+    });
+    return `${center - (totalLength * character_weight) / 2}%`;
+  };
+
+  
+
+
+  return (
+    <nav id="top" className="relative w-full h-20">
+      <div className="p-10 pt-5 w-full flex justify-between z-30">
+        <img
+          src={ixpose}
+          alt="ixpose logo"
+          className="mt-2 h-20 object-cover z-30"
+        />
+        <ul className="flex z-30 gap-5">
+          
+          {navigationData.map((item, index) => (
+            <div key={index} className="flex">
+              <li
+                className={`${
+                  activeDropdown === index ? "underline" : "font-bold"
+                } text-2xl text-igem-white z-50 hover:"drop-shadow(0 0 3px white)"
+                                    : "none"`}
+              >
+                <button
+                  className={`${
+                    activeDropdown === index
+                      ? "underline font-bold"
+                      : "font-bold"
+                  } z-50 relative p-2 rounded-2xl cursor-pointer hover:bg-igem-dblue-highlight transition-colors ease duration-200`}
+                  onClick={() => toggleDropdown(index)}
+                >
+                  {item.category}
+                </button>
+              </li>
+
+              {(
+                <svg
+                  preserveAspectRatio="xMidYMid slice"
+                  viewBox="0 0 1920 1080"
+                  className={` ${activeDropdown === index ? "z-40" : "z-30"} ${width < 1700 ? width < 1300 ? "h-140" : "h-155" : "h-170"} absolute top-0 left-0 w-full object-cover`}
+                >
+                  <path
+                    id="curve"
+                    fill="transparent"
+                    d="M0,325.08c56.57,21.36,140.32,47.57,211.62,53.84,155.02,13.63,231.13-16.09,379.29-60.22,152.05-45.29,314.95-53.65,470.84-24.18,73.16,13.83,144.54,35.8,217.27,51.75,211.05,46.3,433.19,40.58,641.8-15.53,0,0,114.04-35.15,96.9-172.3C1999.43,12.15,1920.82-2,1920.82-2H-.43"
+                  />
+                  <text
+                    style={{
+                      fontSize: `${width < 1500 ? "40px" : "30px"}`,
+                      fontWeight: 500,
+                      bottom: "10px",
+                    }}
+                  >
+                    <AnimatePresence mode="wait">
+                      {activeDropdown === index && (
+                        <motion.textPath
+                          key={`textpath-${index}`}
+                          href="#curve"
+                          side="left"
+                          fill="white"
+                          initial={{ startOffset: "0%", opacity: 0 }}
+                          animate={{
+                            startOffset: calculateOffset(item.items),
+                            opacity: 1,
+                          }}
+                          exit={{ startOffset: "30%", opacity: 0 }}
+                          transition={{ duration: 0.5, ease: "easeInOut" }}
+                          style={{
+                            pointerEvents: "none",
+                            baselineShift: "8px",
+                            cursor: "pointer",
+                          }}
+                        >
+                          {item.items.map((sublink, i) => (
+                            <tspan
+                              key={i}
+                              dx={i === 0 ? "0" : "1rem"}
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                navigate(sublink.route);
+                              }}
+                              onMouseEnter={() => setHovered(i)}
+                              onMouseLeave={() => setHovered(null)}
+                              style={{
+                                filter:
+                                  hovered === i
+                                    ? "drop-shadow(0 0 3px white)"
+                                    : "none",
+                                transition: "filter 0.1s ease",
+                                cursor: "pointer",
+                                pointerEvents: "auto",
+                              }}
+                            >
+                              {sublink.label}
+                            </tspan>
+                          ))}
+                        </motion.textPath>
+                      )}
+                    </AnimatePresence>
+                  </text>
+                </svg>
+              )}
+            </div>
+          ))}
+        </ul>
+      </div>
+
+      <img
+        src={header_waves_alt}
+        alt="waves"
+        className="absolute -top-50 left-0 w-full h-270 object-fill z-10 overflow-visible"
+      />
+      <img
+        src={header_1_wave_alt}
+        alt="wave1"
+        className={` ${width < 1700 ? width < 1300 ? "h-140" : "h-155" : "h-170"} absolute top-0 left-0  w-full object-cover z-20`}
+      />
+    </nav>
+  );
+}
+
+export default NavigationDesktop;
