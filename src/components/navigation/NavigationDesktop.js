@@ -65,9 +65,9 @@ function NavigationDesktop() {
                 <button
                   className={`${
                     activeDropdown === index
-                      ? "underline font-bold"
-                      : "font-bold"
-                  } z-50 relative p-2 rounded-2xl cursor-pointer hover:bg-igem-dblue-highlight transition-colors ease duration-200`}
+                      ? "bg-igem-dblue-highlight"
+                      : ""
+                  } font-bold z-50 relative p-2 rounded-2xl cursor-pointer hover:bg-igem-dblue-highlight transition-colors ease duration-200`}
                   onClick={() => toggleDropdown(index)}
                 >
                   {item.category}

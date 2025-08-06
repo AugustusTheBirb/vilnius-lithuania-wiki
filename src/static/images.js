@@ -4,7 +4,7 @@ export const
     header_waves_mobile = "https://static.igem.wiki/teams/5780/logos/waves-mobile.webp",
     ixpose = "https://static.igem.wiki/teams/5780/logos/ixpose-logo.svg",
     tick = "https://static.igem.wiki/teams/5780/logos/tick-cropped.svg",
-    logo_igem = "https://static.igem.wiki/teams/5780/logos/juodas.svg",
+    logo_igem = "https://static.igem.wiki/teams/5780/logos/baltas.svg",
     temp_sponsor = "https://static.igem.wiki/teams/5780/logos/temp-sponsor.webp",
     social_in = "https://static.igem.wiki/teams/5780/logos/in.svg",
     social_ig = "https://static.igem.wiki/teams/5780/logos/ig.svg",

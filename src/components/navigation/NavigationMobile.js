@@ -24,9 +24,6 @@ function NavigationMobile() {
                 alt="ixpose logo"
                 className="mt-2 h-15 object-cover z-60"
                 />
-                {/* <button className="mt-2 h-10 z-60" onClick={() => setShowNav(!showNav)}>
-                    <img className="h-full" src={hamburger_icon} alt="navigation icon" />
-                </button> */}
                 <HamburgerButton setIsOpen={setShowNav} isOpen={showNav}/>
             </div>
             <AnimatePresence mode="wait">
@@ -58,7 +55,7 @@ function NavigationMobile() {
                     {activeDropdown === index && (
                         
 
-                        <motion.ul className="flex justify-around flex-col gap-5 overflow-hidden"
+                        <motion.ul className="ml-4 flex justify-around flex-col gap-5 overflow-hidden"
                         initial={{ height: 0 }}
                         animate={{ height: "auto"}}
                         exit={{ height: 0}}
