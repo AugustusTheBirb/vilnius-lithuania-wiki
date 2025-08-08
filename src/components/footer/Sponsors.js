@@ -1,3 +1,4 @@
+
 import React from "react";
 import { logo_igem, temp_sponsor } from "../../static/images";
 
