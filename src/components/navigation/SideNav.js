@@ -2,6 +2,7 @@ import React, { useEffect, useState, useRef } from "react";
 import { Link as ScrollLink } from "react-scroll";
 import { tick } from "../../static/images.js";
 import SideNavLink from "./SideNavLink.js";
+import { AnimatePresence, motion } from 'framer-motion'
 
 export function SideNav({ className }) {
   const [sections, setSections] = useState([]);
@@ -99,7 +100,7 @@ export function SideNav({ className }) {
   return (
     <div
       ref={containerRef}
-      className={`col-start-1 col-end-6 lg:col-end-3 hidden md:flex relative w-90 mx-auto justify-center`}
+      className={`col-start-1 col-end-6 lg:col-end-3 relative w-80 mx-auto justify-center`}
     >
       <div
         className={`
@@ -107,20 +108,38 @@ export function SideNav({ className }) {
         `}
       >
         <nav>
-          <h2 className="text-2xl font-extrabold pl-6 pb-2" >Contents</h2>
+          <h2 className="text-2xl font-extrabold pl-6 pb-2">Contents</h2>
           <ul className="space-y-1">
             {sections.map((section) => (
-              <li key={section.to}>
-                <SideNavLink section={section} currentSection={currentSection}></SideNavLink>
+              <li key={section.to} className={`overflow-hidden`}>
+                <SideNavLink
+                  section={section}
+                  currentSection={currentSection}
+                ></SideNavLink>
+                <AnimatePresence mode="wait">
                 {section.subsections && currentSection === section.to && (
-                <ul>{
-                  section.subsections.map((subsection, index) => (
-                    <li key={`subsection ${subsection.to}`}>
-                      <SideNavLink extraClasses="ml-4" currentSection={currentSubsection} section={subsection}/>
-                    </li>
-                  ))}
-                </ul>
+                  
+                    <motion.ul
+                      layout
+                      initial={{ height: 0 }}
+                      animate={{ height: "auto" }}
+                      exit={{ height: 0 }}
+                      transition={{ duration: 0.4, ease: "easeOut" }}
+                    >
+                      {section.subsections.map((subsection, index) => (
+                        <li key={`subsection ${subsection.to}`}>
+                          <SideNavLink
+                            extraClasses="ml-4"
+                            subsection={true}
+                            currentSection={currentSubsection}
+                            section={subsection}
+                          />
+                        </li>
+                      ))}
+                    </motion.ul>
+                  
                 )}
+                </AnimatePresence>
               </li>
             ))}
             <li>
@@ -139,7 +158,6 @@ export function SideNav({ className }) {
                   <img src={tick} className="ml-2 mr-2 h-6" alt="" />
                   <span className="text-xl leading-relaxed">Back to Top</span>
                 </div>
-
               </ScrollLink>
             </li>
           </ul>
