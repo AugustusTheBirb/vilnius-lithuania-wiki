@@ -6,6 +6,7 @@ import SideNavLink from "./SideNavLink.js";
 export function SideNav({ className }) {
   const [sections, setSections] = useState([]);
   const [currentSection, setCurrentSection] = useState("");
+  const [currentSubsection, setCurrentSubsection] = useState("");
 
   const containerRef = useRef(null);
 
@@ -47,14 +48,8 @@ export function SideNav({ className }) {
     const handleScroll = () => {
       if (sections.length === 0) return;
 
-      let AltsectionElements = sections.map((section) =>(
-        [section.to].concat(section.subsections.map(obj => obj.to))
-      ));
-
-      AltsectionElements = AltsectionElements.flat()
-      
-      const sectionElements = AltsectionElements.map((section) =>
-        document.getElementById(section)
+      const sectionElements = sections.map((section) =>
+        document.getElementById(section.to)
       );
 
       const sectionsAbove = sectionElements.filter((section) => {
@@ -69,6 +64,24 @@ export function SideNav({ className }) {
           : sections[0]?.to || "";
 
       setCurrentSection(current);
+      
+      const activeSection = sections.find(obj => obj.to === current)
+      const activeSubsections = activeSection.subsections.map((subsection) =>
+        document.getElementById(subsection.to)
+      );
+
+      const subsectionsAbove = activeSubsections.filter((subsection) => {
+        if (!subsection) return false;
+        const rect = subsection.getBoundingClientRect();
+        return rect.top <= 150;
+      });
+
+      const activeSub =
+        subsectionsAbove.length > 0
+          ? subsectionsAbove[subsectionsAbove.length - 1]?.id || ""
+          : activeSubsections[0]?.to || "";
+
+      setCurrentSubsection(activeSub)
     };
 
     window.addEventListener("scroll", handleScroll, { passive: true });
@@ -86,7 +99,7 @@ export function SideNav({ className }) {
   return (
     <div
       ref={containerRef}
-      className={`col-start-1 col-end-6 lg:col-end-3 hidden md:flex relative w-full justify-center`}
+      className={`col-start-1 col-end-6 lg:col-end-3 hidden md:flex relative w-90 mx-auto justify-center`}
     >
       <div
         className={`
@@ -99,11 +112,11 @@ export function SideNav({ className }) {
             {sections.map((section) => (
               <li key={section.to}>
                 <SideNavLink section={section} currentSection={currentSection}></SideNavLink>
-                {section.subsections && (
+                {section.subsections && currentSection === section.to && (
                 <ul>{
                   section.subsections.map((subsection, index) => (
                     <li key={`subsection ${subsection.to}`}>
-                      <SideNavLink currentSection={currentSection} section={subsection}/>
+                      <SideNavLink extraClasses="ml-4" currentSection={currentSubsection} section={subsection}/>
                     </li>
                   ))}
                 </ul>

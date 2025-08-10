@@ -2,7 +2,7 @@ import React from "react";
 import { Link as ScrollLink } from "react-scroll";
 
 
-function SideNavLink({section, currentSection}) {
+function SideNavLink({section, currentSection, extraClasses}) {
     return (
       <ScrollLink
         to={section.to}
@@ -19,6 +19,7 @@ function SideNavLink({section, currentSection}) {
             ? "pr-8 font-semibold text-igem-dred hover:bg-gray-100"
             : "pr-4 text-igem-black hover:text-gray-900 hover:bg-gray-100"
         }
+        ${extraClasses ? extraClasses : ""}
         `}
         >
           <svg
