@@ -1,4 +1,3 @@
-
 export const navigationData = [
   {
     category: "Project",
@@ -28,7 +27,8 @@ export const navigationData = [
     items: [
       { label: "Hardware", route: "/hardware" },
       { label: "Software", route: "/software" },
-      { label: "Model", route: "/model" }
+      { label: "Model", route: "/model" },
+      { label: "Map", route: "/map" }
     ]
   },
   {

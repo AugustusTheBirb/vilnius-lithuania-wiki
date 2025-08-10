@@ -100,7 +100,7 @@ export function SideNav({ className }) {
   return (
     <div
       ref={containerRef}
-      className={`col-start-1 col-end-6 lg:col-end-3 relative w-80 mx-auto justify-center`}
+      className={`col-start-1 col-end-6 hidden lg:block relative w-80 mx-auto justify-center`}
     >
       <div
         className={`

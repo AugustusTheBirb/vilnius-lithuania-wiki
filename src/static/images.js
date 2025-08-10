@@ -10,4 +10,6 @@ export const
     social_ig = "https://static.igem.wiki/teams/5780/logos/ig.svg",
     social_fb = "https://static.igem.wiki/teams/5780/logos/fb.svg",    
     white_wave = "https://static.igem.wiki/teams/5780/logos/white-wave-fixed.webp",
+    lithuania = "https://static.igem.wiki/teams/5780/map/lietuva.svg",
+    lithuania_filled = "https://static.igem.wiki/teams/5780/map/lietuva-filled.svg",
     hamburger_icon = "https://static.igem.wiki/teams/5780/logos/hamburger-white.svg";
