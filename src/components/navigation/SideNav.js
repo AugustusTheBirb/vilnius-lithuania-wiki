@@ -39,8 +39,6 @@ export function SideNav({ className }) {
       }
   ));
 
-    console.log(sectionLinks)
-
     setSections(sectionLinks);
   }, []);
 
@@ -49,17 +47,17 @@ export function SideNav({ className }) {
     const handleScroll = () => {
       if (sections.length === 0) return;
 
-      const sectionElements = sections.map((section) =>
-        document.getElementById(section.to)
-      );
+      let AltsectionElements = sections.map((section) =>(
+        [section.to].concat(section.subsections.map(obj => obj.to))
+      ));
+
+      AltsectionElements = AltsectionElements.flat()
       
-      const subsectionElements = sections.flatMap(section => section.subsections).map((obj) => (
-        document.getElementById(obj.to)
-      ))
+      const sectionElements = AltsectionElements.map((section) =>
+        document.getElementById(section)
+      );
 
-      const allSectionElements = sectionElements.concat(subsectionElements)
-
-      const sectionsAbove = allSectionElements.filter((section) => {
+      const sectionsAbove = sectionElements.filter((section) => {
         if (!section) return false;
         const rect = section.getBoundingClientRect();
         return rect.top <= 150;
@@ -101,7 +99,7 @@ export function SideNav({ className }) {
             {sections.map((section) => (
               <li key={section.to}>
                 <SideNavLink section={section} currentSection={currentSection}></SideNavLink>
-                {section.subsections  && (
+                {section.subsections && (
                 <ul>{
                   section.subsections.map((subsection, index) => (
                     <li key={`subsection ${subsection.to}`}>
