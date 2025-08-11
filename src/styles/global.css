@@ -1,8 +1,23 @@
 @import "tailwindcss";
-@import "tailwindcss/preflight"
-@tailwind utilities;
+
+@font-face {
+    font-family: "Inter";
+    src: url("https://static.igem.wiki/teams/5780/fonts/inter-variablefont-opsz-wght.ttf") format("truetype");
+    font-weight: 100 900; 
+    font-style: normal;
+  }
+  
+  @font-face {
+    font-family: "Inter";
+    src: url("https://static.igem.wiki/teams/5780/fonts/inter-italic-variablefont-opsz-wght.ttf") format("truetype");
+    font-weight: 100 900; 
+    font-style: italic;
+  }
 
 @theme {
+
+    --font-inter: "Inter", sans-serif;
+
     --color-igem-black: #171717;
     --color-igem-dred: #761113;
     --color-igem-red: #c12126;

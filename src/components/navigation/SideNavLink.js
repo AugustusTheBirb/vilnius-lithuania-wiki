@@ -13,7 +13,7 @@ function SideNavLink({section, currentSection, extraClasses, subsection=false}) 
       >
         <div
           className={`
-        py-2 rounded-md flex items-center
+        py-2 rounded-md flex items-center text-base
         ${
           currentSection === section.to
             ? "pr-4 text-igem-dred hover:bg-gray-100"
