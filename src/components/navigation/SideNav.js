@@ -111,35 +111,38 @@ export function SideNav({ className }) {
           <h2 className="text-2xl font-extrabold pl-6 pb-2">Contents</h2>
           <ul className="space-y-1">
             {sections.map((section) => (
-              <li key={section.to} className={`overflow-hidden`}>
+              <li key={section.to} className="overflow-hidden">
                 <SideNavLink
                   section={section}
                   currentSection={currentSection}
-                ></SideNavLink>
-                <AnimatePresence mode="wait">
-                {section.subsections && currentSection === section.to && (
-                  
-                    <motion.ul
-                      layout
-                      initial={{ height: 0 }}
-                      animate={{ height: "auto" }}
-                      exit={{ height: 0 }}
-                      transition={{ duration: 0.4, ease: "easeOut" }}
-                    >
-                      {section.subsections.map((subsection, index) => (
-                        <li key={`subsection ${subsection.to}`}>
-                          <SideNavLink
-                            extraClasses="ml-4"
-                            subsection={true}
-                            currentSection={currentSubsection}
-                            section={subsection}
-                          />
-                        </li>
-                      ))}
-                    </motion.ul>
-                  
-                )}
-                </AnimatePresence>
+                />
+
+
+                <motion.ul
+                  layout
+                  initial={false}
+                  animate={{
+                    height: currentSection === section.to ? "auto" : 0,
+                    // opacity: currentSection === section.to ? 1 : 0
+                  }}
+                  transition={{ duration: 0.4, ease: "easeOut" }}
+                  className={`
+        overflow-hidden
+        ${currentSection !== section.to ? "pointer-events-none" : ""}
+      `}
+                  aria-hidden={currentSection !== section.to}
+                >
+                  {section.subsections?.map((subsection) => (
+                    <li key={`subsection ${subsection.to}`}>
+                      <SideNavLink
+                        extraClasses="ml-4"
+                        subsection={true}
+                        currentSection={currentSubsection}
+                        section={subsection}
+                      />
+                    </li>
+                  ))}
+                </motion.ul>
               </li>
             ))}
             <li>

@@ -139,46 +139,46 @@ export function AccessibilityWidget({
       document.documentElement.classList.toggle("inverted-mode");
     }
     if (mode === "high-contrast") {
-      document.documentElement.style.setProperty("--igem-black", "#ffffff");
-      document.documentElement.style.setProperty("--igem-white", "#1a1a1a");
+      document.documentElement.style.setProperty("--color-igem-black", "#ffffff");
+      document.documentElement.style.setProperty("--color-igem-white", "#1a1a1a");
       document.documentElement.style.setProperty(
-        "--igem-dark-green",
+        "--color-igem-dark-green",
         "#00302a",
       );
       document.documentElement.style.setProperty(
-        "--igem-grey-green",
+        "--color-igem-grey-green",
         "#274842",
       );
       document.documentElement.style.setProperty(
-        "--igem-medium-green",
+        "--color-igem-medium-green",
         "#021f19",
       );
-      document.documentElement.style.setProperty("--igem-gray-0", "#121212");
-      document.documentElement.style.setProperty("--igem-gray-100", "#2e2e2e");
-      document.documentElement.style.setProperty("--igem-gray-200", "#4a4a4a");
+      document.documentElement.style.setProperty("--color-igem-gray-0", "#121212");
+      document.documentElement.style.setProperty("--color-igem-gray-100", "#2e2e2e");
+      document.documentElement.style.setProperty("--color-igem-gray-200", "#4a4a4a");
     }
     if (mode === "inverted" || mode === "normal") {
-      document.documentElement.style.setProperty("--igem-black", "#000000");
-      document.documentElement.style.setProperty("--igem-white", "#ffffff");
+      document.documentElement.style.setProperty("--color-igem-black", "#000000");
+      document.documentElement.style.setProperty("--color-igem-white", "#ffffff");
       document.documentElement.style.setProperty(
-        "--igem-dark-green",
+        "--color-igem-dark-green",
         "#03211b",
       );
       document.documentElement.style.setProperty(
-        "--igem-grey-green",
+        "--color-igem-grey-green",
         "#012d24",
       );
       document.documentElement.style.setProperty(
-        "--igem-medium-green",
+        "--color-igem-medium-green",
         "#021f19",
       );
       document.documentElement.style.setProperty(
-        "--igem-light-green",
+        "--color-igem-light-green",
         "#f5e0cd",
       );
-      document.documentElement.style.setProperty("--igem-gray-0", "#eeeeee");
-      document.documentElement.style.setProperty("--igem-gray-100", "#f5f5f5");
-      document.documentElement.style.setProperty("--igem-gray-200", "#c2c4c6");
+      document.documentElement.style.setProperty("--color-igem-gray-0", "#eeeeee");
+      document.documentElement.style.setProperty("--color-igem-gray-100", "#f5f5f5");
+      document.documentElement.style.setProperty("--color-igem-gray-200", "#c2c4c6");
     }
     if (mode === "inverted") {
       document.documentElement.classList.toggle("inverted-mode");
@@ -192,7 +192,7 @@ export function AccessibilityWidget({
 
   const applyTextSize = (size) => {
     const currentTextSize = determineTextSize();
-  
+
     setTextSize(size);
     textClasses.forEach((textClass) => {
       const elements = document.querySelectorAll(
@@ -209,9 +209,10 @@ export function AccessibilityWidget({
 
       });
     });
-  
+    console.log(typeof size)
+    console.log(typeof Size.Md)
     typeof window !== "undefined" &&
-      localStorage.setItem("textSize", Size[size]);
+      localStorage.setItem("textSize", size);
   };
 
   const applyLineHeight = (size) => {
@@ -234,7 +235,7 @@ export function AccessibilityWidget({
     });
 
     typeof window !== "undefined" &&
-      localStorage.setItem("lineHeight", Size[size]);
+      localStorage.setItem("lineHeight", size);
   };
 
   const applyLetterSpacing = (size) => {
@@ -260,7 +261,7 @@ export function AccessibilityWidget({
     });
 
     typeof window !== "undefined" &&
-      localStorage.setItem("letterSpacing", Size[size]);
+      localStorage.setItem("letterSpacing", size);
   };
 
   useEffect(() => {
@@ -291,10 +292,11 @@ export function AccessibilityWidget({
       const savedTextSize = localStorage.getItem(propertyName);
 
       if (savedTextSize) {
-        const sizeKey = Object.keys(Size).find((key) => key === savedTextSize);
-        if (sizeKey) {
-          return Size[sizeKey];
-        }
+        return savedTextSize;
+        // const sizeKey = Object.keys(Size).find((key) => key === savedTextSize);
+        // if (sizeKey) {
+        //   return Size[sizeKey];
+        // }
       }
     }
     return Size.Md;
@@ -354,17 +356,17 @@ export function AccessibilityWidget({
             <div className="flex bg-gray-100 rounded-lg p-1">
               <button
                 className={`flex-1 px-3 py-2 text-sm font-medium rounded-md transition-colors ignore-accessibility ${
-                  getSavedProperty("textSize") === Size.Md
+                  getSavedProperty("textSize") == Size.Md
                     ? "bg-white text-gray-900 shadow-sm"
                     : "text-gray-700 hover:text-gray-900"
                 }`}
-                onClick={() => applyTextSize(Size.Md)}
+                onClick={() => (applyTextSize(Size.Md))}
               >
                 Small
               </button>
               <button
                 className={`flex-1 px-3 py-2 text-sm font-medium rounded-md transition-colors ignore-accessibility ${
-                  getSavedProperty("textSize") === Size.Lg
+                  getSavedProperty("textSize") == Size.Lg
                     ? "bg-white text-gray-900 shadow-sm"
                     : "text-gray-700 hover:text-gray-900"
                 }`}
@@ -374,7 +376,7 @@ export function AccessibilityWidget({
               </button>
               <button
                 className={`flex-1 px-3 py-2 text-sm font-medium rounded-md transition-colors ignore-accessibility ${
-                  getSavedProperty("textSize") === Size.Xl
+                  getSavedProperty("textSize") == Size.Xl
                     ? "bg-white text-gray-900 shadow-sm"
                     : "text-gray-700 hover:text-gray-900"
                 }`}
@@ -398,7 +400,7 @@ export function AccessibilityWidget({
             <div className="flex bg-gray-100 rounded-lg p-1">
               <button
                 className={`flex-1 px-3 py-2 text-sm font-medium rounded-md transition-colors ignore-accessibility ${
-                  getSavedProperty("lineHeight") === Size.Md
+                  getSavedProperty("lineHeight") == Size.Md
                     ? "bg-white text-gray-900 shadow-sm"
                     : "text-gray-700 hover:text-gray-900"
                 }`}
@@ -408,7 +410,7 @@ export function AccessibilityWidget({
               </button>
               <button
                 className={`flex-1 px-3 py-2 text-sm font-medium rounded-md transition-colors ignore-accessibility ${
-                  getSavedProperty("lineHeight") === Size.Lg
+                  getSavedProperty("lineHeight") == Size.Lg
                     ? "bg-white text-gray-900 shadow-sm"
                     : "text-gray-700 hover:text-gray-900"
                 }`}
@@ -418,7 +420,7 @@ export function AccessibilityWidget({
               </button>
               <button
                 className={`flex-1 px-3 py-2 text-sm font-medium rounded-md transition-colors ignore-accessibility ${
-                  getSavedProperty("lineHeight") === Size.Xl
+                  getSavedProperty("lineHeight") == Size.Xl
                     ? "bg-white text-gray-900 shadow-sm"
                     : "text-gray-700 hover:text-gray-900"
                 }`}
@@ -442,7 +444,7 @@ export function AccessibilityWidget({
             <div className="flex bg-gray-100 rounded-lg p-1">
               <button
                 className={`flex-1 px-3 py-2 text-sm font-medium rounded-md transition-colors ignore-accessibility ${
-                  getSavedProperty("letterSpacing") === Size.Md
+                  getSavedProperty("letterSpacing") == Size.Md
                     ? "bg-white text-gray-900 shadow-sm"
                     : "text-gray-700 hover:text-gray-900"
                 }`}
@@ -452,7 +454,7 @@ export function AccessibilityWidget({
               </button>
               <button
                 className={`flex-1 px-3 py-2 text-sm font-medium rounded-md transition-colors ignore-accessibility ${
-                  getSavedProperty("letterSpacing") === Size.Lg
+                  getSavedProperty("letterSpacing") == Size.Lg
                     ? "bg-white text-gray-900 shadow-sm"
                     : "text-gray-700 hover:text-gray-900"
                 }`}
@@ -462,7 +464,7 @@ export function AccessibilityWidget({
               </button>
               <button
                 className={`flex-1 px-3 py-2 text-sm font-medium rounded-md transition-colors ignore-accessibility ${
-                  getSavedProperty("letterSpacing") === Size.Xl
+                  getSavedProperty("letterSpacing") == Size.Xl
                     ? "bg-white text-gray-900 shadow-sm"
                     : "text-gray-700 hover:text-gray-900"
                 }`}

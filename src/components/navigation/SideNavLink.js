@@ -20,7 +20,7 @@ function SideNavLink({section, currentSection, extraClasses, subsection=false}) 
             : "pr-4 text-igem-black hover:text-gray-900 hover:bg-gray-100"
         }
         ${extraClasses ? extraClasses : ""}
-        ${!subsection && currentSection === section.to ? "font-semibold" : ""}
+        ${!subsection && currentSection === section.to ? "font-bold" : ""}
         `}
         >
             {(
