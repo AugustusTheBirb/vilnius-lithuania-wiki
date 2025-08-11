@@ -108,7 +108,7 @@ export function SideNav({ className }) {
         `}
       >
         <nav>
-          <h2 className="text-2xl font-extrabold pl-6 pb-2">Contents</h2>
+          <h2 className="text-igem-black text-2xl font-extrabold pl-6 pb-2">Contents</h2>
           <ul className="space-y-1">
             {sections.map((section) => (
               <li key={section.to} className="overflow-hidden">

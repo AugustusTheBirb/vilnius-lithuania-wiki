@@ -140,45 +140,24 @@ export function AccessibilityWidget({
     }
     if (mode === "high-contrast") {
       document.documentElement.style.setProperty("--color-igem-black", "#ffffff");
-      document.documentElement.style.setProperty("--color-igem-white", "#1a1a1a");
-      document.documentElement.style.setProperty(
-        "--color-igem-dark-green",
-        "#00302a",
-      );
-      document.documentElement.style.setProperty(
-        "--color-igem-grey-green",
-        "#274842",
-      );
-      document.documentElement.style.setProperty(
-        "--color-igem-medium-green",
-        "#021f19",
-      );
-      document.documentElement.style.setProperty("--color-igem-gray-0", "#121212");
-      document.documentElement.style.setProperty("--color-igem-gray-100", "#2e2e2e");
-      document.documentElement.style.setProperty("--color-igem-gray-200", "#4a4a4a");
+      document.documentElement.style.setProperty("--color-igem-white", "oklch(0.21 0.034 264.665)");
+      document.documentElement.style.setProperty("--color-igem-dblue", "#669bbc");
+      document.documentElement.style.setProperty("--color-igem-dblue-highlight", "#004366");
+      document.documentElement.style.setProperty("--color-igem-blue", "#003049");
+      document.documentElement.style.setProperty("--color-igem-dred", "#c12126");
+      document.documentElement.style.setProperty("--color-igem-red", "#761113");
+
     }
+
     if (mode === "inverted" || mode === "normal") {
-      document.documentElement.style.setProperty("--color-igem-black", "#000000");
+      document.documentElement.style.setProperty("--color-igem-black", "#171717");
       document.documentElement.style.setProperty("--color-igem-white", "#ffffff");
-      document.documentElement.style.setProperty(
-        "--color-igem-dark-green",
-        "#03211b",
-      );
-      document.documentElement.style.setProperty(
-        "--color-igem-grey-green",
-        "#012d24",
-      );
-      document.documentElement.style.setProperty(
-        "--color-igem-medium-green",
-        "#021f19",
-      );
-      document.documentElement.style.setProperty(
-        "--color-igem-light-green",
-        "#f5e0cd",
-      );
-      document.documentElement.style.setProperty("--color-igem-gray-0", "#eeeeee");
-      document.documentElement.style.setProperty("--color-igem-gray-100", "#f5f5f5");
-      document.documentElement.style.setProperty("--color-igem-gray-200", "#c2c4c6");
+      document.documentElement.style.setProperty("--color-igem-dblue", "#003049");
+      document.documentElement.style.setProperty("--color-igem-dblue-highlight", "#004366");
+      document.documentElement.style.setProperty("--color-igem-blue", "#669bbc");
+      document.documentElement.style.setProperty("--color-igem-dred", "#761113");
+      document.documentElement.style.setProperty("--color-igem-red", "#c12126");
+
     }
     if (mode === "inverted") {
       document.documentElement.classList.toggle("inverted-mode");

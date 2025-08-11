@@ -22,11 +22,11 @@ function Footer() {
         <footer className="bg-igem-dblue pb-4 flex flex-col justify-center items-center z-20 relative">
           <Sponsors />
           <Socials />
-          <p className="text-igem-white text-center text-base">
+          <p className="text-white text-center text-base">
             © 2025 - Content on this site is licensed under a Creative Commons
             Attribution 4.0 International license.
           </p>
-          <p className="text-igem-white text-center text-base">
+          <p className="text-white text-center text-base">
             The repository used to create this website is available at{" "}
             <a
               className="underline text-sm leading-4"
