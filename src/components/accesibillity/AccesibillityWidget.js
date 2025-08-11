@@ -248,7 +248,9 @@ export function AccessibilityWidget({
       applyTextSize(getSavedProperty("textSize"));
       applyLineHeight(getSavedProperty("lineHeight"));
       applyLetterSpacing(getSavedProperty("letterSpacing"));
+
       applyContrast(localStorage.getItem("contrastMode") || "normal");
+      
       if (typeof window !== "undefined") {
         applyFontFamily(
           localStorage.getItem("fontFamily") || "Inter",
@@ -467,8 +469,7 @@ export function AccessibilityWidget({
             <div className="flex bg-gray-100 rounded-lg p-1">
               <button
                 className={`flex-1 px-3 py-2 text-sm font-medium rounded-md transition-colors ignore-accessibility ${
-                  (typeof window !== "undefined" && localStorage.getItem("fontFamily")) === "Inter" ||
-                  (!localStorage.getItem("fontFamily"))
+                  (typeof window !== "undefined" && localStorage.getItem("fontFamily")) === "Inter"
                     ? "bg-white text-gray-900 shadow-sm"
                     : "text-gray-700 hover:text-gray-900"
                 }`}
@@ -512,8 +513,7 @@ export function AccessibilityWidget({
             <div className="flex bg-gray-100 rounded-lg p-1">
               <button
                 className={`flex-1 px-3 py-2 text-sm font-medium rounded-md transition-colors ignore-accessibility ${
-                  (typeof window !== "undefined" && localStorage.getItem("contrastMode")) === "normal" ||
-                  (!localStorage.getItem("contrastMode"))
+                  (typeof window !== "undefined" && localStorage.getItem("contrastMode")) === "normal"
                     ? "bg-white text-gray-900 shadow-sm"
                     : "text-gray-700 hover:text-gray-900"
                 }`}
