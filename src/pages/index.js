@@ -12,7 +12,7 @@ const IndexPage = () => {
 
     <Navigation/>
     <AccessibilityWidget />
-    <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, var(--color-igem-dblue) 0%, var(--color-igem-dred) 100%)"}}>
+    <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
       <Hero title="Description"/>
       <Paper  className="text-justify" >
         {[1,2,3,4,5].map((item, index) => (

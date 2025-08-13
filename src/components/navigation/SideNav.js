@@ -108,7 +108,7 @@ export function SideNav({ className }) {
         `}
       >
         <nav>
-          <h2 className="text-igem-black text-2xl font-extrabold pl-6 pb-2">Contents</h2>
+          <h2 className="text-igem-black text-3xl font-extrabold pl-6 pb-2">Contents</h2>
           <ul className="space-y-1">
             {sections.map((section) => (
               <li key={section.to} className="overflow-hidden">
@@ -159,7 +159,7 @@ export function SideNav({ className }) {
       `}
                 >
                   <img src={tick} className="ml-2 mr-2 h-6" alt="" />
-                  <span className="text-xl leading-relaxed">Back to Top</span>
+                  <span className="text-2xl leading-relaxed">Back to Top</span>
                 </div>
               </ScrollLink>
             </li>

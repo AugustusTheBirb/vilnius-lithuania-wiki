@@ -132,14 +132,16 @@ export function AccessibilityWidget({
   const applyContrast = (mode) => {
     setContrastMode(mode);
 
-    if (
+    if 
+    (
       typeof window !== "undefined" &&
       localStorage.getItem("contrastMode") === "inverted"
-    ) {
+    )
+    {
       document.documentElement.classList.toggle("inverted-mode");
     }
     if (mode === "high-contrast") {
-      document.documentElement.style.setProperty("--color-igem-black", "#ffffff");
+      document.documentElement.style.setProperty("--color-igem-black", "oklch(0.872 0.01 258.338)");
       document.documentElement.style.setProperty("--color-igem-white", "oklch(0.21 0.034 264.665)");
       document.documentElement.style.setProperty("--color-igem-dblue", "#669bbc");
       document.documentElement.style.setProperty("--color-igem-dblue-highlight", "#004366");

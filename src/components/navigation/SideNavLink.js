@@ -23,9 +23,9 @@ function SideNavLink({section, currentSection, extraClasses, subsection=false}) 
         ${!subsection && currentSection === section.to ? "font-bold" : ""}
         `}
         >
-            {(
-            <>
-            <svg
+            
+            
+            {(<svg
             className={`h-4 transition-all duration-300 ${
                 currentSection === section.to
                 ? "translate-x-6 opacity-100"
@@ -35,14 +35,13 @@ function SideNavLink({section, currentSection, extraClasses, subsection=false}) 
             fill={
                 currentSection === section.to
                 ? "var(--color-igem-dred)"
-                : "var(--color-igem-dblue)"
-            }
+                : "var(--color-igem-dblue)"}
             xmlns="http://www.w3.org/2000/svg"
             >
             <path d="M8 0 10 0 14 5 10 10 8 10 12 5 8 0" />
             <path d="M4 0 6 0 10 5 6 10 4 10 8 5 4 0" />
             <path d="M0 0 2 0 6 5 2 10 0 10 4 5 0 0" />
-            </svg>
+            </svg>)}
 
             <svg
             className={`mr-2 h-4 transition-all duration-300 ${
@@ -58,11 +57,11 @@ function SideNavLink({section, currentSection, extraClasses, subsection=false}) 
             >
             <path d={`M0 0 5 0 9 5 5 10 0 10 4 5 0 0`} />
             </svg>
-            </>)}
+            
           <span
             className={`${
               currentSection === section.to ? "translate-x-4" : ""
-            } transition-transform text-xl leading-relaxed`}
+            } transition-transform ${subsection ? "text-2xl" : "text-2xl"} leading-relaxed`}
           >
             {section.name}
           </span>
