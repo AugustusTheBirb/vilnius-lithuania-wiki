@@ -149,7 +149,7 @@ function NavigationDesktop() {
       <img
         src={header_waves_alt}
         alt="waves"
-        className="absolute -top-50 left-0 w-full h-270 object-fill z-10 overflow-visible pointer-events-none"
+        className="absolute -top-50 left-0 w-full h-150 object-fill z-10 overflow-visible pointer-events-none"
       />
       <img
         src={header_1_wave_alt}
