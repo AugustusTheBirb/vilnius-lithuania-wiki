@@ -8,7 +8,7 @@ function Hero({title}) {
             {title}
           </h1>
         </div>
-        <img src={white_wave} style={{filter: "drop-shadow(6.74px 5.77px 38.5px rgba(0, 0, 0, 1))"}}className="absolute top-129 z-5 w-full h-32 object-fill" alt="" />
+        <img src={white_wave} style={{filter: "drop-shadow(6.74px 5.77px 38.5px rgba(0, 0, 0, 1))"}}className="absolute top-145 md:top-129 z-5 w-full h-16 md:h-32 object-fill" alt="" />
         <div
           style={{
             backgroundColor: "var(--color-igem-white)",
@@ -19,7 +19,7 @@ function Hero({title}) {
             maskRepeat: "no-repeat",
             maskSize: "100% 100%",
           }}
-          className="relative z-5 w-full h-32 object-fill"
+          className="relative z-5 w-full h-16 md:h-32 object-fill"
         >
         </div>
 

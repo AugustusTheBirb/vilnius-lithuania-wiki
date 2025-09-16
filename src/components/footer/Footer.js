@@ -12,11 +12,12 @@ function Footer() {
           data-name="Layer 1"
           xmlns="http://www.w3.org/2000/svg"
           xlink="http://www.w3.org/1999/xlink"
-          viewBox="0 0 1920 400"
+          viewBox="0 0 1920 200"
+          preserveAspectRatio="none"
           fill="var(--color-igem-dblue)"
           style = {{filter: "drop-shadow(6.74px 5.77px 38.5px rgba(0, 0, 0, 0.75))"}}
-          className="rotate-180 translate-y-2 md:translate-y-20 lg:translate-y-35 z-10 relative drop-shadow-bl"        >
-          <path d="M0,325.08c56.57,21.36,140.32,47.57,211.62,53.84,155.02,13.63,231.13-16.09,379.29-60.22,152.05-45.29,314.95-53.65,470.84-24.18,73.16,13.83,144.54,35.8,217.27,51.75,211.05,46.3,433.19,40.58,641.8-15.53V-2s-1921.25,0-1921.25,0" />
+          className="h-10 md:h-30 w-full object-fill  z-10 relative translate-y-2"        >
+          <path d="M1919 64.9c-56.6-21.4-140.3-47.6-211.6-53.8-155-13.6-231.1 16.1-379.3 60.2-152.1 45.3-314.9 53.6-470.8 24.2-73.2-13.8-144.5-35.8-217.3-51.8-211.1-46.3-433.2-40.6-641.8 15.5V254s1921.3-0 1921.3-0" />
         </svg>
         </div>
         <footer className="bg-igem-dblue pb-4 flex flex-col justify-center items-center z-20 relative">

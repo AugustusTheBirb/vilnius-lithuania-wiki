@@ -1,6 +1,6 @@
 import React, { useState } from "react"
 import { navigationData } from "./navigationData.js";
-import {header_1_wave_alt, header_waves_alt, ixpose, hamburger_icon } from "../../static/images.js";
+import {header_1_wave_alt, header_waves_alt, ixpose } from "../../static/images.js";
 import { AnimatePresence, motion } from 'framer-motion'
 import HamburgerButton from "./HamburgerButton.js";
 
@@ -77,7 +77,7 @@ function NavigationMobile() {
             <img
             src={header_waves_alt}
             alt="waves"
-            className="absolute -top-5 left-0 w-full h-150 object-cover md:object-fill z-10 overflow-visible"
+            className="absolute -top-50 left-0 w-full h-150 object-cover md:object-fill z-10 overflow-visible"
             />
             <img
             src={header_1_wave_alt}
