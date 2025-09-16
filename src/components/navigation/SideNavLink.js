@@ -23,10 +23,8 @@ function SideNavLink({section, currentSection, extraClasses, subsection=false}) 
         ${!subsection && currentSection === section.to ? "font-bold" : ""}
         `}
         >
-            
-            
             {(<svg
-            className={`h-4 transition-all duration-300 ${
+            className={`h-4 w-[1.4rem] transition-all duration-300 ${
                 currentSection === section.to
                 ? "translate-x-6 opacity-100"
                 : "opacity-0"

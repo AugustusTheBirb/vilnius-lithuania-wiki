@@ -59,8 +59,7 @@ function NavigationDesktop() {
               <li
                 className={`${
                   activeDropdown === index ? "underline" : "font-bold"
-                } text-2xl text-white z-50 hover:"drop-shadow(0 0 3px white)"
-                                    : "none"`}
+                } text-2xl text-white z-50 hover:"drop-shadow(0 0 3px white)"`}
               >
                 <button
                   className={`${
@@ -89,14 +88,13 @@ function NavigationDesktop() {
                     style={{
                       fontSize: `${width < 1500 ? "40px" : "30px"}`,
                       fontWeight: 500,
-                      bottom: "10px",
                     }}
                   >
                     <AnimatePresence mode="wait">
                       {activeDropdown === index && (
                         <motion.textPath
                           key={`textpath-${index}`}
-                          href="#curve"
+                          xlinkHref="#curve"
                           side="left"
                           fill="white"
                           initial={{ startOffset: "0%", opacity: 0 }}
@@ -108,14 +106,14 @@ function NavigationDesktop() {
                           transition={{ duration: 0.5, ease: "easeInOut" }}
                           style={{
                             pointerEvents: "none",
-                            baselineShift: "8px",
                             cursor: "pointer",
                           }}
                         >
                           {item.items.map((sublink, i) => (
                             <tspan
                               key={i}
-                              dx={i === 0 ? "0" : "1rem"}
+                              dy={i === 0 ? "-13px" : ""}
+                              // dx={i === 0 ? "0" : "1rem"}
                               onClick={(e) => {
                                 e.stopPropagation();
                                 navigate(sublink.route);
@@ -123,16 +121,18 @@ function NavigationDesktop() {
                               onMouseEnter={() => setHovered(i)}
                               onMouseLeave={() => setHovered(null)}
                               style={{
-                                filter:
-                                  hovered === i
+                                padding: "1rem",
+                                filter: `
+                                  ${hovered === i
                                     ? "drop-shadow(0 0 3px white)"
-                                    : "none",
+                                    : "none"}
+                                    `,
                                 transition: "filter 0.1s ease",
                                 cursor: "pointer",
                                 pointerEvents: "auto",
                               }}
                             >
-                              {sublink.label}
+                              {i==0 ? "" : " | " }{sublink.label}
                             </tspan>
                           ))}
                         </motion.textPath>
