@@ -22,4 +22,8 @@ export const
     drop_active_icon = `https://static.igem.wiki/teams/5780/accesibillity/drop-active.svg`,
     drop_inactive_icon = `https://static.igem.wiki/teams/5780/accesibillity/drop-inactive.svg`,
     accessibility_icon = `https://static.igem.wiki/teams/5780/accesibillity/accessibility-icon.webp`,  
+    sponsor_gmc = `https://static.igem.wiki/teams/5780/sponsors/gmc-en.svg`,  
+    sponsor_milenia = `https://static.igem.wiki/teams/5780/sponsors/milenia.webp`,  
+    sponsor_thermo = `https://static.igem.wiki/teams/5780/sponsors/thermo-fisher-scientific.webp`,  
+    sponsor_vu = `https://static.igem.wiki/teams/5780/sponsors/vu-en.webp`,  
     hamburger_icon = "https://static.igem.wiki/teams/5780/logos/hamburger-white.svg";

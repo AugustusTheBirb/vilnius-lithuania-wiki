@@ -12,9 +12,9 @@ function Hero({title}) {
         <div
           style={{
             backgroundColor: "var(--color-igem-white)",
-            webkitMaskImage: `url(${white_wave})`,
-            webkitMaskRepeat: "no-repeat",
-            webkitMaskSize: "100% 100%",
+            WebkitMaskImage: `url(${white_wave})`,
+            WebkitMaskRepeat: "no-repeat",
+            WebkitMaskSize: "100% 100%",
             maskImage: `url(${white_wave})`,
             maskRepeat: "no-repeat",
             maskSize: "100% 100%",

@@ -16,7 +16,7 @@ const IndexPage = () => {
       <Hero title="Description"/>
       <Paper  className="text-justify" >
       <h2 className="text-4xl font-bold mb-4" id="heading 0">Plasmids</h2>
-        <div style={{  overflowX: "auto", webkitOverflowScrolling: "touch",}}>
+        <div style={{  overflowX: "auto", WebkitOverflowScrolling: "touch",}}>
         <table className="text-base min-w-full border-collapse border border-gray-300 my-4">
         <thead className="text-center">
         <tr><th className="px-4 py-2 border border-gray-300 font-semibold bg-gray-50">Plasmid name</th><th className="px-4 py-2 border border-gray-300 font-semibold bg-gray-50">Characteristics</th><th className="px-4 py-2 border border-gray-300 font-semibold bg-gray-50">Purpose</th><th className="px-4 py-2 border border-gray-300 font-semibold bg-gray-50">Source</th></tr>
