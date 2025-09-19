@@ -3,6 +3,7 @@ import { navigationData } from "./navigationData.js";
 import {header_1_wave_alt, header_waves_alt, ixpose } from "../../static/images.js";
 import { AnimatePresence, motion } from 'framer-motion'
 import HamburgerButton from "./HamburgerButton.jsx";
+import { navigate } from "gatsby";
 
 function NavigationMobile() {
     const [activeDropdown, setActiveDropdown] = useState(null)
@@ -63,8 +64,8 @@ function NavigationMobile() {
                         >
                         <div className="h-0" />
                         {item.items.map((nav_link, index_inner) => (
-                            <li key={`${index_inner} inner`} className="transition-color ease duration-200 hover:bg-igem-dblue-highlight p-2 rounded-2xl">
-                                <a href={nav_link.route}>{nav_link.label}</a>
+                            <li key={`${index_inner} inner`} tabIndex="0" onClick={() => navigate(nav_link.route)} onKeyDown={() => navigate(nav_link.route)} className="transition-color ease duration-200 hover:bg-igem-dblue-highlight p-2 rounded-2xl">
+                                {nav_link.label}
                             </li>
                         ))}
                         </motion.ul>
