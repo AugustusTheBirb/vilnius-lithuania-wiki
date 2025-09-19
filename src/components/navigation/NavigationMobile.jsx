@@ -1,5 +1,5 @@
 import React, { useState } from "react"
-import { navigationData } from "./navigationData.js";
+import { navigationData } from "./navigationData.jsx";
 import {header_1_wave_alt, header_waves_alt, ixpose } from "../../static/images.js";
 import { AnimatePresence, motion } from 'framer-motion'
 import HamburgerButton from "./HamburgerButton.js";
