@@ -303,14 +303,14 @@ export function AccessibilityWidget({
       {/* Drawer Overlay */}
       {open && (
         <div
-          className="fixed inset-0 bg-transparent bg-opacity-50 z-[70]"
+          className={`${open ? "" : "hidden"} fixed inset-0 bg-transparent bg-opacity-50 z-[70]`}
           onClick={closeDrawer}
         />
       )}
 
       {/* Drawer */}
       <div
-        className={`fixed top-0 left-0 h-full w-80 bg-gray-300 transform transition-transform duration-300 ease-in-out z-[80] overflow-y-auto ${
+        className={`${open ? "" : "hidden"} fixed top-0 left-0 h-full w-80 bg-gray-300 transform transition-transform duration-300 ease-in-out z-[80] overflow-y-auto ${
           open ? "translate-x-0" : "-translate-x-full"
         }`}
       >
@@ -470,7 +470,7 @@ export function AccessibilityWidget({
           <div className="pr-3 pl-3 pb-3">
             <div className="flex bg-gray-100 rounded-lg p-1">
               <button
-                className={`flex-1 px-3 py-2 text-sm font-medium rounded-md transition-colors ignore-accessibility ${
+                className={` ${open ? "" : "hidden"} flex-1 px-3 py-2 text-sm font-medium rounded-md transition-colors ignore-accessibility ${
                   (typeof window !== "undefined" && localStorage.getItem("fontFamily")) === "Inter"
                     ? "bg-white text-gray-900 shadow-sm"
                     : "text-gray-700 hover:text-gray-900"

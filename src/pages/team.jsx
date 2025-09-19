@@ -15,7 +15,10 @@ function Team() {
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
   <Hero title="Team"/>
   <Paper showSideNav={false}>
-    <HexagonGrid cols={5} data={teamData}/>
+    <div className="w-full h-full">
+      <h2 className="text-[5rem] font-bold mb-4 text-center">Members</h2>
+      <HexagonGrid cols={5} data={teamData}/>
+    </div>
   </Paper>
   </div>
   <Footer />

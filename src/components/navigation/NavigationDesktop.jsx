@@ -110,7 +110,15 @@ function NavigationDesktop() {
                           }}
                         >
                           {item.items.map((sublink, i) => (
+                            <>
                             <tspan
+                              tabIndex={"0"}
+                              onKeyDown={(e) => {
+                                if (e.key === 'Enter' || e.key === ' ') {
+                                  e.preventDefault(); // Prevent space from scrolling page
+                                  navigate(sublink.route);
+                                }
+                              }}
                               key={i}
                               dy={i === 0 ? "-13px" : ""}
                               // dx={i === 0 ? "0" : "1rem"}
@@ -132,8 +140,10 @@ function NavigationDesktop() {
                                 pointerEvents: "auto",
                               }}
                             >
-                              {i==0 ? "" : " | " }{sublink.label}
+                              {sublink.label}
                             </tspan>
+                            {i !== item.items.length-1 && (<tspan> | </tspan>)}
+                            </>
                           ))}
                         </motion.textPath>
                       )}

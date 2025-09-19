@@ -1,7 +1,5 @@
 import React from "react";
 
-
-
 function HexagonGrid({cols, data, gutterSize='1rem'}) {
   
   const generateItemStyles = (index, cols) => {
@@ -37,14 +35,37 @@ function HexagonGrid({cols, data, gutterSize='1rem'}) {
                 paddingBottom: '90%'
               }}
             >
-              <img 
-                className="absolute inset-0 cursor-pointer transition-transform duration-300 ease-out hover:scale-105"
+              <div
+                className="group absolute inset-0 overflow-hidden cursor-pointer transition-transform"
                 style={{
-                  clipPath: 'polygon(75% 25%, 100% 50%, 75% 75%, 25% 75%, 0 50%, 25% 25%)',
+                  clipPath: 'polygon(75% 0%, 100% 50%, 75% 100%, 25% 100%, 0 50%, 25% 0%)',
                 }}
-                src = {item.image}
-              >
-              </img>
+                >
+                <img
+                  className="w-full h-full"
+                  src={item.image}
+                  alt=""
+                  style={{
+                    imageRendering: 'crisp-edges',
+                  }}
+                />
+                
+                <div
+                style={{ backgroundColor: 'rgba(0, 0, 0, 0.7)' }} 
+                className=" h-1/2 items-center absolute inset-0  bg-opacity-70 text-white flex flex-col p-4 transform translate-y-2/1 group-hover:translate-y-11/8 transition-transform duration-300 ease-out">
+                  <h3 className=" font-semibold text-lg mb-2">{item.name}</h3>
+                  <div className="space-y-1">
+                    {item.parts.map((part, partIndex) => (
+                      <span 
+                        key={partIndex}
+                        className="inline-block text-black bg-white bg-opxacity-20 px-2 py-1 rounded text-sm mr-1 mb-1"
+                      >
+                        {part}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
             </li>
           ))}
         </ul>
