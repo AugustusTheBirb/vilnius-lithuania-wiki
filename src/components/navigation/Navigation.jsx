@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
-import NavigationDesktop from "./NavigationDesktop.js"
-import NavigationMobile from "./NavigationMobile.js"
+import NavigationDesktop from "./NavigationDesktop.jsx"
+import NavigationMobile from "./NavigationMobile.jsx"
 
 function Navigation() {
     function useWindowWidth() {

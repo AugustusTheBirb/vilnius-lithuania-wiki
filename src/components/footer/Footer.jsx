@@ -1,7 +1,7 @@
 import React from "react";
-import Sponsors from "./Sponsors.js"
-import Socials from "./Socials.js";
-import { header_1_wave_alt } from "../../static/images";
+import Sponsors from "./Sponsors.jsx"
+import Socials from "./Socials.jsx";
+import { header_1_wave_alt } from "../../static/images.js";
 
 function Footer() {
     return (

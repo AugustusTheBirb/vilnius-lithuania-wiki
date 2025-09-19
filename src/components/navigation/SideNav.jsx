@@ -1,7 +1,7 @@
 import React, { useEffect, useState, useRef } from "react";
 import { Link as ScrollLink } from "react-scroll";
 import { tick } from "../../static/images.js";
-import SideNavLink from "./SideNavLink.js";
+import SideNavLink from "./SideNavLink.jsx";
 import { AnimatePresence, motion } from 'framer-motion'
 
 export function SideNav({ className }) {
@@ -127,9 +127,9 @@ export function SideNav({ className }) {
                   }}
                   transition={{ duration: 0.4, ease: "easeOut" }}
                   className={`
-        overflow-hidden
-        ${currentSection !== section.to ? "pointer-events-none" : ""}
-      `}
+                        overflow-hidden
+                        ${currentSection !== section.to ? "pointer-events-none" : ""}
+                    `}
                   aria-hidden={currentSection !== section.to}
                 >
                   {section.subsections?.map((subsection) => (

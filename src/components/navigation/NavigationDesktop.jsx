@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { navigationData } from "./navigationData.jsx";
+import { navigationData } from "./navigationData.js";
 import {header_1_wave_alt, header_waves_alt, ixpose } from "../../static/images.js";
 import { navigate } from "gatsby";
 
