@@ -16,7 +16,7 @@ function Team() {
   <Hero title="Team"/>
   <Paper showSideNav={false}>
     <div className="w-full h-full">
-      <h2 className="text-[5rem] font-bold mb-4 text-center">Members</h2>
+      <h2 className="text-[4rem] font-bold mb-4 text-center">Members</h2>
       <HexagonGrid cols={5} data={teamData}/>
     </div>
   </Paper>

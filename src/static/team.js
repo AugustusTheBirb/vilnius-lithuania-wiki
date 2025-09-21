@@ -32,7 +32,7 @@ export const teamData = [
     {
       "image": "https://static.igem.wiki/teams/5780/team/cropped-igem-profiliai-6.webp",
       "name": "Povilas Kruopis",
-      "parts": ["Wet Lab Instructor"],
+      "parts": ["Instructor", "Wet Lab Lead"],
       "linkedInLink": "https://www.linkedin.com/in/member6"
     },
     {
