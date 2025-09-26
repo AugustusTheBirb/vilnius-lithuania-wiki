@@ -8,47 +8,83 @@ import Paper from "../components/paper"
 
 const IndexPage = () => {
   return (
-    <body className="">
-
+    <>
     <Navigation/>
     <AccessibilityWidget />
     <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
       <Hero title="Description"/>
       <Paper  className="text-justify" >
-      <h2 className="text-4xl font-bold mb-4" id="heading 0">Plasmids</h2>
-        <div style={{  overflowX: "auto", WebkitOverflowScrolling: "touch",}}>
-        <table className="text-base min-w-full border-collapse border border-gray-300 my-4">
-        <thead className="text-center">
-        <tr><th className="px-4 py-2 border border-gray-300 font-semibold bg-gray-50">Plasmid name</th><th className="px-4 py-2 border border-gray-300 font-semibold bg-gray-50">Characteristics</th><th className="px-4 py-2 border border-gray-300 font-semibold bg-gray-50">Purpose</th><th className="px-4 py-2 border border-gray-300 font-semibold bg-gray-50">Source</th></tr>
-        </thead>
-        <tbody>
-        <tr><td className="px-4 py-2 border border-gray-300">pMIIS793</td><td className="px-4 py-2 border border-gray-300"></td><td className="px-4 py-2 border border-gray-300">Expression of TaTasR with N-terminal Twin-StrepII-Sumo tag, PCR template for TaTasR gene amplification</td><td className="px-4 py-2 border border-gray-300">Zhang Feng lab, MIT</td></tr>
-        <tr><td className="px-4 py-2 border border-gray-300">pMIIS794</td><td className="px-4 py-2 border border-gray-300"></td><td className="px-4 py-2 border border-gray-300">Expression of TaTasR TIGRNAs</td><td className="px-4 py-2 border border-gray-300">Zhang Feng lab, MIT</td></tr>
-        <tr><td className="px-4 py-2 border border-gray-300">Sap1-J04450</td><td className="px-4 py-2 border border-gray-300"></td><td className="px-4 py-2 border border-gray-300">Backbone for Lvl0 construct assembly</td><td className="px-4 py-2 border border-gray-300">iGEM 2025 Distribution Kit</td></tr>
-        <tr><td className="px-4 py-2 border border-gray-300">pET-28b(+)</td><td className="px-4 py-2 border border-gray-300">ori ColE1, lacI, T7 promoter, KanR</td><td className="px-4 py-2 border border-gray-300">Backbone for Lvl1 construct assembly</td><td className="px-4 py-2 border border-gray-300">VU LSC Institute of Biochemistry</td></tr>
-        <tr><td className="px-4 py-2 border border-gray-300">pJUMP29-1C(sfGFP)</td><td className="px-4 py-2 border border-gray-300">ori pBBR322, sfGFP selection marker, KanR</td><td className="px-4 py-2 border border-gray-300">Backbone for Lvl1 construct assembly</td><td className="px-4 py-2 border border-gray-300">iGEM 2025 Distribution Kit</td></tr>
-        <tr><td className="px-4 py-2 border border-gray-300">pAll\_Targets</td><td className="px-4 py-2 border border-gray-300">ori ColE1, AmpR</td><td className="px-4 py-2 border border-gray-300">Template for RPA reactions containing RecA, EF-Tu and rpsM genes for primer testing</td><td className="px-4 py-2 border border-gray-300">Twist Bioscience</td></tr>
-        </tbody>
-        </table>
-        </div>
-      <h2 className="text-4xl font-bold mb-4" id="heading 1">Site Dirrected Mutagenesis primer </h2>
-      <p>The supercalifragilisticexpialidociousextravaganzamagnificent creature displayed incomprehensibilityextraordinaire behavior. This antidisestablishmentarianismcounterrevolutionary movement promoted floccinaucinihilipilificationanticonstitutionally principles throughout the pseudopseudohypoparathyroidismsuperciliousness community.</p>
-      <p>The supercalifragilisticexpialidociousextravaganzamagnificent creature displayed incomprehensibilityextraordinaire behavior. This antidisestablishmentarianismcounterrevolutionary movement promoted floccinaucinihilipilificationanticonstitutionally principles throughout the pseudopseudohypoparathyroidismsuperciliousness community.</p>
-      <h2 className="text-4xl font-bold mb-4" id="heading 2">Site Dirrected Mutagenesis primer </h2>
-      <p>penfienfoiaenfoianfoiasoufhaoiefghaiuefhaofehaeeiuofhaoueifhaiuefbaoiefbaohiefbahiefbahiebfhiaebfhoaiebfiaebfioaebfoiabfhoabef</p>
-      <p>penfienfoiaenfoianfoiasoufhaoiefghaiuefhaofehaeeiuofhaoueifhaiuefbaoiefbaohiefbahiefbahiebfhiaebfhoaiebfiaebfioaebfoiabfhoabef</p>
+      <h2 className="text-4xl font-bold mb-4" id="heading 0">Why I Love the iGEM Competition</h2>
 
-      <h2 className="text-4xl font-bold mb-4" id="heading 3">primer </h2>
-      <p>penfienfoiaenfoianfoiasoufhaoiefghaiuefhaofehaeeiuofhaoueifhaiuefbaoiefbaohiefbahiefbahiebfhiaebfhoaiebfiaebfioaebfoiabfhoabef</p>
-      <p>penfienfoiaenfoianfoiasoufhaoiefghaiuefhaofehaeeiuofhaoueifhaiuefbaoiefbaohiefbahiefbahiebfhiaebfhoaiebfiaebfioaebfoiabfhoabef</p>
+      <p>The International Genetically Engineered Machine (iGEM) competition is absolutely extraordinary! It represents the pinnacle of undergraduate synthetic biology education and innovation. This competition transforms young minds into scientific pioneers who dare to dream big and engineer solutions for humanity's greatest challenges.</p>
 
+      <p>What makes iGEM truly spectacular is how it brings together brilliant students from around the globe, creating a vibrant community of future scientists and engineers. The collaborative spirit is infectious - teams share knowledge, resources, and inspiration across continents, fostering international cooperation that transcends borders and cultural barriers.</p>
+
+      <p>The breadth of projects in iGEM is mind-blowing. From developing novel biosensors to creating sustainable biofuels, from designing innovative drug delivery systems to engineering organisms that can clean environmental pollutants - the creativity and ambition of participants never ceases to amaze me. Each year, teams push the boundaries of what's possible in synthetic biology.</p>
+
+      <p>I'm particularly passionate about how iGEM emphasizes responsible innovation. The competition doesn't just focus on technical achievements; it also prioritizes safety, ethics, and societal impact. Teams must engage with their communities, consider the implications of their work, and develop comprehensive human practices components that demonstrate thoughtful consideration of their project's broader context.</p>
+
+      <p>The educational value of iGEM is immeasurable. Students don't just learn textbook concepts - they experience the full research lifecycle from ideation to implementation. They learn to troubleshoot experiments, analyze data, present findings, and defend their work to panels of experts. These skills are invaluable for any future scientific career.</p>
+
+      <p>The mentorship aspect of iGEM creates lasting bonds between students and faculty advisors. These relationships often extend far beyond the competition, opening doors to graduate school opportunities, research collaborations, and lifelong professional networks. The competition serves as a launching pad for countless scientific careers.</p>
+
+      <p>Perhaps most importantly, iGEM demonstrates that synthetic biology can be a force for good in the world. Teams consistently tackle pressing global issues like climate change, food security, healthcare accessibility, and environmental sustainability. This competition proves that young people, given the right tools and support, can develop genuinely impactful solutions.</p>
+
+      <p>The Giant Jamboree is the crown jewel of the iGEM experience - thousands of passionate students gathering to share their discoveries, learn from each other, and celebrate the future of synthetic biology. The energy at these events is absolutely electric, with presentations ranging from highly technical research talks to creative artistic interpretations of biological systems.</p>
+
+      <p>iGEM also champions open science and standardization through the BioBrick system. This approach to modular biological engineering has revolutionized how we think about designing biological systems, making synthetic biology more accessible and reproducible for researchers worldwide.</p>
+
+      <p>The competition's commitment to inclusion and diversity ensures that voices from all backgrounds contribute to the future of biotechnology. Teams from every continent participate, bringing unique perspectives and addressing local challenges while contributing to global knowledge.</p>
+
+      <h2 className="text-4xl font-bold mb-4" id="heading 1">Why I Love the iGEM Competition</h2>
+
+      <p>The International Genetically Engineered Machine (iGEM) competition is absolutely extraordinary! It represents the pinnacle of undergraduate synthetic biology education and innovation. This competition transforms young minds into scientific pioneers who dare to dream big and engineer solutions for humanity's greatest challenges.</p>
+
+      <p>What makes iGEM truly spectacular is how it brings together brilliant students from around the globe, creating a vibrant community of future scientists and engineers. The collaborative spirit is infectious - teams share knowledge, resources, and inspiration across continents, fostering international cooperation that transcends borders and cultural barriers.</p>
+
+      <p>The breadth of projects in iGEM is mind-blowing. From developing novel biosensors to creating sustainable biofuels, from designing innovative drug delivery systems to engineering organisms that can clean environmental pollutants - the creativity and ambition of participants never ceases to amaze me. Each year, teams push the boundaries of what's possible in synthetic biology.</p>
+
+      <p>I'm particularly passionate about how iGEM emphasizes responsible innovation. The competition doesn't just focus on technical achievements; it also prioritizes safety, ethics, and societal impact. Teams must engage with their communities, consider the implications of their work, and develop comprehensive human practices components that demonstrate thoughtful consideration of their project's broader context.</p>
+
+      <p>The educational value of iGEM is immeasurable. Students don't just learn textbook concepts - they experience the full research lifecycle from ideation to implementation. They learn to troubleshoot experiments, analyze data, present findings, and defend their work to panels of experts. These skills are invaluable for any future scientific career.</p>
+
+      <p>The mentorship aspect of iGEM creates lasting bonds between students and faculty advisors. These relationships often extend far beyond the competition, opening doors to graduate school opportunities, research collaborations, and lifelong professional networks. The competition serves as a launching pad for countless scientific careers.</p>
+
+      <p>Perhaps most importantly, iGEM demonstrates that synthetic biology can be a force for good in the world. Teams consistently tackle pressing global issues like climate change, food security, healthcare accessibility, and environmental sustainability. This competition proves that young people, given the right tools and support, can develop genuinely impactful solutions.</p>
+
+      <p>The Giant Jamboree is the crown jewel of the iGEM experience - thousands of passionate students gathering to share their discoveries, learn from each other, and celebrate the future of synthetic biology. The energy at these events is absolutely electric, with presentations ranging from highly technical research talks to creative artistic interpretations of biological systems.</p>
+
+      <p>iGEM also champions open science and standardization through the BioBrick system. This approach to modular biological engineering has revolutionized how we think about designing biological systems, making synthetic biology more accessible and reproducible for researchers worldwide.</p>
+
+      <p>The competition's commitment to inclusion and diversity ensures that voices from all backgrounds contribute to the future of biotechnology. Teams from every continent participate, bringing unique perspectives and addressing local challenges while contributing to global knowledge.</p>
+      <h2 className="text-4xl font-bold mb-4" id="heading 2">Why I Love the iGEM Competition</h2>
+
+      <p>The International Genetically Engineered Machine (iGEM) competition is absolutely extraordinary! It represents the pinnacle of undergraduate synthetic biology education and innovation. This competition transforms young minds into scientific pioneers who dare to dream big and engineer solutions for humanity's greatest challenges.</p>
+
+      <p>What makes iGEM truly spectacular is how it brings together brilliant students from around the globe, creating a vibrant community of future scientists and engineers. The collaborative spirit is infectious - teams share knowledge, resources, and inspiration across continents, fostering international cooperation that transcends borders and cultural barriers.</p>
+
+      <p>The breadth of projects in iGEM is mind-blowing. From developing novel biosensors to creating sustainable biofuels, from designing innovative drug delivery systems to engineering organisms that can clean environmental pollutants - the creativity and ambition of participants never ceases to amaze me. Each year, teams push the boundaries of what's possible in synthetic biology.</p>
+
+      <p>I'm particularly passionate about how iGEM emphasizes responsible innovation. The competition doesn't just focus on technical achievements; it also prioritizes safety, ethics, and societal impact. Teams must engage with their communities, consider the implications of their work, and develop comprehensive human practices components that demonstrate thoughtful consideration of their project's broader context.</p>
+
+      <p>The educational value of iGEM is immeasurable. Students don't just learn textbook concepts - they experience the full research lifecycle from ideation to implementation. They learn to troubleshoot experiments, analyze data, present findings, and defend their work to panels of experts. These skills are invaluable for any future scientific career.</p>
+
+      <p>The mentorship aspect of iGEM creates lasting bonds between students and faculty advisors. These relationships often extend far beyond the competition, opening doors to graduate school opportunities, research collaborations, and lifelong professional networks. The competition serves as a launching pad for countless scientific careers.</p>
+
+      <p>Perhaps most importantly, iGEM demonstrates that synthetic biology can be a force for good in the world. Teams consistently tackle pressing global issues like climate change, food security, healthcare accessibility, and environmental sustainability. This competition proves that young people, given the right tools and support, can develop genuinely impactful solutions.</p>
+
+      <p>The Giant Jamboree is the crown jewel of the iGEM experience - thousands of passionate students gathering to share their discoveries, learn from each other, and celebrate the future of synthetic biology. The energy at these events is absolutely electric, with presentations ranging from highly technical research talks to creative artistic interpretations of biological systems.</p>
+
+      <p>iGEM also champions open science and standardization through the BioBrick system. This approach to modular biological engineering has revolutionized how we think about designing biological systems, making synthetic biology more accessible and reproducible for researchers worldwide.</p>
+
+      <p>The competition's commitment to inclusion and diversity ensures that voices from all backgrounds contribute to the future of biotechnology. Teams from every continent participate, bringing unique perspectives and addressing local challenges while contributing to global knowledge.</p>
 
         </Paper>
     </div>
     
     <Footer />
     
-    </body>
+    </>
   )
 }
 

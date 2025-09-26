@@ -1,7 +1,37 @@
-import React from "react";
+import React, { useState, useEffect } from "react";
 
 function HexagonGrid({cols, data, gutterSize='1rem'}) {
-  
+  const [dynamicCols, setDynamicCols] = useState(cols);
+  const [activeItems, setActiveItems] = useState(new Set());
+
+  useEffect(() => {
+    const calculateCols = () => {
+      const screenWidth = window.innerWidth;
+      const targetColWidth = 250;
+      const calculatedCols = Math.floor(screenWidth / targetColWidth);
+      return Math.min(Math.max(calculatedCols, 1), 5);
+    };
+
+    const handleResize = () => {
+      setDynamicCols(calculateCols());
+    };
+
+    setDynamicCols(calculateCols());
+    window.addEventListener('resize', handleResize);
+
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
+
+  const toggleItem = (index) => {
+    const newActiveItems = new Set(activeItems);
+    if (newActiveItems.has(index)) {
+      newActiveItems.delete(index);
+    } else {
+      newActiveItems.add(index);
+    }
+    setActiveItems(newActiveItems);
+  };
+
   const generateItemStyles = (index, cols) => {
     const rowCounter = Math.floor(index / cols) + 1;
     const columnIndex = (index % cols) + 1;
@@ -22,7 +52,7 @@ function HexagonGrid({cols, data, gutterSize='1rem'}) {
           className="w-full relative p-0 m-0 grid"
           style={{
             listStyleType: 'none',
-            gridTemplateColumns: `repeat(${cols}, 1fr 2fr) 1fr`,
+            gridTemplateColumns: `repeat(${dynamicCols}, 1fr 2fr) 1fr`,
             gridGap: `${gutterSize} calc(${gutterSize} * 2)`,
           }}
         >
@@ -31,7 +61,7 @@ function HexagonGrid({cols, data, gutterSize='1rem'}) {
               key={index} 
               className="relative h-0 drop-shadow-sm"
               style={{
-                ...generateItemStyles(index, cols),
+                ...generateItemStyles(index, dynamicCols),
                 paddingBottom: '90%'
               }}
             >
@@ -40,6 +70,7 @@ function HexagonGrid({cols, data, gutterSize='1rem'}) {
                 style={{
                   clipPath: 'polygon(75% 0%, 100% 50%, 75% 100%, 25% 100%, 0 50%, 25% 0%)',
                 }}
+                onClick={() => toggleItem(index)}
                 >
                 <img
                   className="w-full h-full"
@@ -48,11 +79,14 @@ function HexagonGrid({cols, data, gutterSize='1rem'}) {
                   style={{
                     imageRendering: 'crisp-edges',
                   }}
+                  loading="lazy"
                 />
                 
                 <div
-                style={{ backgroundColor: 'rgba(0, 0, 0, 0.7)' }} 
-                className=" h-1/2 items-center absolute inset-0  bg-opacity-70 text-white flex flex-col p-4 transform translate-y-2/1 group-hover:translate-y-11/8 transition-transform duration-300 ease-out">
+                style={{ backgroundColor: 'rgba(0, 0, 0, 0.7)' }}
+                className={`h-1/2 items-center absolute inset-0 bg-opacity-70 text-white flex flex-col p-4 transform transition-transform duration-300 ease-out ${
+                  activeItems.has(index) ? 'translate-y-full' : 'translate-y-2/1 group-hover:translate-y-full'
+                }`}>
                   <h3 className=" font-semibold text-lg mb-2">{item.name}</h3>
                   <div className="space-y-1">
                     {item.parts.map((part, partIndex) => (

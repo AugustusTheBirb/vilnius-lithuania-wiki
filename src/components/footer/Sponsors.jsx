@@ -9,7 +9,7 @@ function Sponsors() {
                 <img src={logo_igem} className="h-30 md:h-50 lg:h-70" />
             </div>
             <div className="my-auto w-2 h-3/4 bg-igem-blue opacity-25 rounded-2xl"></div>
-            <div className="grid grid-cols-2 justify-centeritems-center w-full">
+            <div className="grid grid-cols-2 justify-center items-center w-full">
                 <img src={sponsor_gmc} className="w-1/2" alt="" />
                 <img src={sponsor_vu} className="w-1/2" alt="" />
                 <img src={sponsor_milenia} className="w-1/2" alt="" />
