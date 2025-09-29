@@ -50,7 +50,9 @@ function NavigationDesktop() {
         <img
           src={ixpose}
           alt="ixpose logo"
-          className="mt-2 h-20 object-cover z-30"
+          className="mt-2 h-20 object-cover z-50 cursor-pointer"
+          tabIndex={0}
+          onClick={(e) => {e.preventDefault(); navigate("/")}}
         />
         <ul className="flex z-30 gap-5">
           

@@ -6,6 +6,11 @@ module.exports = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        'inter': ['Inter', 'sans-serif'],
+        'atkinson': ['AtkinsonHyperlegible', 'sans-serif'],
+        'opendyslexic': ['OpenDyslexic', 'sans-serif'],
+      },
       colors: {
         "igem-black": "#171717",
         "igem-dred": "#761113",
