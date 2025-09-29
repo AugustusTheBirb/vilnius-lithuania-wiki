@@ -4,14 +4,15 @@ const AnimatedPath = ({
   pathData, 
   strokeColor = "var(--color-igem-blue)", 
   strokeWidth = 3,
-  viewBox = "0 0 400 300",
   width = 400,
   height = 300,
+  viewBox = `0 0 400 300`,
   className = "",
   startTrigger = 0.9,
   endTrigger = 0.4,
   strokeLinecap = "round",
-  strokeLinejoin = "round"
+  strokeLinejoin = "round",
+  text = {x: 50, y: 330, content: "Finland"}
 }) => {
   const svgRef = useRef(null);
   const pathRef = useRef(null);
@@ -72,6 +73,7 @@ const AnimatedPath = ({
         strokeLinecap={strokeLinecap}
         strokeLinejoin={strokeLinejoin}
       />
+      <text x={text.x} y={text.y} font-family="Arial" font-size="40" fill="white">{text.content}</text>
     </svg>
   );
 };
