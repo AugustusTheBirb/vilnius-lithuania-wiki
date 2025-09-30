@@ -28,13 +28,12 @@ export const navigationData = [
       { label: "Hardware", route: "/hardware" },
       { label: "Software", route: "/software" },
       { label: "Model", route: "/model" },
-      { label: "Map", route: "/map" }
     ]
   },
   {
     category: "Human Practices",
     items: [
-      { label: "Integrated Human Practices", route: "/integrated-human-practices" },
+      { label: "Integrated Human Practices", route: "/human-practices" },
       { label: "Education", route: "/education" },
       { label: "Inclusivity", route: "/inclusivity" }
     ]

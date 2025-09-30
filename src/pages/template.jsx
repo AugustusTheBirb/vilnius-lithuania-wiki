@@ -4,6 +4,7 @@ import { AccessibilityWidget } from "../components/accesibillity/AccesibillityWi
 import Footer from "../components/footer/Footer"
 import Hero from "../components/Hero"
 import Paper from "../components/paper"
+import {Link as ScrollLink} from 'react-scroll'
 
 function Template() {
   return(
