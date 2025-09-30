@@ -114,6 +114,7 @@ function NavigationDesktop() {
                           {item.items.map((sublink, i) => (
                             <>
                             <tspan
+                              className="focus:outline-none focus-visible:underline focus-visible:decoration-2"
                               tabIndex={"0"}
                               onKeyDown={(e) => {
                                 if (e.key === 'Enter' || e.key === ' ') {

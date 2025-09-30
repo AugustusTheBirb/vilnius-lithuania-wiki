@@ -2,7 +2,7 @@
 
 @font-face {
     font-family: "Inter";
-    src: url("https://static.igem.wiki/teams/5780/fonts/inter-variablefont-opsz-wght.ttf") format("truetype");
+    src: url("https://static.igem.wiki/teams/5780/fonts/nunitosans.ttf") format("truetype");
     font-weight: 100 900;
     font-style: normal;
     font-display: swap;
@@ -10,7 +10,7 @@
   
   @font-face {
     font-family: "Inter";
-    src: url("https://static.igem.wiki/teams/5780/fonts/inter-italic-variablefont-opsz-wght.ttf") format("truetype");
+    src: url("https://static.igem.wiki/teams/5780/fonts/nunitosans-italic.ttf") format("truetype");
     font-weight: 100 900;
     font-style: italic;
     font-display: swap;
