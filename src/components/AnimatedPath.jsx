@@ -59,8 +59,6 @@ const AnimatedPath = ({
   return (
     <svg
       ref={svgRef}
-      width={width}
-      height={height}
       viewBox={viewBox}
       className={className}
     >
@@ -73,7 +71,7 @@ const AnimatedPath = ({
         strokeLinecap={strokeLinecap}
         strokeLinejoin={strokeLinejoin}
       />
-      <text x={text.x} y={text.y} font-family="Arial" font-size={text.fontSize} fill="white">{text.content}</text>
+      <text x={text.x} y={text.y} fontFamily="Arial" fontSize={text.fontSize} fill="white">{text.content}</text>
     </svg>
   );
 };

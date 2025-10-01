@@ -76,9 +76,6 @@ function HexagonGrid({cols, data, gutterSize='1rem'}) {
                   className="w-full h-full"
                   src={item.image}
                   alt=""
-                  style={{
-                    imageRendering: 'crisp-edges',
-                  }}
                   loading="lazy"
                 />
                 

@@ -20,10 +20,13 @@ function SideNavLink({section, currentSection, extraClasses, subsection=false}) 
             : "pr-4 text-igem-black hover:text-gray-900 hover:bg-gray-100"
         }
         ${extraClasses ? extraClasses : ""}
-        ${!subsection && currentSection === section.to ? "font-bold" : ""}
+        ${currentSection === section.to ? "font-bold" : ""}
+        ${subsection ? "pl-4" : ""}
+        ${subsection && currentSection == section.to ? "bg-gray-200" : ""}
+
         `}
         >
-            {(<svg
+            {!subsection && (<svg
             className={`h-4 w-[1.4rem] flex-shrink-0 transition-all duration-300 ${
                 currentSection === section.to
                 ? "translate-x-6 opacity-100"
@@ -41,7 +44,7 @@ function SideNavLink({section, currentSection, extraClasses, subsection=false}) 
             <path d="M0 0 2 0 6 5 2 10 0 10 4 5 0 0" />
             </svg>)}
 
-            <svg
+            {!subsection && (<svg
             className={`mr-2 h-4 flex-shrink-0 transition-all duration-300 ${
                 currentSection === section.to ? "translate-x-5" : ""
             }`}
@@ -54,12 +57,12 @@ function SideNavLink({section, currentSection, extraClasses, subsection=false}) 
             xmlns="http://www.w3.org/2000/svg"
             >
             <path d={`M0 0 5 0 9 5 5 10 0 10 4 5 0 0`} />
-            </svg>
+            </svg>)}
             
           <span
             className={`${
-              currentSection === section.to ? "translate-x-4" : ""
-            } transition-transform ${subsection ? "text-2xl" : "text-2xl"} leading-relaxed`}
+              currentSection === section.to && !subsection ? "translate-x-4" : ""
+            } transition-transform ${subsection ? "text-lg font-normal" : "text-2xl"} leading-relaxed`}
           >
             {section.name}
           </span>

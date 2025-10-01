@@ -45,5 +45,5 @@ export const
     team_18 = `https://static.igem.wiki/teams/5780/team/cropped-igem-profiliai-18.webp`,
     team_19 = `https://static.igem.wiki/teams/5780/team/cropped-igem-profiliai-19.webp`,
     low_freq_background = `https://static.igem.wiki/teams/5780/backgrounds/imag.webp`,
-    high_freq_background = `https://static.igem.wiki/teams/5780/backgrounds/small.svg`;
+    high_freq_background = `https://static.igem.wiki/teams/5780/backgrounds/background-grid.svg`;
     
