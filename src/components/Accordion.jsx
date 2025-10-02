@@ -25,7 +25,7 @@ const AccordionItem = ({ title, content, isOpen, onToggle }) => {
             className="overflow-hidden"
           >
             <div className="px-6 py-4 rounded-xl bg-gray-50">
-              <div className="text-gray-700">
+              <div className="text-gray-7900">
                 {content}
               </div>
             </div>
@@ -36,7 +36,7 @@ const AccordionItem = ({ title, content, isOpen, onToggle }) => {
   );
 };
 
-const Accordion = ({ items, allowMultiple = true }) => {
+const Accordion = ({ children, allowMultiple = true }) => {
   const [openIndexes, setOpenIndexes] = useState([]);
 
   const handleToggle = (index) => {
@@ -53,13 +53,15 @@ const Accordion = ({ items, allowMultiple = true }) => {
     }
   };
 
+  const childrenArray = React.Children.toArray(children);
+
   return (
     <div className="rounded-lg overflow-hidden">
-      {items.map((item, index) => (
+      {childrenArray.map((child, index) => (
         <AccordionItem
           key={index}
-          title={item.title}
-          content={item.content}
+          title={child.props.title}
+          content={child.props.children}
           isOpen={openIndexes.includes(index)}
           onToggle={() => handleToggle(index)}
         />
