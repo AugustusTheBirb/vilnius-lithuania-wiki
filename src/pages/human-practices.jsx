@@ -29,21 +29,18 @@ function HumanPractices() {
 <LI><Strong>Integrity – transparency and reliability in scientific research.</Strong></LI>
 <P>At every stage, we prioritized openness and credibility. In experiments, meetings, and presentations, we strived to share information accurately and fairly, ensuring that our data reflected actual outcomes. By being transparent and consistent, we built trust with scientists, stakeholders, and the public. Integrity became the foundation of both our research and our relationships.</P>
 <LI><Strong>Mindfulness – responsibility to society and the environment.</Strong></LI>
-</OL>
 <P>From the beginning, we acknowledged our responsibility to all those affected by <Strong>IXPOSE</Strong>. We carefully considered the ethical, social, and ecological impact of our decisions. We aimed to create benefits without causing harm. This awareness guided us in designing solutions that are scientifically valuable, sustainable, socially relevant, and accessible to those who need them most.</P>
-<OL>
 <LI><Strong>Participation – involvement of stakeholders and communities.</Strong></LI>
 <P>From the outset, we emphasized the importance of engaging stakeholders and the community in shaping our project. By soliciting feedback, exchanging ideas, and fostering open dialogue, we incorporated diverse perspectives into our work. This collaborative approach enhanced the project's impact and fostered shared responsibility and ownership.</P>
 <LI><Strong>Accountability – ethical and honest scientific practice.</Strong></LI>
-</OL>
 <P>Throughout our journey, we have committed to upholding integrity and adhering to ethical standards. We recognized that responsible scientific practice requires meticulous data collection and analysis, as well as accountability for how results are communicated and interpreted. By documenting our process transparently and critically evaluating our choices, we ensured others could confidently rely on our work.</P>
-<OL>
 <LI><Strong>Collaboration – inclusiveness and teamwork.</Strong></LI>
 <P>We recognized early that meaningful impact requires collaboration. Our team brought diverse perspectives from academia, society, and other sectors, integrating them into our decision-making process. By working closely with healthcare professionals and academics, we learned that diversity and openness foster innovation and produce more comprehensive solutions.</P>
 <P>Each team member contributed their expertise, and decisions were reached through discussion and consensus, strengthening team cohesion and ensuring the project met societal needs. Collaborating with external partners taught a key lesson: that true success comes when every voice is genuinely heard and valued.</P>
 <LI><Strong>Transformation – continuous improvement and real impact.</Strong></LI>
-</OL>
 <P>For us, transformation meant constant refinement and striving for tangible impact. By integrating feedback from experts and the public, we adapted our activities, explored new solutions, and embraced challenges. Each improvement advanced sustainable, meaningful outcomes that were both scientifically valued and socially beneficial.</P>
+
+</OL>
 <P>Building on a strong foundation allowed us to set clear goals, define effective strategies, and elevate the direction of <Strong>IXPOSE</Strong>. Through our Integrated Human Practices (IHP) approach, we achieved measurable effects – enhancing both our project and the community’s understanding of synthetic biology.</P>
 <H2 id="heading 2">Key Components of IHP</H2>
 <P>To ensure IXPOSE was both scientifically rigorous and socially relevant, we rooted our work in Integrated Human Practices. This approach enabled us to consult domain experts, engage end-users, and collaborate with community stakeholders, thereby creating a continuous feedback loop that guided each step of the development process. By combining technical expertise with real-world insights, we optimized our design, anticipated challenges, and ensured the project addressed genuine societal needs.</P>

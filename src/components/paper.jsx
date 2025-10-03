@@ -10,17 +10,7 @@ function Paper({ children, showSideNav=true}) {
           backgroundRepeat: 'repeat-y',
           backgroundSize: '100% auto'
         }} className="relative z-10 grid grid-cols-16 w-full justify-center bg-igem-white">
-          {/* <div
-          style={{
-            WebkitMaskImage: `url(${white_wave})`,
-            WebkitMaskRepeat: "no-repeat",
-            WebkitMaskSize: "100% 100%",
-            maskImage: `url(${white_wave})`,
-            maskRepeat: "no-repeat",
-            maskSize: "100% 100%",
-          }}
-          className="col-span-full relative z-5 w-full h-16 md:h-32 object-fill"
-        ></div> */}
+          <div className="w-full absolute top-0 col-span-full h-40 -translate-y-2 bg-gradient-to-b from-white to-transparent"></div>
 
           {showSideNav && <SideNav />}
           {<main

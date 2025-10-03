@@ -6,14 +6,17 @@ export const H2 = ({ children, id }) => (
   <h2 className="text-4xl font-bold mt-4 mb-2 " id={id}>
     {children}
   </h2>
-  <div className='h-1 mb-1 w-full bg-igem-blue rounded-full'></div>
+  <div className='h-1 mb-1 w-full bg-igem-dblue-highlight rounded-full'></div>
   </>
 );
 
 export const H3 = ({ children, id }) => (
-  <h3 className="text-2xl font-bold my-4" id={id}>
+  <h3 className="text-2xl font-bold mt-4 mb-2 w-fit" id={id}>
     {children}
+    <div className='h-1 mt-1 w-full bg-igem-blue rounded-full'></div>
+
   </h3>
+  
 );
 
 export const P = ({ children }) => (

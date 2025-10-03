@@ -2,7 +2,7 @@ export const teamData = [
     {
       "image": "https://static.igem.wiki/teams/5780/team/igem-profiliai-1.webp",
       "name": "Petras Radžiūnas",
-      "parts": ["Wet Lab Lead", "Dry Lab"],
+      "parts": ["Wet Lab", "Dry Lab Lead"],
       "linkedInLink": "https://www.linkedin.com/in/member1"
     },
     {
