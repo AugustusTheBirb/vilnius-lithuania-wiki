@@ -61,6 +61,7 @@ const AnimatedPath = ({
       ref={svgRef}
       viewBox={viewBox}
       className={className}
+      preserveAspectRatio="xMidYMid meet"
     >
       <path
         ref={pathRef}
