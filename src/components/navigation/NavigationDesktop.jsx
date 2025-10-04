@@ -133,12 +133,10 @@ function NavigationDesktop() {
                               onMouseLeave={() => setHovered(null)}
                               style={{
                                 padding: "1rem",
-                                filter: `
-                                  ${hovered === i
-                                    ? "drop-shadow(0 0 3px white)"
-                                    : "none"}
-                                    `,
-                                transition: "filter 0.1s ease",
+                                textDecoration: hovered === i ? "underline" : "",
+                                textDecorationThickness: hovered === i ? "2px" : "auto",
+                                textUnderlineOffset: "3px",
+                                transition: "text-decoration 0.1s ease",
                                 cursor: "pointer",
                                 pointerEvents: "auto",
                               }}

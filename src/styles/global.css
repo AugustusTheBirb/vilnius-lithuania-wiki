@@ -91,7 +91,9 @@
    .inverted-mode {
     filter: invert(100%);
   }
-
+  html {
+    font-size: 16px; /* Force a consistent base size */
+  }
 
 @theme {
 

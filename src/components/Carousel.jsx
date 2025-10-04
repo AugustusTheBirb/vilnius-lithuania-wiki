@@ -22,14 +22,14 @@ const Carousel = ({ images }) => {
   };
 
   return (
-    <div className="overflow-visible relative h-[min(70vh,30rem)] my-6 rounded-2xl shadow-lg  bg-gray-100">
+    <div className="overflow-visible relative p-4 pb-9 h-[min(70vh,40rem)] my-6 rounded-2xl shadow-lg  bg-gray-100">
       <div className="overflow-hidden rounded-xl px-4 relative flex justify-center align-center w-full h-full">
         <AnimatePresence mode="wait" custom={direction}>
           <motion.img
             key={currentIndex}
             src={images[currentIndex]}
             alt={`Slide ${currentIndex + 1}`}
-            className="max-w-[90vw] max-h-[min(70vh,30rem)] w-auto h-auto object-contain"
+            className="max-w-[70vw] max-h-[min(70vh,40rem)] w-auto h-auto object-contain"
             custom={direction}
             initial={{ opacity: 0, x: direction * 100 }}
             animate={{ opacity: 1, x: 0 }}
@@ -57,7 +57,7 @@ const Carousel = ({ images }) => {
         </svg>
       </button>
 
-      <div className="p-2 bg-white rounded-full absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2">
+      <div className="p-2 bg-white rounded-full absolute bottom-1 left-1/2 -translate-x-1/2 flex gap-2">
         {images.map((_, i) => (
           <button
             key={i}
