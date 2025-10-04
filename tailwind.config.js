@@ -20,6 +20,7 @@ module.exports = {
         'inter': ['Inter', 'sans-serif'],
         'atkinson': ['AtkinsonHyperlegible', 'sans-serif'],
         'opendyslexic': ['OpenDyslexic', 'sans-serif'],
+        'nunito' : ['Nunito', 'sans-serif']
       },
       colors: {
         "igem-black": "#171717",

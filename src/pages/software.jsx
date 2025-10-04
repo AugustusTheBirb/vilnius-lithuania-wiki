@@ -1,18 +1,26 @@
-import * as React from "react"
-import '../styles/global.css'
+import React from "react";
 import Navigation from "../components/navigation/Navigation"
+import { AccessibilityWidget } from "../components/accesibillity/AccesibillityWidget"
+import Footer from "../components/footer/Footer"
+import Hero from "../components/Hero"
+import Paper from "../components/paper"
+import {Link as ScrollLink} from 'react-scroll'
+import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
 
-const Software = () => {
-  return (
-    <>
-    <Navigation/>
-    <main className="">
-      <h1 className="bg-igem-white">Software</h1>
-    </main>
-    </>
-  )
-}
+function Software() {
+  return(
+  <>
+  <Navigation />
+  <AccessibilityWidget />
+  <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
+  <Hero title="Software"/>
+  <Paper showSideNav={true}>
+
+  </Paper>
+  </div>
+  <Footer />
+  </>
+
+)}
 
 export default Software
-
-export const Head = () => <title>Software</title>

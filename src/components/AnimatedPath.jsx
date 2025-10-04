@@ -71,7 +71,7 @@ const AnimatedPath = ({
         strokeLinecap={strokeLinecap}
         strokeLinejoin={strokeLinejoin}
       />
-      <text x={text.x} y={text.y} fontFamily="Inter" fontSize={text.fontSize} fill="white">{text.content}</text>
+      <text x={text.x} y={text.y} fontFamily="Nunito" fontSize={text.fontSize} fill="white">{text.content}</text>
     </svg>
   );
 };

@@ -1,0 +1,78 @@
+import React, { useState, useEffect } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
+
+const Carousel = ({ images }) => {
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [direction, setDirection] = useState(1);
+
+  useEffect(() => {
+    setDirection((prev) => prev);
+  }, [currentIndex]);
+
+  if (!images?.length) return null;
+
+  const paginate = (newDirection) => {
+    setDirection(newDirection);
+    setCurrentIndex((prev) => {
+      const next = prev + newDirection;
+      if (next < 0) return images.length - 1;
+      if (next >= images.length) return 0;
+      return next;
+    });
+  };
+
+  return (
+    <div className="relative w-full h-[70vh] my-6 rounded-2xl shadow-lg overflow-hidden bg-gray-100">
+      <div className="p-4 pb-10 relative flex justify-center align-center w-full h-full">
+        <AnimatePresence mode="wait" custom={direction}>
+          <motion.img
+            key={currentIndex}
+            src={images[currentIndex]}
+            alt={`Slide ${currentIndex + 1}`}
+            className="max-w-[90vw] w-full max-h-full"
+            custom={direction}
+            initial={{ opacity: 0, x: direction * 100 }}
+            animate={{ opacity: 1, x: 0 }}
+            exit={{ opacity: 0, x: direction * -100 }}
+            transition={{ duration: 0.3 }}
+          />
+        </AnimatePresence>
+      </div>
+
+      <button
+        onClick={() => paginate(-1)}
+        className="absolute left-4 top-7/8 md:top-1/2 -translate-y-1/2 bg-igem-dblue hover:bg-igem-dblue-highlight text-igem-white rounded-full p-3 shadow-lg transition-all duration-150"
+      >
+        <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
+        </svg>
+      </button>
+
+      <button
+        onClick={() => paginate(1)}
+        className="absolute right-4 top-7/8 md:top-1/2 -translate-y-1/2 bg-igem-dblue hover:bg-igem-dblue-highlight text-igem-white rounded-full p-3 shadow-lg transition-all duration-150"
+      >
+        <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+        </svg>
+      </button>
+
+      <div className="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2">
+        {images.map((_, i) => (
+          <button
+            key={i}
+            onClick={() => {
+              setDirection(i > currentIndex ? 1 : -1);
+              setCurrentIndex(i);
+            }}
+            className={`w-3 h-3 rounded-full transition-all duration-150 ${
+              i === currentIndex ? 'bg-igem-dblue w-8' : 'bg-gray-400 hover:bg-gray-600'
+            }`}
+          />
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default Carousel;

@@ -35,7 +35,7 @@ export function AccessibilityWidget({
   const [textSize, setTextSize] = useState(Size.Md);
   const [lineHeight, setLineHeight] = useState(Size.Md);
   const [letterSpacing, setLetterSpacing] = useState(Size.Md);
-  const [fontFamily, setFontFamily] = useState("Inter");
+  const [fontFamily, setFontFamily] = useState("Nunito");
   const [contrastMode, setContrastMode] = useState("normal");
 
   const openDrawer = () => setOpen(true);
@@ -255,7 +255,7 @@ export function AccessibilityWidget({
       
       if (typeof window !== "undefined") {
         applyFontFamily(
-          localStorage.getItem("fontFamily") || "Inter",
+          localStorage.getItem("fontFamily") || "Nunito",
         );
       }
     }, 50);
@@ -471,11 +471,11 @@ export function AccessibilityWidget({
             <div className="flex bg-gray-100 rounded-lg p-1">
               <button
                 className={` ${open ? "" : "hidden"} flex-1 px-3 py-2 text-sm font-medium rounded-md transition-colors ignore-accessibility ${
-                  (typeof window !== "undefined" && localStorage.getItem("fontFamily")) === "Inter"
+                  (typeof window !== "undefined" && localStorage.getItem("fontFamily")) === "Nunito"
                     ? "bg-white text-gray-900 shadow-sm"
                     : "text-gray-700 hover:text-gray-900"
                 }`}
-                onClick={() => applyFontFamily("Inter")}
+                onClick={() => applyFontFamily("Nunito")}
               >
                 Default
               </button>

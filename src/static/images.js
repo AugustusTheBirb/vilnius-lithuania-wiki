@@ -45,5 +45,11 @@ export const
     team_18 = `https://static.igem.wiki/teams/5780/team/cropped-igem-profiliai-18.webp`,
     team_19 = `https://static.igem.wiki/teams/5780/team/cropped-igem-profiliai-19.webp`,
     low_freq_background = `https://static.igem.wiki/teams/5780/backgrounds/imag.webp`,
-    high_freq_background = `https://static.igem.wiki/teams/5780/backgrounds/background-grid.svg`;
+    high_freq_background = `https://static.igem.wiki/teams/5780/backgrounds/background-grid.svg`,
+    inclusivity_1 = `https://static.igem.wiki/teams/5780/inclusivity/1-cropped.svg`,
+    inclusivity_2 = `https://static.igem.wiki/teams/5780/inclusivity/2-cropped.svg`,
+    inclusivity_3 = `https://static.igem.wiki/teams/5780/inclusivity/3-cropped.svg`,
+    inclusivity_4 = `https://static.igem.wiki/teams/5780/inclusivity/4-cropped.svg`,
+    inclusivity_5 = `https://static.igem.wiki/teams/5780/inclusivity/5-cropped.svg`,
+    inclusivity_6 = `https://static.igem.wiki/teams/5780/inclusivity/6-cropped.svg`;
     
