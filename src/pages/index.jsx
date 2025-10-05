@@ -6,7 +6,7 @@ import Footer from "../components/footer/Footer"
 import Hero from "../components/Hero"
 import Paper from "../components/paper"
 import ScrollReveal from "../components/ScrollReveal"
-import { ixpose } from "../static/images"
+import { ixpose, landing_lfa, landing_magnifying, landing_protein } from "../static/images"
 import AnimatedPath from "../components/AnimatedPath"
 const IndexPage = () => {
   const WaveDivider = ({ flip = false, color = "black" }) => (
@@ -94,7 +94,9 @@ const IndexPage = () => {
     <Navigation/>
     <AccessibilityWidget />
     <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
-      <div className="w-full h-[100vh] bg-igem-white flex text-center justify-center items-center text-[clamp(2rem,4rem,8rem)] !text-black">PROMO VIDEO</div>
+      <div className="w-full h-[100vh] bg-igem-white flex text-center justify-center items-center text-[clamp(2rem,4rem,8rem)] !text-black">
+        <iframe className="w-full h-full" title="Vilnius-Lithuania: landingTickLoop (2025) [English]" width="560" height="315" src="https://video.igem.org/videos/embed/upPPhDBU9uKMvrQTRsU2D5?loop=1&amp;autoplay=1&amp;muted=1&amp;title=0&amp;warningTitle=0&amp;controlBar=0&amp;peertubeLink=0" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms" ></iframe>
+      </div>
       <WaveDivider color="black"/>
       <div className="w-full gap-4 h-200 bg-igem-black flex flex-col text-center justify-start py-8 items-center text-base !text-white">
         <h2 className="text-[4rem] font-bold leading-tight flex-shrink-0 px-4">
@@ -152,7 +154,27 @@ const IndexPage = () => {
         </ul>
       </div>
       <WaveDivider color="white" />
-
+      <div className="leading-tight w-full gap-2 px-2 md:px-16 bg-igem-white grid grid-cols-1 md:grid-cols-2 text-center justify-center py-8 items-center text-base text-black">
+        <div className="w-full mb-4 col-span-full">
+          <h1 className="font-bold p-4 text-[2.5rem] text-center">Enabling Field-Ready Diagnostics</h1>
+          <p className="text-2xl text-center">We integrate these foundational technologies to create a rapid, precise, and field-deployable detection tool</p>
+        </div>
+        <div className="mb-10 w-full grid grid-cols-1 md:grid-cols-2 text-2xl col-span-full">
+            <div className="flex flex-col justify-center">
+              <img src={landing_magnifying} className=" mx-auto mb-4 w-50 " alt="" />
+              <p className="w-80 text-center mx-auto ">Novel RNA guided DNA targeting TIGR-Tas system which is <strong>PAM independent</strong></p>
+            </div>
+            <div className="flex flex-col justify-center">
+              <img src={landing_protein} className=" mx-auto mb-4 w-50 " alt="" />
+              <p className="w-80 text-center mx-auto ">Specific protein labeling using <strong>connectase enzyme</strong></p>
+            </div>
+        </div>
+        <div className="w-full col-span-full text-2xl">
+          <img src={landing_lfa} className=" mx-auto mb-4 w-100 " alt="" />
+          <p>Using <strong>Lateral flow assays</strong> and <strong>Isothermal DNA amplification</strong> field conditions</p>
+        </div>
+      </div>
+      <WaveDivider color="black" />
     </div>
     
     <Footer />
