@@ -124,6 +124,7 @@ export const
     ihp_person_29 = `https://static.igem.wiki/teams/5780/ihp/29.webp`,
     ihp_timeline_groups = `https://static.igem.wiki/teams/5780/ihp/timeline-groups.svg`,
     ihp_timeline_howto = `https://static.igem.wiki/teams/5780/ihp/timeline-howto.svg`,
+    ihp_temperature = `https://static.igem.wiki/teams/5780/hpother/klimato.svg`,
     landing_magnifying = `https://static.igem.wiki/teams/5780/landing/iconsasset-1.webp`,
     landing_lfa = `https://static.igem.wiki/teams/5780/landing/iconsasset-2.webp`,
     landing_protein = `https://static.igem.wiki/teams/5780/landing/iconsasset-4.webp`,
@@ -133,7 +134,10 @@ export const
     inclusivity_4 = `https://static.igem.wiki/teams/5780/inclusivity/4-cropped.svg`,
     inclusivity_5 = `https://static.igem.wiki/teams/5780/inclusivity/5-cropped.svg`,
     inclusivity_6 = `https://static.igem.wiki/teams/5780/inclusivity/6-cropped.svg`,
+    header_education = `https://static.igem.wiki/teams/5780/hpother/education-headeris.webp`,
+    header_ihp = `https://static.igem.wiki/teams/5780/hpother/ihp-headeris.webp`,
     safety_1 = `https://static.igem.wiki/teams/5780/safety/safety-1.webp`,
     safety_2 = `https://static.igem.wiki/teams/5780/safety/safety-2.webp`,
     animation_streptavidin = `https://static.igem.wiki/teams/5780/animations/streptavidin-animacija-embed.json`,
+    animation_control_line = `https://static.igem.wiki/teams/5780/animations/control-animacija-embed-fixed.json`,
     animation_anti_dig = `https://static.igem.wiki/teams/5780/animations/anti-dig-animacija-embed-fixed.json`;

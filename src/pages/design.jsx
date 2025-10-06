@@ -7,7 +7,7 @@ import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
 import LottiePlayer from "../components/LottiePlayer";
-import { animation_streptavidin, animation_anti_dig } from "../static/images";
+import { animation_streptavidin, animation_anti_dig, animation_control_line } from "../static/images";
 
 function Design() {
   return(
@@ -27,6 +27,13 @@ function Design() {
       <H2>Anti Dig</H2>
       <LottiePlayer
         animationUrl={animation_anti_dig}
+        loop={false}
+        autoplay={true}
+        className="w-full"
+      />
+      <H2>Control line</H2>
+      <LottiePlayer
+        animationUrl={animation_control_line}
         loop={false}
         autoplay={true}
         className="w-full"

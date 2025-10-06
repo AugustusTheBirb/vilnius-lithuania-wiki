@@ -1,15 +1,19 @@
 import React from "react";
 import { white_wave} from "../static/images";
 import { high_freq_background } from "../static/images";
-function Hero({title}) {
+function Hero({title, bg_img}) {
     return (
-      <header className="mt-60 justify-end flex flex-col items-center h-80 mb-0">
+      <header style={{
+        backgroundImage: `url(${bg_img})`,
+        backgroundSize: '100% auto',
+
+      }}
+      className="justify-end flex flex-col items-center h-140 mb-0">
         <div className="border-4 border-white rounded-2xl">
-          <h1 className="z-50 bg-opacity-10 bg-transparent  text-white p-8 text-5xl md:text-8xl">
+          <h1 className="z-50 bg-opacity-10 bg-transparent rounded-2xl backdrop-blur-md text-white p-8 text-5xl md:text-8xl">
             {title}
           </h1>
         </div>
-        {/* <img src={white_wave} style={{filter: "drop-shadow(6.74px 5.77px 38.5px rgba(0, 0, 0, 1))"}}className="absolute top-145 md:top-129 z-5 w-full h-16 md:h-32 object-fill" alt="" /> */}
         <svg
         style={{
           filter: "drop-shadow(6.74px 5.77px 38.5px rgba(0, 0, 0, 0.75))"

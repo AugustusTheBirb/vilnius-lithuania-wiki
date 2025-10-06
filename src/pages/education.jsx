@@ -58,7 +58,9 @@ import {
   education_steam_3, 
   education_tvarumo_1, 
   education_tvarumo_2, 
-  education_tvarumo_3 
+  education_tvarumo_3,
+  header_education
+
 } from "../static/images";
 
 import Carousel from "../components/Carousel";
@@ -73,7 +75,7 @@ function Education() {
   <Navigation />
   <AccessibilityWidget />
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
-  <Hero title="Education"/>
+  <Hero title="Education" bg_img={header_education}/>
   <Paper showSideNav={false}>
   <H2 id="heading 0">Introduction</H2>
   <P>In science, communication is never one-sided—it thrives on the exchange of ideas and opinions. This year, our team prioritized dialogue and interaction in our educational initiatives by collecting feedback and engaging with a diverse range of communities, from curious children to unexpected audiences, such as inmates. To steer our efforts, we created <Strong>BRIDGE</Strong>—a framework that reflects the core values education in synthetic biology and science should uphold:</P>

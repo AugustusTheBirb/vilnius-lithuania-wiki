@@ -164,10 +164,10 @@ const IndexPage = () => {
       <WaveDivider color="white" />
       <div className="leading-tight w-full gap-2 px-2 md:px-16 bg-igem-white grid grid-cols-1 md:grid-cols-2 text-center justify-center py-8 items-center text-base text-black">
         <div className="w-full mb-4 col-span-full">
-          <h1 className="font-bold p-4 text-[2.5rem] text-center">Enabling Field-Ready Diagnostics</h1>
+          <h1 className="font-bold p-4 text-[2.5rem] leading-tight text-center">Enabling Field-Ready Diagnostics</h1>
           <p className="text-2xl text-center">We integrate these foundational technologies to create a rapid, precise, and field-deployable detection tool</p>
         </div>
-        <div className="mb-10 w-full grid grid-cols-1 md:grid-cols-2 text-2xl col-span-full">
+        <div className="mb-10 w-full grid gap-4 grid-cols-1 md:grid-cols-2 text-2xl col-span-full">
             <div className="flex flex-col justify-center">
               <img src={landing_magnifying} className=" mx-auto mb-4 w-50 " alt="" />
               <p className="w-80 text-center mx-auto ">Novel RNA guided DNA targeting TIGR-Tas system which is <strong>PAM independent</strong></p>

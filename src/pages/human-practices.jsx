@@ -7,7 +7,7 @@ import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
 import IhpTimeline from "../components/ihpTimeline";
-import { ihp_timeline_howto, ihp_timeline_groups } from "../static/images";
+import { ihp_timeline_howto, ihp_timeline_groups, header_ihp } from "../static/images";
 function HumanPractices() {
     const [modalOpen, setModalOpen] = useState(false);
     const [modalContent, setModalContent] = useState({ DESCRIPTION: "", CONTRIBUTION: "", ADJUSTMENT: "", OURNEXTSTEPS: "" });
@@ -59,7 +59,7 @@ function HumanPractices() {
   <Navigation />
   <AccessibilityWidget />
   <div className=" flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
-  <Hero title="Integrated Human Practices"/>
+  <Hero title="Integrated Human Practices" bg_img={header_ihp}/>
   <Paper showSideNav={true}>
   <H2 id="heading 0">Introduction</H2>
 <P>Our team’s project, <Strong>IXPOSE</Strong>, was developed to address critical health and environmental threats through the application of synthetic biology. What began as a late-night brainstorming session in Vilnius quickly transformed into a vision that guided our iGEM journey. Inspired by lessons from health and environmental crises in Lithuania and beyond, we set a clear goal: <Strong>to</Strong> <Strong>develop a solution that is both scientifically sound and practically applicable</Strong>.</P>
@@ -127,7 +127,7 @@ function HumanPractices() {
 <H3 id="subheading 6">How to read the timeline?</H3>
 <div className="grid grid-cols-[3fr_5px_1fr] gap-4 w-full">
       <img className="w-full my-auto" src={ihp_timeline_howto} alt="" />
-      <div className="w-full h-full bg-igem-dblue rounded-full"></div>
+      <div className="w-full h-full bg-igem-dblue-highlight rounded-full"></div>
       <img className="w-full my-auto" src={ihp_timeline_groups} alt="" />
 </div>
 <H3 id="subheading 6">Timeline</H3>
