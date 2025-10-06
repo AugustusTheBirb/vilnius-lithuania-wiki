@@ -6,6 +6,8 @@ import Hero from "../components/Hero"
 import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
+import Accordion from "../components/Accordion";
+import { software_1, software_2, software_3 } from "../static/images";
 
 function Software() {
   return(
@@ -16,6 +18,408 @@ function Software() {
   <Hero title="Software"/>
   <Paper showSideNav={true}>
 
+    <H2 id="heading 0">Introduction</H2>
+    <P><Strong>RGBradford</Strong> is a software tool that analyzes microplate photographs and automatically provides calibration curve and protein calculations.</P>
+    <H3>Background </H3>
+    <P>The Bradford protein assay is a widely used biochemical technique for measuring protein concentration in biological samples. This method is based on the binding of Coomassie Brilliant Blue dye to proteins, resulting in a color change from brown to blue that is proportional to the protein concentration <ScrollLink to={"reference-1"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[1]</ScrollLink>. The lab team frequently used the Bradford assay while developing the <b>“IXPOSE”</b> project.</P>
+    <H3>Motivation</H3>
+    <P>This project originated from a practical challenge faced by our team when the laboratory's spectrophotometer malfunctioned, leaving it unusable during a critical week of experiments. The software is primarily based on a JoVE (Journal of Visualized Experiments) paper by D. C. Moreira <ScrollLink to={"reference-2"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[2]</ScrollLink>, discovered while searching for a workaround for the aforementioned issue. The paper introduces the <Strong>RGBradford method</Strong> – a technique that uses a smartphone camera to quantify protein concentration through RGB image analysis. This method demonstrated that standard Bradford assays could be performed without a spectrophotometer by analyzing the color intensity of wells using readily available camera technology. </P>
+    <P>Existing solutions (such as the “ReadPlate 3.0” macro for “ImageJ” <ScrollLink to={"reference-3"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[3]</ScrollLink>) presented considerable <Strong>usability and accessibility challenges</Strong>, prompting us to develop a more accessible solution. Researchers and students, especially those in resource-limited settings, educational institutions, and small laboratories, require an affordable and accessible method to perform Bradford protein assays without investing in expensive spectrophotometric equipment, ideally using an everyday device. </P>
+    <H3>Purpose</H3>
+    <P>The purpose of this project is to <b>create a user-friendly, easily accessible tool for conducting the Bradford assay experiment, eliminating the need for expensive lab equipment in areas where it may not be affordable.</b> </P>
+    
+      <Accordion>
+       <TableWrapper title="User Authentication">
+          <Table>
+            <THead>
+              <TR><TH>Number</TH><TH>Name</TH><TH>Description</TH></TR>
+            </THead>
+            <TBody>
+              <TR>
+                <TD>FR-1.1</TD>
+                <TD>User registration</TD>
+                <TD>
+                  <ul className="list-disc">
+                    <li>New users must register with an email address and password.</li>
+                    <li>Validate email for correct format and uniqueness.</li>
+                    <li>Enforce password complexity requirements.</li>
+                    <li>Hash all passwords before storage.</li>
+                  </ul>
+                </TD>
+              </TR>
+              <TR>
+                <TD>FR-1.2</TD>
+                <TD>User login</TD>
+                <TD>
+                  <ul className="list-disc">
+                    <li>Authenticate users using their email and password credentials.</li>
+                    <li>Confirm credentials by comparing against stored hashed passwords.</li>
+                    <li>Generate JWT access tokens valid for 24 hours.</li>
+                    <li>Return JWT access tokens upon successful login.</li>
+                  </ul>
+                </TD>
+              </TR>
+              <TR>
+                <TD>FR-1.3</TD>
+                <TD>Access control</TD>
+                <TD>
+                  <ul className="list-disc">
+                    <li>Require valid JWT tokens for all protected endpoints.</li>
+                    <li>Extract user identity from JWT tokens.</li>
+                    <li>Restrict users to accessing only their own data.</li>
+                    <li>Validate token signatures and expiration times.</li>
+                  </ul>
+                </TD>
+              </TR>
+            </TBody>
+          </Table>
+        </TableWrapper>
+
+        <TableWrapper title="Project CRUD">
+          <Table>
+            <THead>
+              <TR><TH>Number</TH><TH>Name</TH><TH>Description</TH></TR>
+            </THead>
+            <TBody>
+              <TR>
+                <TD>FR-2.1</TD>
+                <TD>Create project</TD>
+                <TD>
+                  <ul className="list-disc">
+                    <li>Only authenticated users can create a new project.</li>
+                    <li>A project name is required.</li>
+                    <li>Accept a description of the project (optional).</li>
+                    <li>Automatically associate projects with the user.</li>
+                    <li>The creation timestamp is stored for each project.</li>
+                  </ul>
+                </TD>
+              </TR>
+              <TR>
+                <TD>FR-2.2</TD>
+                <TD>Read project</TD>
+                <TD>
+                  <ul className="list-disc">
+                    <li>Users can see projects that they own on the main page (pagination can be used for expansion).</li>
+                    <li>Users can view the details of a concrete project.</li>
+                    <li>The software should display the calibration curve, description (if provided) and analysis results, as well as the button to re-download the analysis results.</li>
+                  </ul>
+                </TD>
+              </TR>
+              <TR>
+                <TD>FR-2.3</TD>
+                <TD>Update project</TD>
+                <TD>
+                  <ul className="list-disc">
+                    <li>Users can update the project name and description.</li>
+                    <li>Modification timestamp updates automatically upon changes.</li>
+                  </ul>
+                </TD>
+              </TR>
+              <TR>
+                <TD>FR-2.4</TD>
+                <TD>Delete project</TD>
+                <TD>
+                  <ul className="list-disc">
+                    <li>Users can delete their own projects.</li>
+                    <li>Associated plate layouts and wells are deleted if the project is deleted.</li>
+                    <li>Upon deletion, a success message is shown and the project is removed from the main page.</li>
+                  </ul>
+                </TD>
+              </TR>
+            </TBody>
+          </Table>
+        </TableWrapper>
+
+        <TableWrapper title ="Plate CRUD">
+          <Table>
+          <THead>
+          <TR><TH>Number</TH><TH>Name</TH><TH>Description</TH></TR>
+          </THead>
+          <TBody>
+          <TR>
+            <TD>FR-3.1</TD>
+            <TD>Create plate</TD>
+            <TD>
+              <ul className="list-disc">
+                <li>Support a one-to-one relationship between the plate and project.</li>
+                <li>The number of rows and columns are required to create the plate.</li>
+                <li>Support of different size (6, 12, 24, 96, etc.) plates is implemented.</li>
+                <li>Automatically create wells for all positions in the plate grid.</li>
+                <li>Assign zero-based row and column indices.</li>
+                <li>Assign human-readable positions (A1, B2, etc.).</li>
+                <li>Initialize wells with type EMPTY by default.</li>
+              </ul>
+            </TD>
+          </TR>
+          <TR>
+            <TD>FR-3.2</TD>
+            <TD>Read plate</TD>
+            <TD><ul className="list-disc"><li>Allow retrieval of plates by project ID or plate ID.</li></ul></TD>
+          </TR>
+          <TR>
+            <TD>FR-3.3</TD>
+            <TD>Update plate</TD>
+            <TD><ul className="list-disc"><li>Allow the user to update the information of the wells associated with the plate (see FR-4.3) and store them in the plate.</li></ul></TD>
+          </TR>
+          <TR>
+            <TD>FR-3.4</TD>
+            <TD>Delete plate</TD>
+            <TD><ul className="list-disc"><li>Delete the plate and associated wells when the project is deleted (see FR-1.4).</li></ul></TD>
+          </TR>
+          </TBody>
+          </Table>
+        </TableWrapper>
+
+        <TableWrapper title="Well CRUD">
+          <Table>
+            <THead>
+              <TR><TH>Number</TH><TH>Name</TH><TH>Description</TH></TR>
+            </THead>
+            <TBody>
+              <TR>
+                <TD>FR-4.1</TD>
+                <TD>Create well</TD>
+                <TD><ul className="list-disc">
+                  <li>Wells are classified into 4 types: standard, sample, blank, and empty.</li>
+                  <li>Users can classify wells via UI on the plate image.</li>
+                  <li>Users can add additional information about the well based on its category. Additional fields include:
+                    <ul className="list-[circle] ml-6">
+                      <li>Standard concentration and replicate group for standard wells.</li>
+                      <li>Sample name and dilution factor for sample wells.</li>
+                    </ul>
+                  </li>
+                  </ul></TD>
+              </TR>
+              <TR>
+                <TD>FR-4.2</TD>
+                <TD>Read well</TD>
+                <TD><ul className="list-disc"><li>Read wells for a specific plate by using plate ID.</li></ul></TD>
+              </TR>
+              <TR>
+                <TD>FR-4.3</TD>
+                <TD>Update well</TD>
+                <TD>
+                  <ul className="list-disc">
+                    <li>Allow update of any attributes of the well outlined in FR-4.1.</li>
+                    <li>Allow update of individual wells.</li>
+                    <li>Allow update in bulk (multiple wells in a single transaction).</li>
+                    <li>Support partial updates (only some of the fields are modified).</li>
+                  </ul>
+                </TD>
+              </TR>
+              <TR>
+                <TD>FR-4.4</TD>
+                <TD>Delete well</TD>
+                <TD><ul className="list-disc"><li>Delete wells when the project is deleted (see FR-1.4).</li></ul></TD>
+              </TR>
+              <TR>
+                <TD>FR-4.5</TD>
+                <TD>Group well</TD>
+                <TD><ul className="list-disc"><li>The wells are allowed to be grouped according to their standard concentration for later use in standard curve calculations.</li></ul></TD>
+              </TR>
+            </TBody>
+          </Table>
+        </TableWrapper>
+
+        <TableWrapper title="Image Analysis">
+          <Table>
+            <THead>
+              <TR><TH>Number</TH><TH>Name</TH><TH>Description</TH></TR>
+            </THead>
+            <TBody>
+              <TR>
+                <TD>FR-5.1</TD>
+                <TD>File upload</TD>
+                <TD>
+                  <ul className="list-disc">
+                    <li>Accept image files (JPEG, PNG).</li>
+                    <li>Require parameters to be sent along in a multipart form data (rows, columns, well diameter, coordinate bounds).</li>
+                  </ul>
+                </TD>
+              </TR>
+              <TR>
+                <TD>FR-5.2</TD>
+                <TD>Well alignment</TD>
+                <TD>
+                  <ul className="list-disc">
+                    <li>Calculate well spacing based on grid boundaries, plate dimensions, and well diameter.</li>
+                    <li>Create circular ROIs (Region of Interest) at calculated well coordinates.</li>
+                  </ul>
+                </TD>
+              </TR>
+              <TR>
+                <TD>FR-5.3</TD>
+                <TD>Data extraction</TD>
+                <TD>
+                  <ul className="list-disc">
+                    <li>Extract the mean green and blue channel intensities for each ROI defined in FR-5.2.</li>
+                  </ul>
+                </TD>
+              </TR>
+              <TR>
+                <TD>FR-5.4</TD>
+                <TD>Bradford calculations</TD>
+                <TD>
+                  <ul className="list-disc">
+                    <li>Calculate blue-to-green ratio: blue_mean / green_mean.</li>
+                    <li>Calculate green absorbance: -log<sub>10</sub>(green_mean / 255).</li>
+                    <li>Calculate blue absorbance: -log<sub>10</sub>(blue_mean / 255).</li>
+                    <li>Calculate absorbance ratio: green_absorbance / blue_absorbance.</li>
+                  </ul>
+                </TD>
+              </TR>
+              <TR>
+                <TD>FR-5.5</TD>
+                <TD>Persist analysis results</TD>
+                <TD>
+                  <ul className="list-disc">
+                    <li>Link analysis results to the corresponding wells in the database.</li>
+                    <li>Store all calculated values (mean blue, mean green, absorbance, blue/green ratio).</li>
+                  </ul>
+                </TD>
+              </TR>
+            </TBody>
+          </Table>
+        </TableWrapper>
+
+        <TableWrapper title="Calibration Curve Calculation">
+          <Table>
+            <THead>
+              <TR><TH>Number</TH><TH>Name</TH><TH>Description</TH></TR>
+            </THead>
+            <TBody>
+              <TR>
+                <TD>FR-6.1</TD>
+                <TD>Calculate calibration curve</TD>
+                <TD>
+                  <ul className="list-disc">
+                    <li>Identify all standard wells for a plate layout with valid concentrations and identify outliers.</li>
+                    <li>Require at least two concentration points for curve generation.</li>
+                    <li>Take the mean of the concentrations via replicate grouping of the standard wells (see FR-4.1).</li>
+                  </ul>
+                </TD>
+              </TR>
+              <TR>
+                <TD>FR-6.2</TD>
+                <TD>Linear regression</TD>
+                <TD>
+                  <ul className="list-disc">
+                    <li>Perform linear regression using the concentration as the x-axis and blue/green ratio as the y-axis.</li>
+                    <li>Calculate slope, intercept, and R².</li>
+                  </ul>
+                </TD>
+              </TR>
+            </TBody>
+          </Table>
+        </TableWrapper>
+
+         <TableWrapper title="Analysis Result Management">
+          <Table>
+            <THead>
+              <TR><TH>Number</TH><TH>Name</TH><TH>Description</TH></TR>
+            </THead>
+            <TBody>
+              <TR>
+                <TD>FR-7.1</TD>
+                <TD>Export analysis results</TD>
+                <TD>
+                  <ul className="list-disc">
+                    <li>Users can download analysis results in .XLSX format.</li>
+                  </ul>
+                </TD>
+              </TR>
+              <TR>
+                <TD>FR-7.2</TD>
+                <TD>Display analysis results</TD>
+                <TD>
+                  <ul className="list-disc">
+                    <li>Users can see the analysis results in an easily understandable UI.</li>
+                  </ul>
+                </TD>
+              </TR>
+            </TBody>
+          </Table>
+        </TableWrapper>
+
+      </Accordion>
+
+      <H2 id="heading 1">Architecture</H2>
+      <P>Based on the system analysis, a modular system comprising client, server, and database layers was constructed and developed, as illustrated in <b>Fig. 1</b>. The design focused on several key aspects:</P>
+      <UL>
+      <LI><Strong>Expandability</Strong>: The system utilizes Docker containerization for easy installation and deployment. This approach allows future iGEM teams to download and expand on it, making integration with existing synthetic biology software easier. Users who prefer not to use the web application can download the system locally with one easy command and no major prior configurations or dependencies.  </LI>
+      <LI><Strong>Ease of Use</Strong>: Designed for users with minimal IT background, the web client makes the application accessible on both mobile and desktop devices. The application also provides a video tutorial and includes the Bradford assay protocol.</LI>
+      </UL>
+
+      <img src={software_1} alt={"RGBradford architecture diagram"} className="w-1/3 h-auto mx-auto" />
+      <p className="text-sm text-center mt-2"><b>Fig. 1</b> RGBradford architecture diagram </p>
+
+      <H2 id="heading 2">Modeling</H2>
+      <P>The RGBradford system implements a relational database model with a hierarchical structure mirroring the natural organization and workflow of Bradford assay experiments. The physical data model (see <b>Fig. 2</b>) was designed with a focus on <Strong>data integrity, performance, and scientific workflow alignment</Strong>.</P>
+      <UL>
+      <LI><Strong>Lab workflow:</Strong> After consulting with the wet lab team, we broke down the Bradford assay workflow into key elements: organizing work by projects, where each project consists of a single experimental plate, and each plate contains multiple wells. The information stored in the wells’ table can be used for further analysis and calculations.  </LI>
+      <LI><Strong>Data isolation:</Strong> Each user's data is completely isolated, preventing unauthorized access to other researchers' experiments.  </LI>
+      <LI><Strong>Cascade Delete Logic:</Strong> When a project is deleted, all associated plates, wells, and analyses are automatically removed to maintain referential integrity.</LI>
+      </UL>
+
+      <img src={software_2} alt={"RGBradford UML diagram"} className="w-2/3 h-auto mx-auto" />
+      <p className="text-sm text-center mt-2"><b>Fig. 2</b> RGBradford physical level ER diagram (database model) </p>
+
+    <H2 id="heading 3">Experimental Validation</H2>
+      
+    <P>The RGBradford application underwent experimental validation to ensure its accuracy and reliability as an alternative to traditional spectrophotometric methods. The system was validated by performing parallel measurements: protein samples were analyzed using both the RGBradford image-based method and a conventional microplate reader (spectrophotometer) as the gold standard reference.</P>
+
+    <H3 id="subheading 0">Early Testing Stage</H3>
+
+    <P>During initial validation experiments, we observed discrepancies between RGBradford and plate reader measurements, particularly for wells located at the plate’s periphery. </P>
+    <P>Upon troubleshooting, we identified <Strong>optical distortion</Strong> as the primary source of measurement error, as can be seen in <Strong>Fig. 3.</Strong> Perspective distortion, which is caused by the camera’s the angle and distance of the camera relative to the plate, was the main culprit in introducing these problems:</P>
+    <OL>
+    <LI><Strong>Edge Effects</Strong>: Wells at the plate edges experienced more severe distortion than central wells due to being further away from the camera.  </LI>
+    <LI><Strong>Region of Interest (ROI) Contamination:</Strong> The initial algorithm used 80% of the well diameter for measurements, inadvertently including distorted edge regions in the analysis.</LI>
+    </OL>
+
+    <img src={software_3} alt={"Picture of optical distortion seen in the picture of a Bradford assay plate photograph"} className="w-full h-max-100 mx-auto" />
+    <p className="text-sm text-center mt-2"><b>Fig. 3</b> RGBradford physical level ER diagram (database model) </p>
+
+    <H3 id="subheading 1">Algorithm Optimisation and Takeaways</H3>
+
+    <P>​​Based on our findings, a critical modification was added to the image analysis algorithm to exclude edge defects from selection by reducing <Strong>ROI (Region of Interest) diameter</Strong>. Early testing also helped to identify the best practices for taking photos of the Bradford assays, which we outlined in our project’s GitLab repository’s README.md file <ScrollLink to={"reference-4"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[4]</ScrollLink>￼￼. </P>
+    <P>Additionally, experimental validation helped to understand the software’s limitations and outline improvements, which could be implemented in future versions of the project. </P>
+
+    <H3 id="subheading 2">Final Testing Stage</H3>
+
+    <P>After optimizing the software tool to version 1.0.0, it was once again compared to the results of a spectrophotometer.</P>
+    <P>This time, the results were significantly better. The assay was conducted on three different samples, which can be seen in the table below. We identified these key improvements:</P>
+    <UL>
+    <LI>Strong correlation between RGBradford and plate reader measurements, a notable improvement over the previous version’s limited results.  </LI>
+    <LI>Significantly improved accuracy, with edge discrepancies reduced to acceptable ranges for most wells.  </LI>
+    <LI>Comparable standard curve R2 values between both methods.</LI>
+    </UL>
+    <P> </P>
+    <TableWrapper title="Results of the comparison between spectrophotometer and the RGBradford generated values">
+    <Table>
+    <THead>
+    <TR><TH></TH><TH>Plate reader results (mg/mL)</TH><TH>RGBradford application results (mg/mL)</TH><TH>Difference (mg/mL)</TH></TR>
+    </THead>
+    <TBody>
+    <TR><TD><Strong>Sample 1</Strong></TD><TD>0.70850</TD><TD>0.65599</TD><TD>0.05251</TD></TR>
+    <TR><TD><Strong>Sample 2</Strong></TD><TD>0.25971</TD><TD>0.25404</TD><TD>0.00567</TD></TR>
+    <TR><TD><Strong>Sample 3</Strong></TD><TD>−0.01042</TD><TD>0.02152</TD><TD>0.03195</TD></TR>
+    </TBody>
+    </Table>
+    </TableWrapper>
+    <P> </P>
+    <TableWrapper>
+    <Table>
+    <THead>
+    <TR><TH></TH><TH>Plate reader results</TH><TH>RGBradford application results</TH><TH>Difference</TH></TR>
+    </THead>
+    <TBody>
+    <TR><TD><Strong>R<sup>2</sup> value</Strong></TD><TD>0.973</TD><TD>0.980</TD><TD>0.007</TD></TR>
+    </TBody>
+    </Table>
+    </TableWrapper>
+
+    
   </Paper>
   </div>
   <Footer />
