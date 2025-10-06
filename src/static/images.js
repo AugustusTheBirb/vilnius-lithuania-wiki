@@ -126,6 +126,7 @@ export const
     ihp_timeline_groups = `https://static.igem.wiki/teams/5780/ihp/timeline-groups-fixed.svg`,
     ihp_timeline_howto = `https://static.igem.wiki/teams/5780/ihp/timeline-howto-fixfix.svg`,
     ihp_temperature = `https://static.igem.wiki/teams/5780/hpother/klimato.svg`,
+    ihp_stakeholders = `https://static.igem.wiki/teams/5780/ihp/ihp-stakeholders.svg`,
     landing_magnifying = `https://static.igem.wiki/teams/5780/landing/iconsasset-1.webp`,
     landing_lfa = `https://static.igem.wiki/teams/5780/landing/iconsasset-2.webp`,
     landing_protein = `https://static.igem.wiki/teams/5780/landing/iconsasset-4.webp`,

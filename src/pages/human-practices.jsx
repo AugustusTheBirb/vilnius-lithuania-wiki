@@ -7,7 +7,7 @@ import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
 import IhpTimeline from "../components/ihpTimeline";
-import { ihp_timeline_howto, ihp_timeline_groups, header_ihp } from "../static/images";
+import { ihp_timeline_howto, ihp_timeline_groups, header_ihp, ihp_stakeholders } from "../static/images";
 import { navigate } from "gatsby";
 function HumanPractices() {
     const [modalOpen, setModalOpen] = useState(false);
@@ -133,6 +133,9 @@ function HumanPractices() {
 <LI><Strong>Medical doctors and healthcare professionals</Strong> – to assess human health risks, understand disease progression, and identify diagnostic and treatment challenges.  </LI>
 <LI><Strong>Scientific community</Strong> – to ensure scientific soundness, receive peer feedback, and identify weaknesses or opportunities for improvement.</LI>
 </OL>
+
+<img src={ihp_stakeholders} alt={"Stakeholder diagram"} className="w-2/3 h-auto mx-auto" />
+
 <H3 id="subheading 5">Long-term Problem Orientation</H3>
 <P>Our IHP framework extends beyond short-term deliverables to address the underlying drivers behind the spread of tick-borne diseases, including climate change, shifts in ecosystems, and gaps in prevention strategies. By analyzing the root causes, we aimed to design solutions that are innovative, resilient, and adaptable.</P>
 <P>This forward-looking approach positions <Strong>IXPOSE</Strong> to meet immediate monitoring needs while contributing to sustainable, long-term public health strategies. <Strong>By addressing both present and future challenges, our project is</Strong> not just a response to today’s problems but <Strong>a proactive step to long-term resilience against tick-borne diseases.</Strong></P>
