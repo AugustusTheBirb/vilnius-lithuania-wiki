@@ -25,7 +25,6 @@ export const navigationData = [
     items: [
       { label: "Hardware", route: "/hardware" },
       { label: "Software", route: "/software" },
-      { label: "Model", route: "/model" },
     ]
   },
   {

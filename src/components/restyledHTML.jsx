@@ -3,7 +3,7 @@ import React from 'react';
 // Typography Components
 export const H2 = ({ children, id }) => (
   <>
-  <h2 className="text-4xl font-bold mt-4 mb-2 " id={id}>
+  <h2 className="text-4xl text-igem-black font-bold mt-4 mb-2 " id={id}>
     {children}
   </h2>
   <div className='h-1 mb-1 w-full bg-igem-dblue-highlight rounded-full'></div>
@@ -11,7 +11,7 @@ export const H2 = ({ children, id }) => (
 );
 
 export const H3 = ({ children, id }) => (
-  <h3 className="text-2xl font-bold mt-4 mb-2 w-fit" id={id}>
+  <h3 className="text-2xl text-igem-black font-bold mt-4 mb-2 w-fit" id={id}>
     {children}
     <div className='h-1 mt-1 w-full bg-igem-blue rounded-full'></div>
 
@@ -20,7 +20,7 @@ export const H3 = ({ children, id }) => (
 );
 
 export const P = ({ children }) => (
-  <p className="py-2 text-base">{children}</p>
+  <p className="py-2 text-base text-igem-black">{children}</p>
 );
 
 export const Strong = ({ children }) => (
@@ -51,7 +51,7 @@ export const OL = ({ children }) => (
 );
 
 export const LI = ({ children, id }) => (
-  <li id={id}>{children}</li>
+  <li className="text-igem-black" id={id}>{children}</li>
 );
 
 // Table Components
