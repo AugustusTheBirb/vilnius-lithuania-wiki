@@ -98,7 +98,7 @@ export const Figure = ({ src, alt, caption, figNumber }) => (
   <div className="my-4">
     <img src={src} alt={alt} className="h-100 w-auto mx-auto" />
     <p className="text-sm text-center mt-2">
-      <b>Fig {figNumber}.</b> {caption}
+      {caption}
     </p>
   </div>
 );
