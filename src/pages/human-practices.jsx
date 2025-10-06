@@ -7,7 +7,8 @@ import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
 import IhpTimeline from "../components/ihpTimeline";
-import { ihp_timeline_howto, ihp_timeline_groups, header_ihp } from "../static/images";
+import { ihp_timeline_howto, ihp_timeline_groups, header_ihp, ihp_stakeholders } from "../static/images";
+import { navigate } from "gatsby";
 function HumanPractices() {
     const [modalOpen, setModalOpen] = useState(false);
     const [modalContent, setModalContent] = useState({ DESCRIPTION: "", CONTRIBUTION: "", ADJUSTMENT: "", OURNEXTSTEPS: "" });
@@ -20,6 +21,14 @@ function HumanPractices() {
     const closeModal = () => {
         setModalOpen(false);
     };
+
+    const handleInternalLinks = (e) => {
+        if (e.target.tagName === 'A' && e.target.dataset.internalLink === 'true') {
+            e.preventDefault();
+            navigate(e.target.getAttribute('href'));
+        }
+    };
+
     console.log(modalContent)
   return(
   <>
@@ -36,7 +45,8 @@ function HumanPractices() {
                         <H3 className="text-lg font-semibold text-gray-800 mb-2">Description</H3>
                         <button onClick={closeModal} className="border-2 leading-tight px-4 rounded-2xl text-gray-500 hover:text-igem-black text-2xl">&times;</button>
                       </div>
-                      <p className="text-igem-black">{modalContent.DESCRIPTION}</p>
+                      <p className="text-igem-black" dangerouslySetInnerHTML={{ __html: modalContent.DESCRIPTION }} 
+                       onClick={handleInternalLinks}/>
                   </div>
 
                   <div>
@@ -62,12 +72,12 @@ function HumanPractices() {
   <Hero title="Integrated Human Practices" bg_img={header_ihp}/>
   <Paper showSideNav={true}>
   <H2 id="heading 0">Introduction</H2>
-<P>Our team’s project, <Strong>IXPOSE</Strong>, was developed to address critical health and environmental threats through the application of synthetic biology. What began as a late-night brainstorming session in Vilnius quickly transformed into a vision that guided our iGEM journey. Inspired by lessons from health and environmental crises in Lithuania and beyond, we set a clear goal: <Strong>to</Strong> <Strong>develop a solution that is both scientifically sound and practically applicable</Strong>.</P>
-<P>Lithuania and the other Baltic states are experiencing some of the highest rates of tick-borne diseases in Europe, including Lyme disease and tick-borne encephalitis. Climate change is a significant factor in this increase. Milder winters and longer warm seasons enable ticks to remain active for longer, thereby increasing their populations. Data from the Lithuanian Hydrometeorological Service indicate that the average annual air temperature in Lithuania increased by approximately 0.5 °C during the 1991–2020 period, compared to the 1981–2010 average <ScrollLink to={"reference-1"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[1]</ScrollLink>.</P>
-<P>Milda Žygutienė, a senior specialist and entomologist at the National Public Health Center, explains that ticks emerge from dormancy when average air temperatures reach 4–5 °C and become active at 5–7 °C—thresholds that are now reached earlier and sustained longer each year <ScrollLink to={"reference-2"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[2]</ScrollLink>. This extends the period during which the risk of tick bites and related diseases remains high.</P>
-<P>Recent public health data highlight the seriousness of this trend. In <Strong>2023</Strong>, <Strong>Lithuania</Strong> <Strong>reported</Strong> <Strong>15,254 cases of Lyme disease</Strong>, compared to approximately 2,896 cases several years prior, representing a nearly fivefold increase. Tick-borne encephalitis cases also climbed, with <Strong>291 reported from January to August 2023</Strong>, compared to <Strong>266 during the same period in 2022</Strong> <ScrollLink to={"reference-3"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[3]</ScrollLink>. This continual rise poses an urgent public health challenge demanding innovative and sustainable solutions.</P>
-<P>Initially, we set out to design an over-the-counter test that individuals could purchase to determine if they had been bitten by a tick. This tool would help quickly determine if the tick was carrying pathogens, enabling the person to seek immediate medical attention and potentially prevent complications from Lyme disease. Yet, after reviewing scientific literature, consulting experts, and analyzing previous research, we realized that actual goes beyond diagnosis and treatment. The greater opportunity lies in developing a monitoring system to detect pathogens circulating in tick populations, advancing prevention, raising public awareness, and improving readiness to respond to emerging risks.</P>
-<P>Our investigation revealed a lack of accurate statistics on Lyme disease and other tick-borne infections in Lithuania. In contrast, neighboring countries such as Latvia and Finland are already reporting an increase in tick-borne disease cases. This gap underscores the urgency of our work—ensuring that Lithuania is not left behind in protecting its people.</P>
+<P>Our team’s project, <Strong>IXPOSE</Strong>, was developed to address critical health and environmental threats through the application of synthetic biology. What began as a late-night brainstorming session in Vilnius quickly transformed into a vision that guided our iGEM journey. Inspired by lessons from health and environmental crises in Lithuania and beyond, we set a clear goal: <Strong>to</Strong> <Strong>develop a solution that is both reliable and practically applicable</Strong>.</P>
+<P>Lithuania and the other Baltic states are experiencing some of the highest rates of tick-borne diseases in Europe, including Lyme disease and tick-borne encephalitis <ScrollLink to={"reference-1"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[1]</ScrollLink>, <ScrollLink to={"reference-2"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[2]</ScrollLink>, <ScrollLink to={"reference-3"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[3]</ScrollLink>. Climate change is a significant factor in this increase. Milder winters and longer warm seasons enable ticks to remain active for longer, thereby increasing their populations. Data from the Lithuanian Hydrometeorological Service indicate that the <Strong>average annual air temperature in Lithuania increased by approximately 0.5 °C</Strong> during the 1991–2020 period, compared to the 1981–2010 average <ScrollLink to={"reference-4"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[4]</ScrollLink>.</P>
+<P>Milda Žygutienė, a senior specialist and entomologist at the National Public Health Center, explains that <Strong>ticks emerge from dormancy when average air temperatures reach 4–5 °C and become active at 5–7 °C—thresholds that are now reached earlier and sustained longer each year</Strong> <ScrollLink to={"reference-5"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[5]</ScrollLink>. This extends the period during which the risk of tick bites and related diseases remains high.</P>
+<P>Recent public health data highlight the seriousness of this trend. In <Strong>2023</Strong>, <Strong>Lithuania</Strong> <Strong>reported</Strong> <Strong>15,254 cases of Lyme disease</Strong>, compared to approximately 2,896 cases several years prior, representing a nearly fivefold increase. Tick-borne encephalitis cases also climbed, with <Strong>291 reported from January to August 2023</Strong>, compared to <Strong>266 during the same period in 2022</Strong> <ScrollLink to={"reference-6"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[6]</ScrollLink>. This continual rise poses an urgent public health challenge demanding innovative and sustainable solutions.</P>
+<P>Initially, we set out to design an over-the-counter test that individuals could purchase to determine if a tick that had bitten them was carrying pathogens, enabling the person to seek immediate medical attention and potentially prevent complications from Lyme disease. Yet, after reviewing scientific literature, consulting experts, and analyzing previous research, we realized that this would actually go beyond diagnosis and treatment. The greater opportunity lies in developing <Strong>a monitoring system to detect pathogens circulating in tick populations,</Strong> advancing prevention, raising public awareness, and improving readiness to respond to emerging risks.</P>
+<P>Our investigation revealed a lack of accurate statistics on Lyme disease and other tick-borne infections in Lithuania. In contrast, neighbouring countries such as Latvia and Finland are already reporting an increase in tick-borne disease cases. This gap underscores the urgency of our work—ensuring that Lithuania is not left behind in protecting its people.</P>
 <P>That is why we developed <Strong>IXPOSE</Strong> — <Strong>an innovative system for detecting and monitoring tick-borne pathogens.</Strong> By combining biology, engineering, and responsible design, it enhances risk management, raises awareness, and supports public health in Lithuania and beyond.</P>
 
 <H2 id="heading 1">Values</H2>
@@ -123,6 +133,9 @@ function HumanPractices() {
 <LI><Strong>Medical doctors and healthcare professionals</Strong> – to assess human health risks, understand disease progression, and identify diagnostic and treatment challenges.  </LI>
 <LI><Strong>Scientific community</Strong> – to ensure scientific soundness, receive peer feedback, and identify weaknesses or opportunities for improvement.</LI>
 </OL>
+
+<img src={ihp_stakeholders} alt={"Stakeholder diagram"} className="w-2/3 h-auto mx-auto" />
+
 <H3 id="subheading 5">Long-term Problem Orientation</H3>
 <P>Our IHP framework extends beyond short-term deliverables to address the underlying drivers behind the spread of tick-borne diseases, including climate change, shifts in ecosystems, and gaps in prevention strategies. By analyzing the root causes, we aimed to design solutions that are innovative, resilient, and adaptable.</P>
 <P>This forward-looking approach positions <Strong>IXPOSE</Strong> to meet immediate monitoring needs while contributing to sustainable, long-term public health strategies. <Strong>By addressing both present and future challenges, our project is</Strong> not just a response to today’s problems but <Strong>a proactive step to long-term resilience against tick-borne diseases.</Strong></P>
@@ -141,9 +154,12 @@ function HumanPractices() {
 <P>Integrated Human Practices guided the evolution of <Strong>IXPOSE</Strong> from its inception to completion. By collaborating with diverse stakeholders, we aligned our scientific objectives with real-world needs and requirements. While our initial goal was to help diagnose tick-borne diseases, consultations with infectious disease researchers, arachnologists, bioethicists, and other experts led us to focus on developing a tool for monitoring tick-borne pathogens. The continuous cycle of targeted feedback and iteration ensured our project is both scientifically robust and relevant, demonstrating the power of collaboration, reflection, and evidence-based design.</P>
 <H2 id="heading 6">References</H2>
 <OL>
-<LI id="reference-1"><Link href="https://www.meteo.lt/en/climate/lithuanian-climate/standard-climate-normals/">https://www.meteo.lt/en/climate/lithuanian-climate/standard-climate-normals/</Link>  </LI>
-<LI id="reference-2"><Link href="https://nvsc.lrv.lt/en/naujienos/nphc-when-do-ticks-wake-up-and-how-to-protect-against-them/">https://nvsc.lrv.lt/en/naujienos/nphc-when-do-ticks-wake-up-and-how-to-protect-against-them/</Link>  </LI>
-<LI id="reference-3"><Link href="https://nvsc.lrv.lt/media/viesa/saugykla/2024/6/hLkL05TshPQ.pdf">https://nvsc.lrv.lt/media/viesa/saugykla/2024/6/hLkL05TshPQ.pdf</Link></LI>
+    <LI id="reference-1">"Detection and Characterization of Tick-Borne Encephalitis Virus in Baltic Countries and Eastern Poland | PLOS One." Accessed: Oct. 06, 2025. [Online]. Available: <Link href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0061374">https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0061374</Link></LI>
+    <LI id="reference-2">"The Prevalence of Tick-Borne Encephalitis Virus in Wild Rodents Captured in Tick-Borne Encephalitis Foci in Highly Endemic Lithuania - PubMed." Accessed: Oct. 06, 2025. [Online]. Available: <Link href="https://pubmed.ncbi.nlm.nih.gov/38543809/">https://pubmed.ncbi.nlm.nih.gov/38543809/</Link></LI>
+    <LI id="reference-3">"Lyme Disease among Patients at an Ambulatory Unit in a Highly Endemic Country: Lithuania - PubMed." Accessed: Oct. 06, 2025. [Online]. Available: <Link href="https://pubmed.ncbi.nlm.nih.gov/33669940/">https://pubmed.ncbi.nlm.nih.gov/33669940/</Link></LI>
+    <LI id="reference-4">"Standard climate normals – Meteo.lt." Accessed: Oct. 06, 2025. [Online]. Available: <Link href="https://www.meteo.lt/en/climate/lithuanian-climate/standard-climate-normals/">https://www.meteo.lt/en/climate/lithuanian-climate/standard-climate-normals/</Link></LI>
+    <LI id="reference-5">"NPHC: When do Ticks Wake Up and How to Protect Against Them? - National public health centre under the Ministry of Health." Accessed: Oct. 06, 2025. [Online]. Available: <Link href="https://nvsc.lrv.lt/en/naujienos/nphc-when-do-ticks-wake-up-and-how-to-protect-against-them/">https://nvsc.lrv.lt/en/naujienos/nphc-when-do-ticks-wake-up-and-how-to-protect-against-them/</Link></LI>
+    <LI id="reference-6">"OVERVIEW OF DISEASES SPREAD BY TICKS IN 2023" Accessed: Oct. 06, 2025. [Online]. Available: <Link href="https://nvsc.lrv.lt/media/viesa/saugykla/2024/6/hLkL05TshPQ.pdf">https://nvsc.lrv.lt/media/viesa/saugykla/2024/6/hLkL05TshPQ.pdf</Link></LI>
 </OL>
   </Paper>
   </div>
