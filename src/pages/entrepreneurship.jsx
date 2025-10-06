@@ -7,7 +7,7 @@ import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
 import Carousel from "../components/Carousel"
-import { ship_survey_1, ship_survey_2, ship_survey_3, ship_survey_4, } from "../static/images"
+import { ship_fig_1, ship_survey_1, ship_survey_2, ship_survey_3, ship_survey_4, } from "../static/images"
 function Entrepreneurship() {
   return(
   <>
@@ -33,33 +33,33 @@ function Entrepreneurship() {
 <H2 id="heading 2">SWOT Analysis</H2>
 <P>We conducted a SWOT analysis to assess IXPOSE as both a scientific and entrepreneurial project. This approach helped us identify both internal strengths and weaknesses, as well as external opportunities and threats that may influence the project’s development. <Strong>Systematic evaluation of these factors has deepened our understanding of IXPOSE’s competitive landscape, enabling us to anticipate challenges and identify strategies for improvement.</Strong> This balanced perspective guides the project’s potential from a prototype to a practical application.</P>
 <TableWrapper>
-<Table>
+<Table style={{ tableLayout: 'fixed', width: '100%' }}>
 <THead>
 <TR><TH>Strengths</TH><TH>Weaknesses</TH></TR>
 </THead>
 <TBody>
-<TR><TD><P><Strong>Innovative technology:</Strong> The TIGR–Tas–based system offers higher accuracy and novel detection capabilities.</P>
+<TR><TD style={{ verticalAlign: 'top' }}><P><Strong>Innovative technology:</Strong> The TIGR–Tas–based system offers higher accuracy and novel detection capabilities.</P>
 <P><Strong>Dual purpose:</Strong> Supports diagnostics and facilitates monitoring by helping collect data on pathogen prevalence.</P>
 <P><Strong>Public relevance:</Strong> Addresses the significant and growing problem of tick-borne diseases in Europe.</P>
 <P><Strong>Speed and mobility</Strong>: The point-of-care (POC) test is suitable for field use, enabling rapid results.</P>
-</TD><TD><P><Strong>Early-stage technology:</Strong> TIGR-Tas has not yet been validated for monitoring use and requires extensive scientific validation to confirm its effectiveness.</P>
+</TD><TD style={{ verticalAlign: 'top' }}><P><Strong>Early-stage technology:</Strong> TIGR-Tas has not yet been validated for monitoring use and requires extensive scientific validation to confirm its effectiveness.</P>
 <P><Strong>Regulatory challenges:</Strong> Obtaining CE-IVDR (EU) or FDA (US) certification is a complex and costly process.</P>
 </TD></TR>
 </TBody>
 </Table>
 </TableWrapper>
 <TableWrapper>
-<Table>
+<Table style={{ verticalAlign: 'top', tableLayout: 'fixed', width: '100%' }}>
 <THead>
 <TR><TH>Opportunities</TH><TH>Threats</TH></TR>
 </THead>
 <TBody>
-<TR><TD><P><Strong>Large market:</Strong> The global tick-borne disease diagnostics market was estimated to be approximately 10 billion USD in 2023, with the POC molecular diagnostics segment exceeding 8 billion USD.</P>
+<TR><TD style={{ verticalAlign: 'top' }}><P><Strong>Large market:</Strong> The global tick-borne disease diagnostics market was estimated to be approximately 10 billion USD in 2023, with the POC molecular diagnostics segment exceeding 8 billion USD.</P>
 <P><Strong>New segments:</Strong> Beyond hospitals, potential customers include ecological labs, universities, and public health agencies.</P>
 <P><Strong>Partnerships:</Strong> Potential collaborations with organizations such as the CDC, ECDC, and national health services for enhanced disease surveillance.</P>
 <P><Strong>Investor interest:</Strong> There is a rising focus on rapid molecular testing technologies.</P>
 <P><Strong>Climate change:</Strong> Broader tick distribution due to climate change is increasing the need for diagnostics and monitoring.</P>
-</TD><TD><P><Strong>Technological risks:</Strong> TIGR-Tas may be impractical or challenging to commercialize.</P>
+</TD><TD style={{ verticalAlign: 'top' }}><P><Strong>Technological risks:</Strong> TIGR-Tas may be impractical or challenging to commercialize.</P>
 <P><Strong>Market acceptance:</Strong> Physicians might remain skeptical about the accuracy of this new approach.</P>
 <P><Strong>Financial challenges:</Strong> Raising capital could be difficult without strong clinical evidence.</P>
 <P><Strong>Regulatory hurdles:</Strong> The lengthy certification processes may delay market entry.</P>
@@ -70,15 +70,15 @@ function Entrepreneurship() {
 <H2 id="heading 3">PEST Analysis</H2>
 <P>The <Strong>PEST</Strong> analysis identifies the <Strong>political, economic, social, and technological factors</Strong> that affect our product's competitiveness, primarily shaped by stakeholder feedback detailed on our Integrated Human Practices page.</P>
 <TableWrapper>
-<Table>
+<Table style={{ tableLayout: 'fixed', width: '100%' }}>
 <THead>
 <TR><TH>P - Political</TH><TH>E - Economic</TH></TR>
 </THead>
 <TBody>
-<TR><TD><P>Decisions impact the monitoring capacity of public health agencies, resulting in <Strong>limited data</Strong>.</P>
+<TR><TD style={{ verticalAlign: 'top' }}><P>Decisions impact the monitoring capacity of public health agencies, resulting in <Strong>limited data</Strong>.</P>
 <P>EU and national funding programs, such as Horizon Europe, offer opportunities for development and research support.</P>
 </TD>
-<TD><P>Target customers include surveillance centers, laboratories, and healthcare institutions.</P>
+<TD style={{ verticalAlign: 'top' }}><P>Target customers include surveillance centers, laboratories, and healthcare institutions.</P>
 <P>Financial support may come from private investment, EU funds, and biotechnology sponsors like Thermo Fisher Scientific and Milenia Biotec.</P>
 <P><Strong>Introducing this product could further develop Lithuania's biotechnology sector and research capabilities.</Strong></P>
 </TD></TR>
@@ -86,18 +86,18 @@ function Entrepreneurship() {
 </Table>
 </TableWrapper>
 <TableWrapper>
-<Table>
+<Table style={{ tableLayout: 'fixed', width: '100%' }}>
 <THead>
 <TR><TH>S - Social</TH><TH>T - Technological</TH></TR>
 </THead>
 <TBody>
-<TR><TD><P>There is a substantial public interest in ticks and tick-borne diseases, but people often lack practical knowledge on how to respond to tick bites.</P>
+<TR><TD style={{ verticalAlign: 'top' }}><P>There is a substantial public interest in ticks and tick-borne diseases, but people often lack practical knowledge on how to respond to tick bites.</P>
 <P>Surveys indicate a demand for simple, accessible, and rapid tests, though issues with affordability and availability remain key concerns.</P>
 <P>Patient experiences point to difficulties with diagnosis and treatment, contributing to mistrust in the current healthcare system.</P>
 <P>The low vaccination rates and information gaps underscore the <Strong>importance of public health monitoring systems</Strong>.</P>
 <P>Public trust in science and ethical research is vital for the project's success.</P>
 </TD>
-<TD><P>The project utilizes the TIGR-Tas RNP system, isothermal amplification (RPA), and lateral flow assay (LFA) tests. These are modern technologies with significant <Strong>innovation potential</Strong>.</P>
+<TD style={{ verticalAlign: 'top' }}><P>The project utilizes the TIGR-Tas RNP system, isothermal amplification (RPA), and lateral flow assay (LFA) tests. These are modern technologies with significant <Strong>innovation potential</Strong>.</P>
 <P>Collaboration with scientists and companies, such as Vilnius University, European Molecular Biology Laboratory, and Thermo Fisher Scientific, provides access to advanced technologies and reagents.</P>
 <P>Key technological challenges include ensuring accuracy, sensitivity, and reliability, as well as standardizing reagent supply and data analysis.</P>
 <P>Automation and data integration, such as a heat map solution, can enhance result analysis and facilitate the accumulation of scientific data.</P>
@@ -139,7 +139,8 @@ function Entrepreneurship() {
 <LI>Potential reduction in <Strong>disease burden and cost</Strong> by preventing outbreaks before they escalate.</LI>
 </UL>
 <P>In summary, IXPOSE aligns closely with One Health priorities. If developed and deployed well, it can play a vital role in closing existing gaps in surveillance, improving prevention, and protecting human, animal, and environmental health in a unified way.</P>
-<P>Fig. 1 <Link href="https://vsf-international.org/themes/one-health/">One Health \- VSF International graph.</Link> </P>
+<Figure src={ship_fig_1} caption={<P><b>Fig. 1</b> One Health - <Link href="https://vsf-international.org/themes/one-health/">VSF International graph.</Link> </P>}></Figure>
+
 <H2 id="heading 8">Long-Term Vision: Global Surveillance Network</H2>
 <P>Global disease surveillance is becoming increasingly vital as climate change, habitat shifts, and human travel facilitate the spread of vector-borne diseases, such as Lyme disease and <Strong>tick-borne encephalitis</Strong>. Current initiatives highlight both the necessity for and the practicability of cross-border collaboration. For example, <Strong>VectorNet</Strong> — a partnership between the <Strong>European Centre for Disease Prevention and Control (ECDC)</Strong> and the <Strong>European Food Safety Authority (EFSA)</Strong> —collects data on vectors and associated pathogens across Europe and the Mediterranean, providing a One Health perspective <ScrollLink to={"reference-14"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[14]</ScrollLink>. <Strong>The WHO’s Global Vector Control Response 2017-2030 (GVCR)</Strong> also stresses the need for enhanced global surveillance, coordination, and capacity building <ScrollLink to={"reference-15"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[15]</ScrollLink>.</P>
 <P><Strong>IXPOSE could serve as a key node in a global surveillance network</Strong> by integrating rapid diagnostics (RPA and the novel TIGR-Tas system) with ecological monitoring. In this model, data obtained from tests would be manually uploaded by researchers and institutions into shared databases, allowing the combination of clinical and environmental information for large-scale analysis. </P>

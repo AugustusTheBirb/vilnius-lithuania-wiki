@@ -7,7 +7,7 @@ import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
 import IhpTimeline from "../components/ihpTimeline";
-import { ihp_timeline_howto, ihp_timeline_groups, header_ihp, ihp_stakeholders } from "../static/images";
+import { ihp_timeline_howto, ihp_impact, ihp_timeline_groups, header_ihp, ihp_stakeholders } from "../static/images";
 import { navigate } from "gatsby";
 function HumanPractices() {
     const [modalOpen, setModalOpen] = useState(false);
@@ -82,6 +82,7 @@ function HumanPractices() {
 
 <H2 id="heading 1">Values</H2>
 <P>From the outset, we adopted a structured process to transform scattered feedback into actionable insights. This approach allowed us to integrate diverse perspectives into shaping <Strong>IXPOSE</Strong>, influencing both its technical design and overall direction. Our aim was not only to improve the scientific solution, but also to ensure it could enter the market responsibly, address real needs, and remain ethically grounded. These principles shaped our public engagement, educational activities, and collaborations, guiding both the development of <Strong>IXPOSE</Strong> and our outreach efforts.</P>
+<img src={ihp_impact} className="w-full my-4" alt="" />
 <OL>
 <LI><Strong>Integrity – transparency and reliability in scientific research.</Strong></LI>
 <P>At every stage, we prioritized openness and credibility. In experiments, meetings, and presentations, we strived to share information accurately and fairly, ensuring that our data reflected actual outcomes. By being transparent and consistent, we built trust with scientists, stakeholders, and the public. Integrity became the foundation of both our research and our relationships.</P>

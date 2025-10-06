@@ -61,8 +61,8 @@ export const TableWrapper = ({ children, title }) => (
   </div>
 );
 
-export const Table = ({ children }) => (
-  <table className="text-base min-w-full border-collapse overflow-hidden rounded-2xl">
+export const Table = ({ children, style }) => (
+  <table className="text-justify text-base min-w-full border-collapse overflow-hidden rounded-2xl" style={style}>
     {children}
   </table>
 );
@@ -87,8 +87,8 @@ export const TH = ({ children }) => (
   </th>
 );
 
-export const TD = ({ children }) => (
-  <td className="px-6 py-4 text-left">
+export const TD = ({ children, style }) => (
+  <td className="px-6 py-4 text-justify" style={style}>
     {children}
   </td>
 );
@@ -96,7 +96,7 @@ export const TD = ({ children }) => (
 // Media Components
 export const Figure = ({ src, alt, caption, figNumber }) => (
   <div className="my-4">
-    <img src={src} alt={alt} className="w-full h-max-100 mx-auto" />
+    <img src={src} alt={alt} className=" max-h-100 mx-auto" />
     <p className="text-sm text-center mt-2">
       {caption}
     </p>
