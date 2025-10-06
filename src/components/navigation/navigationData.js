@@ -16,7 +16,6 @@ export const navigationData = [
       { label: "Design", route: "/design" },
       { label: "Engineering", route: "/engineering" },
       { label: "Results", route: "/results" },
-      { label: "Proof of Concept", route: "/proof-of-concept" },
       { label: "Experiments", route: "/experiments" },
       { label: "Parts", route: "/parts" },
       { label: "Materials", route: "/materials" }

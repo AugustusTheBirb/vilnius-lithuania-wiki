@@ -9,9 +9,9 @@ import ScrollReveal from "../components/ScrollReveal"
 import { ixpose, landing_lfa, landing_magnifying, landing_protein } from "../static/images"
 import AnimatedPath from "../components/AnimatedPath"
 const IndexPage = () => {
-  const WaveDivider = ({ flip = false, color = "black" }) => (
+  const WaveDivider = ({ flip = false, color = "black", with_bg = true, className = "" }) => (
     <svg 
-      className={`w-full ${color === "black" ? "bg-igem-white" : "bg-igem-black"}`}
+      className={`w-full ${className} ${with_bg ? color === "black" ? "bg-igem-white" : "bg-igem-black" : ""}`}
       
       viewBox="0 0 1200 110" 
       preserveAspectRatio="none"
@@ -94,10 +94,18 @@ const IndexPage = () => {
     <Navigation/>
     <AccessibilityWidget />
     <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
-      <div className="w-full h-[100vh] bg-igem-white flex text-center justify-center items-center text-[clamp(2rem,4rem,8rem)] !text-black">
-        <iframe className="w-full h-full" title="Vilnius-Lithuania: landingTickLoop (2025) [English]" width="560" height="315" src="https://video.igem.org/videos/embed/upPPhDBU9uKMvrQTRsU2D5?loop=1&amp;autoplay=1&amp;muted=1&amp;title=0&amp;warningTitle=0&amp;controlBar=0&amp;peertubeLink=0" allow="fullscreen" sandbox="allow-same-origin allow-scripts allow-popups allow-forms" ></iframe>
+      <div className="relative mt-40 md:mt-20 bg-igem-white text-center justify-center items-center text-[clamp(2rem,4rem,8rem)] !text-black">
+        <video className="w-full h-full object-cover" autoPlay loop muted playsInline>
+          <source src="https://video.igem.org/download/streaming-playlists/hls/videos/e61374d7-62ea-4dac-ac6d-eee54cdaaaaa-480-fragmented.mp4" type="video/mp4" />
+        </video>
+        <ScrollReveal className="absolute top-1/4 left-1/4  p-4 md:p-8  rounded-2xl w-1/2" direction="up" distance={50} waitFor={1000} duration={1000}>
+            <img className="w-full"src={ixpose} alt="" />
+        </ScrollReveal>
       </div>
-      <WaveDivider color="black"/>
+      <div className="w-full relative">
+        <WaveDivider className="-translate-y-30" with_bg={false} color="black"/>
+        <div className="absolute bottom-0 left-0 bg-igem-black h-30 w-full"></div>
+      </div>
       <div className="w-full gap-4 h-200 bg-igem-black flex flex-col text-center justify-start py-8 items-center text-base !text-white">
         <h2 className="text-[4rem] font-bold leading-tight flex-shrink-0 px-4">
           What is <img className="inline align-middle h-25 mx-1 translate-y-1" src={ixpose} alt="iXpose" /> ?

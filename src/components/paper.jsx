@@ -14,7 +14,7 @@ function Paper({ children, showSideNav=true}) {
 
           {showSideNav && <SideNav />}
           {<main
-            className={`filter drop-shadow-2xl rounded-xl bg-igem-white p-4 overflow-hidden hyphens-auto break-words z-50
+            className={`filter drop-shadow-2xl rounded-xl bg-igem-white p-2 md:p-4 overflow-hidden hyphens-auto break-words z-50
           ${showSideNav ? "col-start-2 col-end-16 lg:col-start-6" :
             "col-start-2 -col-end-2 lg:col-start-3 lg:-col-end-3 "} text-justify w-full `}
 

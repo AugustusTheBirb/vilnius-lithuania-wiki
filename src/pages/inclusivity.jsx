@@ -10,7 +10,10 @@ import { title } from "framer-motion/client";
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
 import Carousel from "../components/Carousel"
 import { inclusivity_1, inclusivity_2, inclusivity_3, inclusivity_4, inclusivity_5, inclusivity_6 } from "../static/images";
+import PdfEmbed from "../components/PdfEmbed";
 function Inclusivity() {
+  const [lang, setLang] = React.useState('en');
+
   return(
   <>
 
@@ -37,7 +40,28 @@ function Inclusivity() {
 <P>To aid understanding, we have created a glossary of key terms. Many concepts in biology and synthetic biology can seem daunting at first, but with clear explanations of essential vocabulary, the booklet makes the subject more approachable and helps readers gain confidence as they learn. This ensures that even those encountering science for the first time can follow along, absorb the material, and gradually develop a deeper understanding of the concepts. The booklet also includes 24 engaging, curiosity-driven experiments that require neither expensive equipment nor complex reagents, making them ideal for classrooms and home use. <Strong>Each experiment provides background theory, a list of simple materials, step-by-step instructions, and practical tasks designed to encourage exploration and independent learning.</Strong></P>
 <P>Our booklet is intended for anyone interested in exploring the wonders of the natural world, from students in rural schools to science enthusiasts everywhere. By providing low-cost, accessible experiments, it promotes equal opportunities for those lacking advanced laboratory resources. Moreover, it fosters ongoing curiosity and encourages students to continue their scientific journey beyond the booklet itself.</P>
 <P>To minimize environmental impact, we have published the booklet exclusively in digital format (available below). This approach not only conserves paper but also provides broad accessibility, regardless of location. The booklet is available in both Lithuanian and English for maximum reach. If you are interested in translating our content into other languages, please request permission by contacting us through the details provided on our wiki page. Also, we sent the Experiment Booklet to every school available in <Link href="https://www.aikos.smm.lt/Registrai/Svietimo-ir-mokslo-institucijos/SitePages/Pagrindinis.aspx?ss=42b45159-3174-4534-8f01-be06c2d57428">the Education and Science Institutions Registry</Link>.</P>
-<P><Strong>ČIA KNYGUTĖ ĮTERPTI</Strong></P>
+<div className="flex justify-between text-xl gap-4 mb-4">
+  <button
+    onClick={() => setLang('en')}
+    className={`flex-1 border-2 border-igem-dblue px-4 py-2 rounded transition-colors ${
+      lang === 'en' ? 'bg-igem-dblue text-white' : 'bg-white text-igem-dblue hover:bg-gray-100'
+    }`}
+  >
+    English
+  </button>
+  <button
+    onClick={() => setLang('lt')}
+    className={`flex-1 border-2 border-igem-dblue px-4 py-2 rounded transition-colors ${
+      lang === 'lt' ? 'bg-igem-dblue text-white' : 'bg-white text-igem-dblue hover:bg-gray-100'
+    }`}
+  >
+    Lithuanian
+  </button>
+</div>
+{lang == 'en' && ( <PdfEmbed pdfUrl="https://static.igem.wiki/teams/5780/pdf/experiment-book-en-compressed.pdf" 
+  />)}
+{lang == 'lt' && (<PdfEmbed pdfUrl="https://static.igem.wiki/teams/5780/pdf/eksperimentu-knyga-lt-compressed.pdf" 
+  />)}
 <P>Looking ahead, our experiment booklet marks the beginning of a broader outreach effort. We plan to expand the collection of experiments by adding new activities that reflect emerging topics in synthetic biology and environmental sciences, ensuring the material stays current and relevant. We also intend to develop interactive versions, such as an online platform or mobile app, where students can watch demonstration videos, track progress, and share their results.</P>
 <P>Teacher engagement is also a priority. By creating teaching guides and organizing workshops, we aim to help educators use the booklet effectively, especially in rural schools with limited resources. Additionally, forming partnerships with local libraries and science centers can help us reach a wider audience and engage learners beyond traditional educational systems.</P>
 <P>Ultimately, our long-term goal is to translate the booklet into more languages and collaborate with other iGEM teams or international partners. This enables us to tailor the content to diverse cultural and educational contexts, making hands-on science accessible to a broader range of communities. <Strong>By expanding and sharing this resource, we hope to inspire curiosity, foster critical thinking, and strengthen the connection between science and society.</Strong></P>

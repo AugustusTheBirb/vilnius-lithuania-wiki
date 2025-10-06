@@ -1,18 +1,45 @@
-import * as React from "react"
-import '../styles/global.css'
+import React from "react";
 import Navigation from "../components/navigation/Navigation"
+import { AccessibilityWidget } from "../components/accesibillity/AccesibillityWidget"
+import Footer from "../components/footer/Footer"
+import Hero from "../components/Hero"
+import Paper from "../components/paper"
+import {Link as ScrollLink} from 'react-scroll'
+import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
+import { safety_1, safety_2 } from "../static/images";
 
-const Safety = () => {
-  return (
-    <>
-    <Navigation/>
-    <main className="">
-      <h1 className="bg-igem-white">SAFETY</h1>
-    </main>
-    </>
-  )
-}
+function Safety() {
+  return(
+  <>
+  <Navigation />
+  <AccessibilityWidget />
+  <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
+  <Hero title="Safety"/>
+  <Paper showSideNav={true}>
+    <H2 id="heading 0">Introduction </H2>
+    <P>Safety is a core value of the Vilnius-Lithuania iGEM team. We identified and managed potential hazards to ensure the well-being of both our team and the environment. Throughout the project, we consulted with our Principal Investigators, Dr. Stephen Knox Jones and Dr. Constantinos Patinios, as well as experienced staff at Vilnius University's Life Sciences Center, and the iGEM Safety and Security Committee. We strictly followed all required safety guidelines and recommendations.</P>
+    <H2 id="heading 1">Safe project design</H2>
+    <P>Our project uses <Em>Escherichia coli</Em> to express the Tas proteins for our field assay. The genes, sourced from <Em>the Thermoproteota archaeon</Em> and <Em>Flavonifractor plautii,</Em> were provided by researcher <Strong>Max E. Wilkinson</Strong> at <Strong>MIT's laboratory</Strong>, led by Feng Zhang<Strong>.</Strong> As such, our work only involved genetic material, not whole organisms. For pathogen detection, we synthesized specific conserved DNA regions rather than working with live organisms. Additional genes were obtained from IDT or collaborating researchers, rather than being isolated by us personally. We prioritized risk mitigation, particularly in relation to antimicrobial resistance, and adhered to the iGEM White List. No restricted components were used without prior approval from the iGEM Safety Committee. All biological materials are listed or have explicit authorization. Lab safety remains our top priority: we responsibly managed the risks of antibiotic resistance and used them responsibly, by following strict safety protocols. Recognizing the inherent risks in scientific research, we implemented rigorous safeguards to minimize hazards to human health and the environment from our genetic constructs. At all stages of the project development, we adhered to best practices for biosafety and biosecurity, ensuring full compliance with all iGEM safety protocols and regulations.</P>
+    <H2 id="heading 2">Safe lab work</H2>
+    <P>The project was conducted in a Biosafety Level 2 (BSL-2) laboratory that meets all hygiene, fire, and safety standards stipulated by the Office under the Ministry of Environment, in accordance with the LST EN ISO/IEC 17025:2018 standard. All biosafety measures were strictly followed, with team members adhering to safety protocols, including the use of personal protective equipment such as lab coats, gloves, and eye protection. All bacterial experiments were performed inside a biosafety cabinet to prevent contamination. Laboratory technicians provided targeted training on safe laboratory work, emphasizing the practical application and reinforcement of key concepts related to chemical, fire, and electrical safety, disinfection, good microbiological techniques, as well as emergency response procedures.</P>
+    <H2 id="heading 3">Microorganisms</H2>
+    <P>Synthetic biology-related work was conducted using non-pathogenic, well-characterized <Em>Escherichia coli</Em> strains, including <Em>E. coli</Em> Stabl3, <Em>E. coli</Em> DH5alpha, <Em>E. coli</Em> BL21, <Em>E. coli</Em> KRX, <Em>E. coli</Em> HMS174 <Em>E. coli</Em> K12, <Em>E. coli</Em> MACH1 and <Em>E. coli</Em> C41. All strains are classified as safe to work with in BSL-1 laboratory conditions and were generously provided by laboratories at the Vilnius University Life Sciences Center.</P>
+    <H2 id="heading 4">Safe use of harmful reagents and procedures</H2>
+    <P>Some experimental techniques required hazardous materials or equipment. We took all necessary precautions to ensure safety. UV light was used for sterilization and DNA imaging, team members always wore PPE, and we implemented the use of blue light transilluminators when possible to reduce UV exposure. When handling ethidium bromide, we followed safety data sheets, used fume hoods, wore PPE, and disposed of waste according to regulations. Handling antibiotics always with appropriate PPE, decontaminating work surfaces before and after use, and segregating and disposing of antibiotic waste correctly. For acrylamide, we strictly followed the manufacturer's safety instructions and ensured proper disposal of the gel. We proactively addressed hazards to ensure all laboratory activities were conducted safely.</P>
+    <H2 id="heading 5">Safe work with tick homogenates</H2>
+    <P>We use homogenates of lower invertebrates (<Em>Ixodes ricinus)</Em> spiked with target DNA as a surrogate sample for our test. The homogenates originate from wild tick samples collected by researchers from the Bioscience Institute, Life Sciences Center, Vilnius University. Collected samples are fixed in 70% ethanol to inactivate pathogens present on the surface of the ticks and preserve the sample DNA. Subsequently, the fixed samples are transported to a laboratory, where they are frozen and later used for homogenization and downstream qPCR experiments aimed at detecting DNA from tick-borne pathogens. The homogenates are confirmed to be free of <Em>Borrelia</Em> sp. DNA by PCR and RNA-free for Tick-borne encephalitis virus (TBEV) by RT-qPCR (<Strong>Fig. 1</Strong>, <Strong>Fig. 2</Strong>). The homogenates are also treated with RNAse and viral lysis buffer further to ensure inactivation of TBEV and other pathogens before transfer. Our partners are conducting their experiments in a BSL-2 lab, which is suitable for diagnostic and monitoring experiments that do not involve pathogen propagation.</P>
+    <P><Strong>Fig. 1.</Strong> <Strong>A</Strong> - RT-qPCR amplification plots of three different tick genomic DNA samples tested for the presence of TBEV RNA using SYBR Green based detection. All reactions were run in technical triplicates. In none of the reactions amplifications were noted. <Strong>B</Strong> \- Agarose gel electrophoresis of the RT-qPCR products, NTC – no-template control. No amplification was detected in any of the tick genomic DNA samples, indicating that TBEV RNA was not present.</P>
+    <P><Strong>Fig. 2. A</Strong> - qPCR amplification plots of three tick genomic DNA samples tested for the presence of the <Em>Borrelia burgdorferi</Em> <Em>sensu lato</Em> using SYBR Green-based detection. All reactions were run in technical triplicates. The second sample (blue lines) showed the highest <Em>Borrelia</Em> DNA load (Ct \~31–32), while in the two other genomic DNA samples, only one out of three replicates crossed the threshold, indicating a weak positive result. <Strong>B</Strong> \- Agarose gel electrophoresis of the qPCR products, NTC – no-template control. Results show specific amplicons of approximately 270 bp in sample 2, indicating the presence of <Em>Borrelia burgdorferi</Em> <Em>sensu lato</Em> in this genomic DNA.</P>
+    <H2 id="heading 6">Safe work with genomic DNA</H2>
+    <P>Genomic DNA (gDNA) was extracted from the tick <Em>Ixodes ricinus, which carries the</Em> pathogen <Em>Borrelia burgdorfer,</Em> and prepared for us by the Bioscience Institute, Life Sciences Center. The <Em>Borrelia burgdorferi</Em> genome encodes various proteins that enable it to adhere to host surfaces and evade the host's immune system. These proteins are unlikely to be dangerous outside the context of <Em>Borrelia burgdorferi</Em> cells. Furthermore, these proteins are extremely unlikely to be accidentally synthesized in the cell-free systems that we will be using. We will take precautions when working with <Em>B. burgdorferi</Em> gDNA to eliminate any possible health hazards to our team members. <Em>B. burgdorferi</Em> gDNA will be handled exclusively in biosafety cabinets to contain any aerosols that may be formed during experimentation. Work surfaces will be sterilized, and team members conducting these experiments will wear safety gloves to avoid skin contact. Additionally, we are using <Em>Rickettsia</Em> sp. gene fragments that code for non-toxic proteins as another form of surrogate sample. These gene fragments have been obtained from Twist, a sponsor company of the iGEM competition. The same safety precautions as with <Em>B. burgdorferi</Em> gDNA are exercised when handling <Em>Rickettsia</Em> gene fragments.</P>
+    <H2 id="heading 7">Data Security</H2>
+    <P>During the project’s development, we conducted several anonymous surveys focused on specific topics. Our approach to data collection did not require formal prior ethical approval, as all information was managed in accordance with national laws and guidelines. Participants were informed that all procedures adhered to the General Data Protection Regulation (GDPR). These measures ensured strict confidentiality and data protection throughout the study.</P>
+
+  </Paper>
+  </div>
+  <Footer />
+  </>
+
+)}
 
 export default Safety
-
-export const Head = () => <title>Safety</title>

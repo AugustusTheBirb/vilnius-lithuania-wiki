@@ -132,5 +132,8 @@ export const
     inclusivity_3 = `https://static.igem.wiki/teams/5780/inclusivity/3-cropped.svg`,
     inclusivity_4 = `https://static.igem.wiki/teams/5780/inclusivity/4-cropped.svg`,
     inclusivity_5 = `https://static.igem.wiki/teams/5780/inclusivity/5-cropped.svg`,
-    inclusivity_6 = `https://static.igem.wiki/teams/5780/inclusivity/6-cropped.svg`;
-    
+    inclusivity_6 = `https://static.igem.wiki/teams/5780/inclusivity/6-cropped.svg`,
+    safety_1 = `https://static.igem.wiki/teams/5780/safety/safety-1.webp`,
+    safety_2 = `https://static.igem.wiki/teams/5780/safety/safety-2.webp`,
+    animation_streptavidin = `https://static.igem.wiki/teams/5780/animations/streptavidin-animacija-embed.json`,
+    animation_anti_dig = `https://static.igem.wiki/teams/5780/animations/anti-dig-animacija-embed-fixed.json`;
