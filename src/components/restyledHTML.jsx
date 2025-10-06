@@ -55,8 +55,8 @@ export const LI = ({ children, id }) => (
 );
 
 // Table Components
-export const TableWrapper = ({ children }) => (
-  <div className="overflow-x-auto my-6 rounded-2xl shadow-lg" style={{ webkitOverflowScrolling: "touch" }}>
+export const TableWrapper = ({ children, title }) => (
+  <div className="overflow-x-auto my-6 rounded-2xl shadow-lg block w-full" style={{ webkitOverflowScrolling: "touch" }}>
     {children}
   </div>
 );
@@ -68,7 +68,7 @@ export const Table = ({ children }) => (
 );
 
 export const THead = ({ children }) => (
-  <thead className="bg-igem-dblue duration-150 hover:bg-igem-dblue-highlight text-igem-white">{children}</thead>
+  <thead className="bg-igem-dblue duration-100 hover:bg-igem-dblue-highlight text-igem-white">{children}</thead>
 );
 
 export const TBody = ({ children }) => (

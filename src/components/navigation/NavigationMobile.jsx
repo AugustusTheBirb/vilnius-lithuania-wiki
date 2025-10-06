@@ -1,4 +1,4 @@
-import React, { useState } from "react"
+import React, { useState, useEffect } from "react"
 import { navigationData } from "./navigationData.js";
 import {header_1_wave_alt, header_waves_alt, ixpose } from "../../static/images.js";
 import { AnimatePresence, motion } from 'framer-motion'
@@ -8,6 +8,7 @@ import { navigate } from "gatsby";
 function NavigationMobile() {
     const [activeDropdown, setActiveDropdown] = useState(null)
     const [showNav, setShowNav] = useState(false)
+    const [showBackToTop, setShowBackToTop] = useState(false)
     
     const toggleDropdown = (index) => {
         if (activeDropdown === index) {
@@ -17,7 +18,21 @@ function NavigationMobile() {
         }
       };
 
+    useEffect(() => {
+        const handleScroll = () => {
+            setShowBackToTop(window.scrollY > 300);
+        };
+
+        window.addEventListener('scroll', handleScroll);
+        return () => window.removeEventListener('scroll', handleScroll);
+    }, []);
+
+    const scrollToTop = () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+
     return (
+        <>
         <nav id="top" className="relative w-full h-20">
             <div className="p-10 pt-5 w-full flex justify-between z-60">
                 <img
@@ -131,8 +146,34 @@ function NavigationMobile() {
             className={`pointer-events-none h-130 absolute top-0 left-0  w-full object-cover z-59`}
             />
         </nav>
+
+        {/* Back to Top Button */}
+        <AnimatePresence>
+            {showBackToTop && (
+                <motion.button
+                    onClick={scrollToTop}
+                    className="fixed border-2 border-white bottom-6 right-6 z-50 bg-igem-dblue text-white p-4 rounded-full shadow-lg hover:bg-igem-dblue-highlight transition-colors"
+                    initial={{ opacity: 0, scale: 0 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0, scale: 0 }}
+                    transition={{ duration: 0.3 }}
+                    aria-label="Back to top"
+                >
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        className="h-6 w-6"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                    >
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 10l7-7m0 0l7 7m-7-7v18" />
+                    </svg>
+                </motion.button>
+            )}
+        </AnimatePresence>
+        </>
         );
-    
+
 }
 
 export default NavigationMobile

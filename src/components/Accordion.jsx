@@ -4,7 +4,7 @@ const AccordionItem = ({ title, content, isOpen, onToggle }) => {
 
   return (
     <div
-      className="overflow-hidden rounded-xl border-2 border-black my-2"
+      className="overflow-hidden  rounded-xl border-2 border-black my-2"
     >
       <button
         className="w-full flex rounded-xl items-center justify-between px-6 py-4 text-left hover:bg-gray-100 transition-colors"
@@ -17,7 +17,7 @@ const AccordionItem = ({ title, content, isOpen, onToggle }) => {
           </svg>
         </span>
       </button>
-      <div className={`${isOpen ? "h-auto py-4" : "h-0 overflow-hidden"} px-6  rounded-xl bg-gray-50"`}>
+      <div className={`overflow-x-scroll lg:overflow-auto  ${isOpen ? "h-auto py-4" : "h-0 overflow-hidden"} px-6  rounded-xl bg-gray-50"`}>
         {content}
       </div>
     </div>

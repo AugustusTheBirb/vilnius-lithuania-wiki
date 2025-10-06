@@ -87,21 +87,21 @@ function Education() {
   <P><Strong>E – Education for Impact:</Strong> Fostering continuity and lasting change.</P>
   <P>Through this framework, we promoted participation in various forms, including hands-on workshops, thought-provoking lectures and debates, scavenger hunts, hikes, quizzes, and interactive discussions.<Strong> Each activity was designed not only to share knowledge but to start conversations and spark curiosity, making education an ongoing journey rather than a single event.</Strong></P>
   
-  <div className="grid mt-4 bg-igem-dblue p-4 rounded-xl text-white grid-cols-3 max-w-200 mx-auto gap-x-10">
-    <p className="text-[2.5rem] font-bold text-center">34</p>
-    <p className="text-[2.5rem] font-bold text-center">5</p>
-    <p className="text-[2.5rem] font-bold text-center">15000</p>
-    <p className="text-xl  text-center">Events</p>
-    <p className="text-xl  text-center">Target Groups</p>
-    <p className="text-xl  text-center">Attendees</p>
+  <div className="grid mt-4 bg-igem-dblue p-4 rounded-xl text-white grid-cols-3 max-w-200 mx-auto gap-x-2 md:gap-x-10 gap-y-4 sm:gap-y-0">
+    <p className="text-base sm:text-[2.5rem] font-bold text-center">34</p>
+    <p className="text-base sm:text-[2.5rem] font-bold text-center">5</p>
+    <p className="text-base sm:text-[2.5rem] font-bold text-center">15000</p>
+    <p className="text-base text-center">Events</p>
+    <p className="text-base text-center">Target Groups</p>
+    <p className="text-base text-center">Attendees</p>
   </div>
 
   <div className="flex mb-4 gap-2 w-full mx-auto align-center justify-center my-8">
-    <div className="grid justify-center items-center grid-cols-4 h-full grid-rows-5 gap-4">
+    <div className="grid justify-center items-center grid-cols-2 sm:grid-cols-4 h-full grid-rows-10 sm:grid-rows-5 gap-4">
       {data.map((item, index) => (
           <>
-            <span key={index} className="text-center  filter bg-igem-dblue text-xl p-4 rounded-full text-white">{item.name}</span>
-            <span key={index*10} className="bg-gray-300  rounded-full text-center p-4 text-2xl font-bold ">{item.num}</span>
+            <span key={index} className="text-center filter bg-igem-dblue text-base sm:text-xl p-3 sm:p-4 rounded-full text-white">{item.name}</span>
+            <span key={index*10} className="bg-gray-300 rounded-full text-center p-3 sm:p-4 text-base sm:text-xl font-bold">{item.num}</span>
           </>
       ))}
     </div>
