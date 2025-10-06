@@ -4,6 +4,7 @@ import {header_1_wave_alt, header_waves_alt, ixpose } from "../../static/images.
 import { AnimatePresence, motion } from 'framer-motion'
 import HamburgerButton from "./HamburgerButton.jsx";
 import { navigate } from "gatsby";
+import { Link as ScrollLink } from "react-scroll";
 
 function NavigationMobile() {
     const [activeDropdown, setActiveDropdown] = useState(null)
@@ -27,10 +28,6 @@ function NavigationMobile() {
         return () => window.removeEventListener('scroll', handleScroll);
     }, []);
 
-    const scrollToTop = () => {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-    };
-
     return (
         <>
         <nav id="top" className="relative w-full h-20">
@@ -39,6 +36,7 @@ function NavigationMobile() {
                 src={ixpose}
                 alt="ixpose logo"
                 className="mt-2 h-15 object-cover z-60"
+                onClick={(e) => {e.preventDefault(); navigate("/")}}
                 />
                 <HamburgerButton setIsOpen={setShowNav} isOpen={showNav}/>
             </div>
@@ -150,25 +148,31 @@ function NavigationMobile() {
         {/* Back to Top Button */}
         <AnimatePresence>
             {showBackToTop && (
-                <motion.button
-                    onClick={scrollToTop}
-                    className="fixed border-2 border-white bottom-6 right-6 z-50 bg-igem-dblue text-white p-4 rounded-full shadow-lg hover:bg-igem-dblue-highlight transition-colors"
-                    initial={{ opacity: 0, scale: 0 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    exit={{ opacity: 0, scale: 0 }}
-                    transition={{ duration: 0.3 }}
-                    aria-label="Back to top"
+                <ScrollLink
+                    to="top"
+                    smooth={true}
+                    duration={500}
+                    offset={-100}
                 >
-                    <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        className="h-6 w-6"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        stroke="currentColor"
+                    <motion.button
+                        className="fixed border-2 border-white bottom-6 right-6 z-50 bg-igem-dblue text-white p-4 rounded-full shadow-lg hover:bg-igem-dblue-highlight transition-colors"
+                        initial={{ opacity: 0, scale: 0 }}
+                        animate={{ opacity: 1, scale: 1 }}
+                        exit={{ opacity: 0, scale: 0 }}
+                        transition={{ duration: 0.3 }}
+                        aria-label="Back to top"
                     >
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 10l7-7m0 0l7 7m-7-7v18" />
-                    </svg>
-                </motion.button>
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            className="h-6 w-6"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            stroke="currentColor"
+                        >
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 10l7-7m0 0l7 7m-7-7v18" />
+                        </svg>
+                    </motion.button>
+                </ScrollLink>
             )}
         </AnimatePresence>
         </>

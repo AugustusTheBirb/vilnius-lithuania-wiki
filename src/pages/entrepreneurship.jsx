@@ -6,7 +6,8 @@ import Hero from "../components/Hero"
 import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
-
+import Carousel from "../components/Carousel"
+import { ship_survey_1, ship_survey_2, ship_survey_3, ship_survey_4, } from "../static/images"
 function Entrepreneurship() {
   return(
   <>
@@ -173,7 +174,7 @@ function Entrepreneurship() {
 <P><Strong>Public Health</Strong> – It was found that Lithuania lacks accurate data on tick-borne diseases, diagnoses are often based on clinical symptoms, and vaccination rates are low. This drove the project to focus on collecting robust scientific data.</P>
 <P><Strong>Business and Commercialization</Strong> – Insights were gained into regulatory requirements (IVDR, CE), quality management, and available funding sources. <Strong>Success depends on a clear business model, attracting investors, and building a strong team.</Strong></P>
 <P><Strong>Public Insights</Strong> – Surveys and interviews revealed a significant demand for accessible, rapid, and reliable tests, as well as a need for better public information.</P>
-<P><Strong>ČIA ĮTERPTI END-USER SURVEY</Strong></P>
+<Carousel images={[ship_survey_1,ship_survey_2,ship_survey_3,ship_survey_4]}> </Carousel>
 <P><Strong>Ethics and Communication</Strong> – The importance of scientific credibility, ethical use of data, and transparent communication was stressed. Science education plays a key role in reducing fear and building public trust.</P>
 <H2 id="heading 11">References</H2>
 <OL>

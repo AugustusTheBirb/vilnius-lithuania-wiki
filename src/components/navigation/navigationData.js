@@ -5,7 +5,6 @@ export const navigationData = [
       { label: "Description", route: "/description" },
       { label: "Safety", route: "/safety" },
       { label: "Entrepreneurship", route: "/entrepreneurship" },
-      { label: "Implementation", route: "/implementation" },
       { label: "Contribution", route: "/contribution" },
       { label: "Graphic Design", route: "/graphic-design" }
     ]

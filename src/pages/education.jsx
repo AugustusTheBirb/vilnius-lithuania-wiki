@@ -59,10 +59,16 @@ import {
   education_tvarumo_1, 
   education_tvarumo_2, 
   education_tvarumo_3,
-  header_education
+  header_education,
+  education_b,
+  education_r,
+  education_i,
+  education_d,
+  education_g,
+  education_e,
 
 } from "../static/images";
-
+import ScrollReveal from "../components/ScrollReveal";
 import Carousel from "../components/Carousel";
 function Education() {
   const data = [{name: "(De)Code Nature", num: 29},{name: "Inmates", num: 44},
@@ -79,37 +85,28 @@ function Education() {
   <Paper showSideNav={false}>
   <H2 id="heading 0">Introduction</H2>
   <P>In science, <Strong>communication is never one-sided—it thrives on the exchange of ideas and opinions</Strong>. This year, our team prioritized dialogue and interaction in our educational initiatives by collecting feedback and engaging with diverse communities. To steer our efforts, we created <Strong>BRIDGE</Strong>—<Strong>a framework that reflects the core values education in synthetic biology and science should uphold:</Strong></P>
-  <P><Strong>B – Building Understanding:</Strong> Making complex concepts accessible.  </P>
-  <P><Strong>R – Real-World Relevance:</Strong> Demonstrating how (synthetic) biology impacts everyday life.  </P>
-  <P><Strong>I – Inclusivity & Accessibility:</Strong> Ensuring that everyone, regardless of their background, could engage with science.  </P>
-  <P><Strong>D – Dialogue & Engagement:</Strong> Encouraging discussion and collaborative learning.  </P>
-  <P><Strong>G – Growth & Lifelong Learning:</Strong> Inspiring continued curiosity.  </P>
-  <P><Strong>E – Education for Impact:</Strong> Fostering continuity and lasting change.</P>
+  <ScrollReveal className="w-full" direction="left" distance={50} duration={800}>
+    <img src={education_b} className="mx-auto max-h-20 mb-2" alt="BRIDGE acronym B" />
+  </ScrollReveal>
+  <ScrollReveal className="w-full" direction="right" distance={50} duration={800}>
+    <img src={education_r} className="mx-auto max-h-20 mb-2" alt="BRIDGE acronym R" />
+  </ScrollReveal>
+  <ScrollReveal className="w-full" direction="left" waitFor={800} distance={50} duration={800}>
+    <img src={education_i} className="mx-auto max-h-20 mb-2" alt="BRIDGE acronym I" />
+  </ScrollReveal>
+  <ScrollReveal className="w-full" direction="right" waitFor={800} distance={50} duration={800}>
+    <img src={education_d} className="mx-auto max-h-20 mb-2" alt="BRIDGE acronym D" />
+  </ScrollReveal>
+  <ScrollReveal className="w-full" direction="left" waitFor={1600} distance={50} duration={800}>
+    <img src={education_g} className="mx-auto max-h-20 mb-2" alt="BRIDGE acronym G" />
+  </ScrollReveal>
+  <ScrollReveal className="w-full" direction="right" waitFor={1600} distance={50} duration={800}>
+    <img src={education_e} className="mx-auto max-h-20 mb-2" alt="BRIDGE acronym E" />
+  </ScrollReveal>
+
   <P>Through this framework, we promoted participation in various forms, including hands-on workshops, thought-provoking lectures and debates, scavenger hunts, hikes, quizzes, and interactive discussions.<Strong> Each activity was designed not only to share knowledge but to start conversations and spark curiosity, making education an ongoing journey rather than a single event.</Strong></P>
   
-  <div className="grid mt-4 bg-igem-dblue p-4 rounded-xl text-white grid-cols-3 max-w-200 mx-auto gap-x-2 md:gap-x-10 gap-y-4 sm:gap-y-0">
-    <p className="text-base sm:text-[2.5rem] font-bold text-center">34</p>
-    <p className="text-base sm:text-[2.5rem] font-bold text-center">5</p>
-    <p className="text-base sm:text-[2.5rem] font-bold text-center">15000</p>
-    <p className="text-base text-center">Events</p>
-    <p className="text-base text-center">Target Groups</p>
-    <p className="text-base text-center">Attendees</p>
-  </div>
 
-  <div className="flex mb-4 gap-2 w-full mx-auto align-center justify-center my-8">
-    <div className="grid justify-center items-center grid-cols-2 sm:grid-cols-4 h-full grid-rows-10 sm:grid-rows-5 gap-4">
-      {data.map((item, index) => (
-          <>
-            <span key={index} className="text-center filter bg-igem-dblue text-base sm:text-xl p-3 sm:p-4 rounded-full text-white">{item.name}</span>
-            <span key={index*10} className="bg-gray-300 rounded-full text-center p-3 sm:p-4 text-base sm:text-xl font-bold">{item.num}</span>
-          </>
-      ))}
-    </div>
-  </div>
-  {/* <div className="grid grid-cols-2 max-w-200 mx-auto gap-10">
-  <p className="text-center w-full bg-igem-dblue text-3xl p-4 rounded-full text-white max-w-100 mx-auto">Total: </p>
-  <p className="text-center w-full bg-gray-300 text-3xl p-4 rounded-full font-bold max-w-100 mx-auto">14828</p>
-  </div> */}
 <Accordion>
   <section title="The Life Trilogy: A Three-Part Experience">
     <P>In our commitment to public education, we organized <Strong>The Life Trilogy</Strong>: a three-part series of events inviting diverse audiences to explore biology not only as a science, but also as a lens for understanding themselves and the world. By blending discussion, sensory experiences, and thought-provoking lectures, The Life Trilogy encouraged people from all backgrounds to engage with fundamental questions central to our mission: <Strong>how biology shapes identity, perception, and daily life.</Strong></P>
@@ -222,6 +219,26 @@ function Education() {
   <Carousel images={[education_kalejimai_1,education_kalejimai_2]} />
   </section>
 </Accordion>
+  <div className="grid mt-4 bg-igem-dblue p-4 rounded-xl text-white grid-cols-3 max-w-200 mx-auto gap-x-2 md:gap-x-10 gap-y-4 sm:gap-y-0">
+    <p className="text-base sm:text-[2.5rem] font-bold text-center">34</p>
+    <p className="text-base sm:text-[2.5rem] font-bold text-center">5</p>
+    <p className="text-base sm:text-[2.5rem] font-bold text-center">15000</p>
+    <p className="text-base text-center">Events</p>
+    <p className="text-base text-center">Target Groups</p>
+    <p className="text-base text-center">Attendees</p>
+  </div>
+
+  <div className="flex mb-4 gap-2 w-full mx-auto align-center justify-center my-8">
+    <div className="grid justify-center items-center grid-cols-2 sm:grid-cols-4 h-full grid-rows-10 sm:grid-rows-5 gap-4">
+      {data.map((item, index) => (
+          <>
+            <span key={index} className="text-center filter bg-igem-dblue text-base sm:text-xl p-3 sm:p-4 rounded-full text-white">{item.name}</span>
+            <span key={index*10} className="bg-gray-300 rounded-full text-center p-3 sm:p-4 text-base sm:text-xl font-bold">{item.num}</span>
+          </>
+      ))}
+    </div>
+  </div>
+
 <H2 id="heading 8">Conclusion</H2>
 <P><Strong>Our education-focused initiatives successfully engaged a broad and diverse audience. </Strong>We aimed for a lasting impact by experimenting with various activities, including the use of QR codes, conducting surveys, holding workshops and lectures, organizing discussions and hikes, producing a podcast, creating quizzes, conducting experiments, and more. After each activity, we reflected on our experiences, collected feedback, and refined our methods to ensure continuous improvement for both participants and the team. <Strong>Our goal was not only to educate, but also to spark curiosity and change perspectives about science.</Strong></P>
   <H2 id="heading 9">References </H2>

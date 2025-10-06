@@ -169,9 +169,8 @@ const IndexPage = () => {
         </div>
         <div className="mb-10 w-full grid gap-4 grid-cols-1 md:grid-cols-2 text-2xl col-span-full">
           <ScrollReveal className="flex flex-col justify-center" direction="up" distance={50} duration={800}>
-
               <img src={landing_magnifying} className=" mx-auto mb-4 w-50 " alt="" />
-              <p className="w-80 text-center mx-auto ">Novel RNA guided DNA targeting TIGR-Tas system which is <strong>PAM independent</strong></p>
+              <p className="w-80 text-center mx-auto ">Novel RNA-guided DNA-targeting TIGR-Tas system which is <strong>PAM independent</strong></p>
           </ScrollReveal>
           <ScrollReveal className="flex flex-col justify-center" waitFor={800} direction="up" distance={50} duration={800}>
               <img src={landing_protein} className=" mx-auto mb-4 w-50 " alt="" />

@@ -42,7 +42,7 @@ const ScrollReveal = ({
   // Handle sequential animations
   useEffect(() => {
     if (isVisible) {
-      if (waitFor) {
+      if (waitFor !== null) {
         // Wait for the previous animation to complete
         const timer = setTimeout(() => {
           setShouldAnimate(true);
