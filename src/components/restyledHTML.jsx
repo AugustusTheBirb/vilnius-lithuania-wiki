@@ -96,7 +96,7 @@ export const TD = ({ children }) => (
 // Media Components
 export const Figure = ({ src, alt, caption, figNumber }) => (
   <div className="my-4">
-    <img src={src} alt={alt} className="h-100 w-auto mx-auto" />
+    <img src={src} alt={alt} className="w-full h-max-100 mx-auto" />
     <p className="text-sm text-center mt-2">
       <b>Fig {figNumber}.</b> {caption}
     </p>

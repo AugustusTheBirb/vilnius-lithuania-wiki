@@ -8,7 +8,7 @@ function Hero({title, bg_img}) {
         backgroundSize: '100% auto',
 
       }}
-      className="justify-end flex flex-col items-center h-140 mb-0">
+      className="justify-end flex flex-col items-center h-90 md:h-110 lg:h-140 mb-0">
         <div className="border-4 border-white rounded-2xl">
           <h1 className="z-50 bg-opacity-10 bg-transparent rounded-2xl backdrop-blur-md text-white p-8 text-5xl md:text-8xl">
             {title}
