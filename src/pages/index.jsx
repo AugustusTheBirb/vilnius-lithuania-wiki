@@ -168,19 +168,20 @@ const IndexPage = () => {
           <p className="text-2xl text-center">We integrate these foundational technologies to create a rapid, precise, and field-deployable detection tool</p>
         </div>
         <div className="mb-10 w-full grid gap-4 grid-cols-1 md:grid-cols-2 text-2xl col-span-full">
-            <div className="flex flex-col justify-center">
+          <ScrollReveal className="flex flex-col justify-center" direction="up" distance={50} duration={800}>
+
               <img src={landing_magnifying} className=" mx-auto mb-4 w-50 " alt="" />
               <p className="w-80 text-center mx-auto ">Novel RNA guided DNA targeting TIGR-Tas system which is <strong>PAM independent</strong></p>
-            </div>
-            <div className="flex flex-col justify-center">
+          </ScrollReveal>
+          <ScrollReveal className="flex flex-col justify-center" waitFor={800} direction="up" distance={50} duration={800}>
               <img src={landing_protein} className=" mx-auto mb-4 w-50 " alt="" />
               <p className="w-80 text-center mx-auto ">Specific protein labeling using <strong>connectase enzyme</strong></p>
-            </div>
+          </ScrollReveal>
         </div>
-        <div className="w-full col-span-full text-2xl">
+        <ScrollReveal className="w-full col-span-full text-2xl" waitFor={1000} direction="up" distance={50} duration={800}>
           <img src={landing_lfa} className=" mx-auto mb-4 w-100 " alt="" />
           <p>Using <strong>Lateral flow assays</strong> and <strong>Isothermal DNA amplification</strong> field conditions</p>
-        </div>
+        </ScrollReveal>
       </div>
       <WaveDivider color="black" />
     </div>

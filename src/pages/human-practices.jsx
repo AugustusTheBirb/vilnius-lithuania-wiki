@@ -129,14 +129,14 @@ function HumanPractices() {
 
 
 <H2 id="heading 4">Interactive Timeline</H2>
-<H3 id="subheading 6">How to read the timeline?</H3>
+<H3 >How to read the timeline?</H3>
 <div className="grid grid-cols-[3fr_5px_1fr] gap-4 w-full">
       <img className="w-full my-auto" src={ihp_timeline_howto} alt="" />
       <div className="w-full h-full bg-igem-dblue-highlight rounded-full"></div>
       <img className="w-full my-auto" src={ihp_timeline_groups} alt="" />
 </div>
-<H3 id="subheading 6">Timeline</H3>
-<IhpTimeline openModal={openModal} className="w-full h-auto"/>
+<H3 >Timeline</H3>
+<IhpTimeline openModal={openModal} className="will-change-transform w-full h-auto"/>
 <H2 id="heading 5">Conclusion</H2>
 <P>Integrated Human Practices guided the evolution of <Strong>IXPOSE</Strong> from its inception to completion. By collaborating with diverse stakeholders, we aligned our scientific objectives with real-world needs and requirements. While our initial goal was to help diagnose tick-borne diseases, consultations with infectious disease researchers, arachnologists, bioethicists, and other experts led us to focus on developing a tool for monitoring tick-borne pathogens. The continuous cycle of targeted feedback and iteration ensured our project is both scientifically robust and relevant, demonstrating the power of collaboration, reflection, and evidence-based design.</P>
 <H2 id="heading 6">References</H2>

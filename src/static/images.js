@@ -140,5 +140,5 @@ export const
     safety_1 = `https://static.igem.wiki/teams/5780/safety/safety-1.webp`,
     safety_2 = `https://static.igem.wiki/teams/5780/safety/safety-2.webp`,
     animation_streptavidin = `https://static.igem.wiki/teams/5780/animations/streptavidin-animacija-embed.json`,
-    animation_control_line = `https://static.igem.wiki/teams/5780/animations/control-animacija-embed-fixed.json`,
+    animation_control_line = `https://static.igem.wiki/teams/5780/animations/control-animacija-done.json`,
     animation_anti_dig = `https://static.igem.wiki/teams/5780/animations/anti-dig-animacija-embed-fixed.json`;

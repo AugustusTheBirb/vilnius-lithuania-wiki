@@ -5,7 +5,6 @@ function IhpTimeline({className, openModal}) {
 
     return (
         <>
-
         <svg id="Layer_1" className={className} data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" viewBox="0 0 950.86 11252.57">
   <defs>
     <filter id="drop-shadow-1" x="430.82" y="255.53" width="201" height="201" filterUnits="userSpaceOnUse">
@@ -769,7 +768,7 @@ function IhpTimeline({className, openModal}) {
     <g>
       <circle cx="528.18" cy="2087.26" r="86.75" fill="#761113" filter="url(#drop-shadow-5)"/>
       <g clip-path="url(#clippath-4)">
-        <image width="4320" height="4320" transform="translate(436.16 1997.88) scale(.04)" xlinkHref={ihp_person_5}/>
+        <image width="4320" height="4320" transform="translate(441.16 1999.88) scale(.04)" xlinkHref={ihp_person_5}/>
       </g>
     </g>
     <g>
