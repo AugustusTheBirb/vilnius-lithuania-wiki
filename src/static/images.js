@@ -157,5 +157,8 @@ export const
     ship_survey_3 = `https://static.igem.wiki/teams/5780/endusersurvey/3.svg`,
     ship_survey_4 = `https://static.igem.wiki/teams/5780/endusersurvey/4.svg`,
     animation_streptavidin = `https://static.igem.wiki/teams/5780/animations/streptavidin-animacija-embed.json`,
-    animation_control_line = `https://static.igem.wiki/teams/5780/animations/control-animacija-done.json`,
-    animation_anti_dig = `https://static.igem.wiki/teams/5780/animations/anti-dig-animacija-embed-fixed.json`;
+    animation_control_line = `https://static.igem.wiki/teams/5780/animations/control-animacija-embed-fixed.json`,
+    animation_anti_dig = `https://static.igem.wiki/teams/5780/animations/anti-dig-animacija-embed-fixed.json`,
+    software_1=`https://static.igem.wiki/teams/5780/software/software-architecture-1.svg`,
+    software_2=`https://static.igem.wiki/teams/5780/software/software-uml-2.svg`,
+    software_3=`https://static.igem.wiki/teams/5780/software/software-3.webp`;

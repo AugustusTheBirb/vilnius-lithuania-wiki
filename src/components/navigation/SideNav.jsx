@@ -30,14 +30,14 @@ export function SideNav({ className }) {
       getElementY(section)
     ))
 
-    const sectionLinks = Array.from(sectionElements).map((section, index) => (  
+    const sectionLinks = Array.from(sectionElements).map((section, index) => (
       {
       name: section.textContent || "",
       to: section.id,
       subsections: Array.from(getSubsections(Array.from(subSectionElements), sectionYs[index], 
-        sectionYs[index === sectionYs.length-1 ? Infinity : index+1])).map((subsection) => ({
+        index === sectionYs.length-1 ? Infinity : sectionYs[index+1])).map((subsection) => ({
         name: subsection.textContent || "",
-        to: subsection.id,})) 
+        to: subsection.id,}))
       }
   ));
 
