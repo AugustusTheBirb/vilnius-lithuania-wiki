@@ -94,11 +94,35 @@ export const TD = ({ children, style }) => (
 );
 
 // Media Components
-export const Figure = ({ src, alt, caption, figNumber }) => (
-  <div className="my-4">
-    <img src={src} alt={alt} className=" max-h-100 mx-auto" />
-    <p className="text-sm text-center mt-2">
-      {caption}
-    </p>
-  </div>
-);
+export const Figure = ({ src, alt, images, caption, figNumber }) => {
+  // Support both old API (single src) and new API (images array)
+  const imageList = images || (src ? [src] : []);
+
+  return (
+    <div className="my-4">
+      {imageList.length === 3 ? (
+        // Pyramid layout for 3 images
+        <div className="space-y-2">
+          <div className="flex justify-center">
+            <img src={imageList[0]} alt={alt} className="max-h-100 mx-auto w-full object-contain" />
+          </div>
+          <div className="grid grid-cols-2 gap-2">
+            <img src={imageList[1]} alt={alt} className="max-h-100 mx-auto w-full object-contain" />
+            <img src={imageList[2]} alt={alt} className="max-h-100 mx-auto w-full object-contain" />
+          </div>
+        </div>
+      ) : imageList.length === 2 ? (
+        // Two images stacked vertically
+        <>
+          <img src={imageList[0]} alt={alt} className="max-h-100 mx-auto mb-2" />
+          <img src={imageList[1]} alt={alt} className="max-h-100 mx-auto" />
+        </>
+      ) : (
+        // Single image
+        <img src={imageList[0]} alt={alt} className="max-h-100 mx-auto" />
+      )}
+      <p className="text-sm text-center mt-2" dangerouslySetInnerHTML={{__html: `${figNumber ? `<b>Fig. ${figNumber} </b>` : ""}`+caption}}>
+      </p>
+    </div>
+  );
+};
