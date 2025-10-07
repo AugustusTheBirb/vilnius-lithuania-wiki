@@ -1,15 +1,17 @@
-import React, { useEffect, useState, useRef } from "react";
+import React, { useEffect, useState, useRef, useMemo } from "react";
 import { Link as ScrollLink } from "react-scroll";
 import { tick } from "../../static/images.js";
 import SideNavLink from "./SideNavLink.jsx";
 import { AnimatePresence, motion } from 'framer-motion'
 
-export function SideNav({ className }) {
+const SideNav = React.memo(function SideNav({ className }) {
   const [sections, setSections] = useState([]);
   const [currentSection, setCurrentSection] = useState("");
   const [currentSubsection, setCurrentSubsection] = useState("");
 
   const containerRef = useRef(null);
+  const observerRef = useRef(null);
+  const sectionElementsRef = useRef([]);
 
   function getElementY(el) {
     const rect = el.getBoundingClientRect();
@@ -25,7 +27,7 @@ export function SideNav({ className }) {
   useEffect(() => {
     const subSectionElements = document.querySelectorAll("h3[id]");
     const sectionElements = document.querySelectorAll("h2[id]");
-    
+
     const sectionYs = Array.from(sectionElements).map((section) => (
       getElementY(section)
     ))
@@ -34,7 +36,7 @@ export function SideNav({ className }) {
       {
       name: section.textContent || "",
       to: section.id,
-      subsections: Array.from(getSubsections(Array.from(subSectionElements), sectionYs[index], 
+      subsections: Array.from(getSubsections(Array.from(subSectionElements), sectionYs[index],
         index === sectionYs.length-1 ? Infinity : sectionYs[index+1])).map((subsection) => ({
         name: subsection.textContent || "",
         to: subsection.id,}))
@@ -46,50 +48,65 @@ export function SideNav({ className }) {
 
 
   useEffect(() => {
-    const handleScroll = () => {
-      if (sections.length === 0) return;
+    if (sections.length === 0) return;
 
-      const sectionElements = sections.map((section) =>
-        document.getElementById(section.to)
-      );
+    // Cache section and subsection elements
+    const sectionElements = sections.map((section) =>
+      document.getElementById(section.to)
+    );
+    sectionElementsRef.current = sectionElements;
 
-      const sectionsAbove = sectionElements.filter((section) => {
-        if (!section) return false;
-        const rect = section.getBoundingClientRect();
-        return rect.top <= 150;
-      });
-
-      const current =
-        sectionsAbove.length > 0
-          ? sectionsAbove[sectionsAbove.length - 1]?.id || ""
-          : sections[0]?.to || "";
-
-      setCurrentSection(current);
-      
-      const activeSection = sections.find(obj => obj.to === current)
-      const activeSubsections = activeSection.subsections.map((subsection) =>
-        document.getElementById(subsection.to)
-      );
-
-      const subsectionsAbove = activeSubsections.filter((subsection) => {
-        if (!subsection) return false;
-        const rect = subsection.getBoundingClientRect();
-        return rect.top <= 150;
-      });
-
-      const activeSub =
-        subsectionsAbove.length > 0
-          ? subsectionsAbove[subsectionsAbove.length - 1]?.id || ""
-          : activeSubsections[0]?.to || "";
-
-      setCurrentSubsection(activeSub)
+    // Create IntersectionObserver for better performance
+    const observerOptions = {
+      root: null,
+      rootMargin: '-150px 0px -60% 0px',
+      threshold: 0
     };
 
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    handleScroll();
+    const observerCallback = (entries) => {
+      // Find all visible sections
+      const visibleSections = entries
+        .filter(entry => entry.isIntersecting)
+        .map(entry => entry.target.id);
+
+      if (visibleSections.length > 0) {
+        // Use the first visible section as current
+        const newCurrentSection = visibleSections[0];
+        setCurrentSection(newCurrentSection);
+
+        // Update subsection
+        const activeSection = sections.find(obj => obj.to === newCurrentSection);
+        if (activeSection && activeSection.subsections.length > 0) {
+          const subsectionIds = activeSection.subsections.map(s => s.to);
+          const visibleSubsection = subsectionIds.find(id => visibleSections.includes(id));
+
+          if (visibleSubsection) {
+            setCurrentSubsection(visibleSubsection);
+          } else {
+            setCurrentSubsection(activeSection.subsections[0]?.to || "");
+          }
+        }
+      }
+    };
+
+    observerRef.current = new IntersectionObserver(observerCallback, observerOptions);
+
+    // Observe all sections and subsections
+    sectionElements.forEach(el => {
+      if (el) observerRef.current.observe(el);
+    });
+
+    sections.forEach(section => {
+      section.subsections.forEach(subsection => {
+        const el = document.getElementById(subsection.to);
+        if (el) observerRef.current.observe(el);
+      });
+    });
 
     return () => {
-      window.removeEventListener("scroll", handleScroll);
+      if (observerRef.current) {
+        observerRef.current.disconnect();
+      }
     };
   }, [sections]);
 
@@ -168,6 +185,6 @@ export function SideNav({ className }) {
       </div>
     </div>
   );
-}
+});
 
 export default SideNav;

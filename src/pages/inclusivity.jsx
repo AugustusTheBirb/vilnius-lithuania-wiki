@@ -1,4 +1,4 @@
-import React from "react";
+import React, { Suspense } from "react";
 import Navigation from "../components/navigation/Navigation"
 import { AccessibilityWidget } from "../components/accesibillity/AccesibillityWidget"
 import Footer from "../components/footer/Footer"
@@ -7,9 +7,9 @@ import Paper from "../components/paper"
 import { Link as ScrollLink } from "react-scroll";
 import Accordion from "../components/Accordion";
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
-import Carousel from "../components/Carousel"
+const Carousel = React.lazy(() => import("../components/Carousel"));
 import { inclusivity_1, inclusivity_2, inclusivity_3, inclusivity_4, inclusivity_5, inclusivity_6 } from "../static/images";
-import PdfEmbed from "../components/PdfEmbed";
+const PdfEmbed = React.lazy(() => import("../components/PdfEmbed"));
 function Inclusivity() {
   const [lang, setLang] = React.useState('en');
 
@@ -28,8 +28,10 @@ function Inclusivity() {
 <P>According to the 2022 Programme for International Student Assessment, <Strong>Lithuanian students scored below</Strong> the Organisation for Economic Co-operation and Development (OECD) <Strong>average in mathematics (481 vs. 489) and science (482 vs. 489)</Strong>. There is a notable gap of over 100 points between students from the lowest and highest SES groups in both subjects. Additionally, students at private schools outperformed public-school peers by more than 60 points. <Strong>These results underscore persistent educational inequalities tied to SES background and school type</Strong> <ScrollLink to={"reference-3"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[3]</ScrollLink>.  </P>
 <P>Fostering an open and welcoming scientific community is vital for future advancements. Diverse perspectives lead to more equitable and representative outcomes. <Strong>Everyone, regardless of background or experience, should have equal opportunities to engage with science, learn from it, and participate in shaping research and its impact on society.</Strong></P>
 <H2 id="heading 2">Breaking the Barriers </H2>
-<P>To better understand these challenges, <Strong>we conducted an anonymous ‘Breaking Barriers’ survey</Strong>, involving 57 participants (students, their families, researchers, educators, etc.) from five different countries, all currently residing in Lithuania. <Strong>The survey was not just for data collection; it created a space for dialogue with an opportunity to share experiences and perspectives on STEM accessibility.</Strong> We inquired about their current involvement in STEM, the barriers to participation they face, the challenges faced by underrepresented groups, and any instances of discrimination or bias they have experienced. Respondents also suggested changes or tools that could improve access and shared personal reflections on how these barriers affect learning opportunities. <Strong>Findings highlighted key challenges: 52% cited financial barriers, 30% mentioned lack of quality education, and 63% reported limited resources as significant obstacles.</Strong></P>
+<P>To better understand these challenges, <Strong>we conducted an anonymous 'Breaking Barriers' survey</Strong>, involving 57 participants (students, their families, researchers, educators, etc.) from five different countries, all currently residing in Lithuania. <Strong>The survey was not just for data collection; it created a space for dialogue with an opportunity to share experiences and perspectives on STEM accessibility.</Strong> We inquired about their current involvement in STEM, the barriers to participation they face, the challenges faced by underrepresented groups, and any instances of discrimination or bias they have experienced. Respondents also suggested changes or tools that could improve access and shared personal reflections on how these barriers affect learning opportunities. <Strong>Findings highlighted key challenges: 52% cited financial barriers, 30% mentioned lack of quality education, and 63% reported limited resources as significant obstacles.</Strong></P>
+<Suspense fallback={<div className="flex justify-center items-center h-64"><div className="text-xl">Loading carousel...</div></div>}>
 <Carousel images={[inclusivity_1, inclusivity_2, inclusivity_3, inclusivity_4, inclusivity_5, inclusivity_6]}></Carousel>
+</Suspense>
 <P>Recognizing these disparities, we set a clear goal: <Strong>to expand access to STEM, promote opportunities, and develop educational tools that empower students from all socioeconomic or geographic backgrounds.</Strong></P>
 <H2 id="heading 3">Experiment Booklet ‘Science In Your Hands’</H2>
 <P>During the development of our booklet, <Strong>we quickly realized that there is a significant lack of free experimental resources in Lithuanian, with only commercial ones available for purchase.</Strong> Our research revealed that existing options are often unaffordable and inaccessible to many learners, particularly those from rural areas or lower socioeconomic backgrounds. This scarcity of freely accessible materials was a significant motivation for us to create our own digital experiment booklet. <Strong>By offering it online at no cost, we aimed to increase access to quality learning, ensuring that every curious student, regardless of their financial background, can explore science in an engaging and practical way.</Strong></P>
@@ -57,10 +59,12 @@ function Inclusivity() {
     Lithuanian
   </button>
 </div>
-{lang == 'en' && ( <PdfEmbed pdfUrl="https://static.igem.wiki/teams/5780/pdf/experiment-book-en-compressed.pdf" 
+<Suspense fallback={<div className="flex justify-center items-center h-96"><div className="text-xl">Loading PDF...</div></div>}>
+{lang == 'en' && ( <PdfEmbed pdfUrl="https://static.igem.wiki/teams/5780/pdf/experiment-book-en-compressed.pdf"
   />)}
-{lang == 'lt' && (<PdfEmbed pdfUrl="https://static.igem.wiki/teams/5780/pdf/eksperimentu-knyga-lt-compressed.pdf" 
+{lang == 'lt' && (<PdfEmbed pdfUrl="https://static.igem.wiki/teams/5780/pdf/eksperimentu-knyga-lt-compressed.pdf"
   />)}
+</Suspense>
 <P>Looking ahead, our experiment booklet marks the beginning of a broader outreach effort. We plan to expand the collection of experiments by adding new activities that reflect emerging topics in synthetic biology and environmental sciences, ensuring the material stays current and relevant. We also intend to develop interactive versions, such as an online platform or mobile app, where students can watch demonstration videos, track progress, and share their results.</P>
 <P>Teacher engagement is also a priority. By creating teaching guides and organizing workshops, we aim to help educators use the booklet effectively, especially in rural schools with limited resources. Additionally, forming partnerships with local libraries and science centers can help us reach a wider audience and engage learners beyond traditional educational systems.</P>
 <P>Ultimately, our long-term goal is to translate the booklet into more languages and collaborate with other iGEM teams or international partners. This enables us to tailor the content to diverse cultural and educational contexts, making hands-on science accessible to a broader range of communities. <Strong>By expanding and sharing this resource, we hope to inspire curiosity, foster critical thinking, and strengthen the connection between science and society.</Strong></P>

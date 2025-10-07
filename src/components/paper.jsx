@@ -2,7 +2,7 @@ import React from "react";
 import SideNav from "./navigation/SideNav"
 import { high_freq_background, low_freq_background } from "../static/images";
 import { white_wave } from "../static/images";
-function Paper({ children, showSideNav=true}) {
+const Paper = React.memo(function Paper({ children, showSideNav=true}) {
     return (
         <div
         style={{
@@ -32,6 +32,6 @@ function Paper({ children, showSideNav=true}) {
         </div>
 
     )
-}
+});
 
 export default Paper
