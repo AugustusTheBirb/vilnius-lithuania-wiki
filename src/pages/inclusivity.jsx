@@ -8,6 +8,7 @@ import { Link as ScrollLink } from "react-scroll";
 import { H2, P, Strong, Em, Link, UL, OL, LI } from "../components/restyledHTML";
 import Carousel from "../components/Carousel"
 import { inclusivity_1, inclusivity_2, inclusivity_3, inclusivity_4, inclusivity_5, inclusivity_6 } from "../static/images";
+import PdfEmbed from "../components/PdfEmbed"
 
 function Inclusivity() {
   const Carousel = React.lazy(() => import("../components/Carousel"));
