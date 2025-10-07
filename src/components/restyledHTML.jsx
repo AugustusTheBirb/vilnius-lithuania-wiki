@@ -94,7 +94,7 @@ export const TD = ({ children, style }) => (
 );
 
 // Media Components
-export const Figure = ({ src, alt, images, caption, figNumber }) => {
+export const Figure = ({ src, alt, images, caption, figNumber, labels }) => {
   // Support both old API (single src) and new API (images array)
   const imageList = images || (src ? [src] : []);
 
@@ -104,22 +104,52 @@ export const Figure = ({ src, alt, images, caption, figNumber }) => {
         // Pyramid layout for 3 images
         <div className="space-y-2">
           <div className="flex justify-center">
-            <img src={imageList[0]} alt={alt} className="max-h-100 mx-auto w-full object-contain" />
+            <div className="w-full">
+              {labels && labels[0] && (
+                <div className="font-bold text-xl mb-1 pl-[5%]">{labels[0]}</div>
+              )}
+              <img src={imageList[0]} alt={alt} className="max-h-100 mx-auto w-full object-contain" />
+            </div>
           </div>
           <div className="grid grid-cols-2 gap-2">
-            <img src={imageList[1]} alt={alt} className="max-h-100 mx-auto w-full object-contain" />
-            <img src={imageList[2]} alt={alt} className="max-h-100 mx-auto w-full object-contain" />
+            <div>
+              {labels && labels[1] && (
+                <div className="font-bold text-xl mb-1 pl-[5%]">{labels[1]}</div>
+              )}
+              <img src={imageList[1]} alt={alt} className="max-h-100 mx-auto w-full object-contain" />
+            </div>
+            <div>
+              {labels && labels[2] && (
+                <div className="font-bold text-xl mb-1 pl-[5%]">{labels[2]}</div>
+              )}
+              <img src={imageList[2]} alt={alt} className="max-h-100 mx-auto w-full object-contain" />
+            </div>
           </div>
         </div>
       ) : imageList.length === 2 ? (
         // Two images stacked vertically
         <>
-          <img src={imageList[0]} alt={alt} className="max-h-100 mx-auto mb-2" />
-          <img src={imageList[1]} alt={alt} className="max-h-100 mx-auto" />
+          <div className="mb-2">
+            {labels && labels[0] && (
+              <div className="font-bold text-xl mb-1 pl-[5%]">{labels[0]}</div>
+            )}
+            <img src={imageList[0]} alt={alt} className="max-h-100 mx-auto" />
+          </div>
+          <div>
+            {labels && labels[1] && (
+              <div className="font-bold text-xl mb-1 pl-[5%]">{labels[1]}</div>
+            )}
+            <img src={imageList[1]} alt={alt} className="max-h-100 mx-auto" />
+          </div>
         </>
       ) : (
         // Single image
-        <img src={imageList[0]} alt={alt} className="max-h-100 mx-auto" />
+        <div>
+          {labels && labels[0] && (
+            <div className="font-bold text-xl mb-1 pl-[5%]">{labels[0]}</div>
+          )}
+          <img src={imageList[0]} alt={alt} className="max-h-100 mx-auto" />
+        </div>
       )}
       <p className="text-sm text-center mt-2" dangerouslySetInnerHTML={{__html: `${figNumber ? `<b>Fig. ${figNumber} </b>` : ""}`+caption}}>
       </p>
