@@ -6,6 +6,7 @@ import Hero from "../components/Hero"
 import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
+import { header_hardware } from "../static/images";
 
 function Hardware() {
   return(
@@ -13,7 +14,7 @@ function Hardware() {
   <Navigation />
   <AccessibilityWidget />
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
-  <Hero title="Hardware"/>
+  <Hero title="Hardware" bg_img={header_hardware}/>
   <Paper showSideNav={true}>
 
 

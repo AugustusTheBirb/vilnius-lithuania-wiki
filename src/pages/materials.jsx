@@ -7,13 +7,14 @@ import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, Em, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD} from "../components/restyledHTML";
 import Accordion from "../components/Accordion";
+import { header_materials } from "../static/images";
 function Materials() {
   return(
   <>
   <Navigation />
   <AccessibilityWidget />
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
-  <Hero title="Materials"/>
+  <Hero title="Materials" bg_img={header_materials}/>
   <Paper showSideNav={false}>
 <Accordion>
 <TableWrapper title="Plasmids">

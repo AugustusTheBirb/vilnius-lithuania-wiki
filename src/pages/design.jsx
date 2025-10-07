@@ -9,6 +9,7 @@ import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TB
 import LottiePlayer from "../components/LottiePlayer";
 import { animation_streptavidin, animation_anti_dig, animation_control_line,
   design_rpa_1,design_rpa_2,design_rpa_3,design_rpa_4,design_rpa_5,design_rpa_6,
+  header_design,
  } from "../static/images";
 import RpaAnimation from "../components/rpaAnimation"
 
@@ -18,7 +19,7 @@ function Design() {
   <Navigation />
   <AccessibilityWidget />
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
-  <Hero title="Design"/>
+  <Hero title="Design" bg_img={header_design}/>
   <Paper showSideNav={true}>
       <H2>Streptavidin</H2>
       <LottiePlayer

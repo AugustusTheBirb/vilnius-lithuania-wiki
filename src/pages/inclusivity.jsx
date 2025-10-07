@@ -7,7 +7,7 @@ import Paper from "../components/paper"
 import { Link as ScrollLink } from "react-scroll";
 import { H2, P, Strong, Em, Link, UL, OL, LI } from "../components/restyledHTML";
 import Carousel from "../components/Carousel"
-import { inclusivity_1, inclusivity_2, inclusivity_3, inclusivity_4, inclusivity_5, inclusivity_6 } from "../static/images";
+import { header_inclusivity, inclusivity_1, inclusivity_2, inclusivity_3, inclusivity_4, inclusivity_5, inclusivity_6 } from "../static/images";
 import PdfEmbed from "../components/PdfEmbed"
 
 function Inclusivity() {
@@ -22,7 +22,7 @@ function Inclusivity() {
   <Navigation />
   <AccessibilityWidget />
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)" }}>
-  <Hero title="Inclusivity"/>
+  <Hero title="Inclusivity" bg_img={header_inclusivity}/>
   <Paper showSideNav={true}>
   <H2 id="heading 0">Our Mission</H2>
 <P>Throughout our project, we aimed to understand how to make STEM more inclusive and accessible <Strong>by developing new approaches and tailoring the innovative initiatives for diverse communities</Strong>. To us, <Strong>inclusivity is not just a concept, but a responsibility</Strong>. Access to science is often determined by factors such as birthplace, school resources, or family socioeconomic status (SES). Many children are naturally curious, yet their potential remains untapped due to insufficient resources, a lack of supportive teachers, or limited access to educational opportunities. <Strong>Behind the <Em>statistics</Em> are countless bright minds whose curiosity may not be nurtured, whose questions go unanswered, and whose dreams may remain unfulfilled.</Strong> By addressing these realities, we strive to ensure that science and knowledge are <Strong>open to all, regardless of their background, circumstances, or challenges.</Strong></P>

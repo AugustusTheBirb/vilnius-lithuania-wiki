@@ -33,7 +33,7 @@ function NavigationDesktop() {
 
   const calculateOffset = (items) => {
     let totalLength = 0;
-    const center = `${width < 1500 ? 16 : 22}`;
+    const center = `${width < 1500 ? 16 : 21}`;
     const character_weight = 0.25;
     items.forEach((element) => {
       totalLength += element.label.length + 1; // label + spacing

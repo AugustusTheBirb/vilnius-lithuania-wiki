@@ -5,6 +5,7 @@ import Footer from "../components/footer/Footer"
 import Hero from "../components/Hero"
 import Paper from "../components/paper"
 import { H2, P,Link } from "../components/restyledHTML";
+import { header_contribution } from "../static/images";
 
 function Contribution() {
   return(
@@ -12,10 +13,10 @@ function Contribution() {
   <Navigation />
   <AccessibilityWidget />
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
-  <Hero title="Contribution"/>
+  <Hero title="Contribution" bg_img={header_contribution}/>
   <Paper showSideNav={true}>
 <H2 id="heading 0">Software</H2>
-<P>When our team faced a setback due to a spectrophotometer malfunction that abruptly halted our experiments, we realized just how critical time management is. That is why we developed the RGBradford assay software, which can detect protein concentration using a phone’s camera. As accurate as a standart spectrophotometer, our software provides teams with a fast solution. All information about our RGBradford assay application is available on the <Link href="https://2025.igem.wiki/vilnius-lithuania/software/">Software</Link> page.</P>
+<P>When our team faced a setback due to a spectrophotometer malfunction that abruptly halted our experiments, we realized just how critical time management is. That is why we developed the RGBradford assay software, which can detect protein concentration using a phone’s camera. As accurate as a standard spectrophotometer, our software provides teams with a fast solution. All information about our RGBradford assay application is available on the <Link href="https://2025.igem.wiki/vilnius-lithuania/software/">Software</Link> page.</P>
 <H2 id="heading 1">Hardware</H2>
 <P>To make protein electrophoresis easier for future iGEM teams, we created a simple electrophoresis chamber. Our goal is to provide an easy-to-build, open-source foundation for vertical electrophoresis experiments. To help everyone interested, we’ve provided detailed assembly instructions, 3D files, and a materials list. To learn more about our vision and thought process behind this idea, visit our <Link href="https://2025.igem.wiki/vilnius-lithuania/hardware/">Hardware</Link> page.</P>
 <H2 id="heading 2">Experiment Booklet ‘Science In Your Hands’</H2>
