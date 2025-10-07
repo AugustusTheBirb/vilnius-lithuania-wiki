@@ -54,13 +54,14 @@ function Software() {
     <P>Existing solutions (such as the “ReadPlate 3.0” macro for “ImageJ” <ScrollLink to={"reference-3"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[3]</ScrollLink>) presented considerable <Strong>usability and accessibility challenges</Strong>, prompting us to develop a more accessible solution. Researchers and students, especially those in resource-limited settings, educational institutions, and small laboratories, require an affordable and accessible method to perform Bradford protein assays without investing in expensive spectrophotometric equipment, ideally using an everyday device. </P>
     <H3>Purpose</H3>
     <P>The purpose of this project is to <b>create a user-friendly, easily accessible tool for conducting the Bradford assay experiment, eliminating the need for expensive lab equipment in areas where it may not be affordable.</b> </P>
-
+    <br/>
 
     <H2 id="heading 1">Usage</H2>
       <H3 id="subheading 0">Web client</H3>
       <P>Having user-friendliness and accessibility as our main goals, the team’s software tool has been made easily available via a web client at <Link href="https://rgbradford-frontend.onrender.com/">https://rgbradford-frontend.onrender.com/</Link>. </P>
       <P>A demonstration of the web client can be seen below. A video tutorial can be found in the application itself. </P>
       <Carousel images={[software_car_1, software_car_2,  software_car_3, software_car_4, software_car_5, software_car_6, software_car_7, software_car_8, software_car_9, software_car_10, software_car_11, software_car_12, software_car_13, software_car_14, software_car_15]}></Carousel>
+      <br/>
       <H3 id="subheading 1">Local hosting</H3>
       <P>The application is also available for download and easy local hosting in our project’s <Link href="https://gitlab.igem.org/2025/software-tools/vilnius-lithuania">Gitlab repository</Link>.</P>
       <P>No additional software is needed, as the application was containerized with Docker for quick deployment, which automatically installs the database and needed dependencies. The only prerequisites are:</P>
@@ -102,7 +103,13 @@ function Software() {
           <P><Strong>API Documentation:</Strong> <Link href="http://localhost:8080/swagger-ui.html">http://localhost:8080/swagger-ui.html</Link></P>
         </li>
       </ul>
+       <br/>
+      <H2 id="heading 2">Planning</H2>
+      <P>For the RGBradford project, we established both <b>functional requirements</b> (<em>what the system does</em>) and <b>non-functional requirements</b> (<em>how the system performs</em>) to guide development and ensure the final product meets scientific and usability standards.
+Requirements specification serves as the foundation for successful project execution. Defining a clear scope prevents feature creep and keeps development focused on delivering core functionality rather than attempting to build an overly complex system. Additionally, comprehensive requirements documentation <b>enables future iGEM teams to extend functionality</b> systematically while maintaining consistency with the original design vision.
+</P>
 
+      <H3 id="subheading 2">Functional requirements</H3>
       <Accordion>
        <TableWrapper title="User Authentication">
           <Table>
@@ -417,6 +424,100 @@ function Software() {
         </TableWrapper>
 
       </Accordion>
+      
+            <br />
+      <H3 id="subheading 3">Non-functional requirements</H3>
+
+      <Accordion>
+        <TableWrapper title="Performance Requirements">
+        <Table>
+          <THead>
+            <TR><TH>Number</TH><TH>Name</TH><TH>Description</TH></TR>
+          </THead>
+          <TBody>
+            <TR>
+              <TD>NFR-1.1</TD>
+              <TD>Response time</TD>
+              <TD>
+                <ul className="list-disc">
+                  <li>Process 96-well plate image analysis within 5 seconds.</li>
+                  <li>Return authentication and data retrieval requests within 1 second.</li>
+                  <li>Generate the standard curve within 2 seconds.</li>
+                </ul>
+              </TD>
+            </TR>
+          </TBody>
+        </Table>
+      </TableWrapper>
+
+      <TableWrapper title="Security Requirements">
+        <Table>
+          <THead>
+            <TR><TH>Number</TH><TH>Name</TH><TH>Description</TH></TR>
+          </THead>
+          <TBody>
+            <TR>
+              <TD>NFR-2.1</TD>
+              <TD>Authentication security</TD>
+              <TD>
+                <ul className="list-disc">
+                  <li>Hash passwords using BCrypt (work factor ≥ 10).</li>
+                </ul>
+              </TD>
+            </TR>
+          </TBody>
+        </Table>
+      </TableWrapper>
+
+      <TableWrapper title="Accessibility Requirements">
+        <Table>
+          <THead>
+            <TR><TH>Number</TH><TH>Name</TH><TH>Description</TH></TR>
+          </THead>
+          <TBody>
+            <TR>
+              <TD>NFR-3.1</TD>
+              <TD style={{textAlign: "left"}}>Dyslexia-friendly text support</TD>
+              <TD>
+                <ul className="list-disc">
+                  <li>Provide a feature to switch to a dyslexia-friendly font.</li>
+                </ul>
+              </TD>
+            </TR>
+            <TR>
+              <TD>NFR-3.2</TD>
+              <TD>Color blindness support</TD>
+              <TD>
+                <ul className="list-disc">
+                  <li>Support colorblind-friendly palettes.</li>
+                  <li>Provide a feature to switch between various color palettes.</li>
+                </ul>
+              </TD>
+            </TR>
+            <TR>
+              <TD>NFR-3.3</TD>
+              <TD>Adjustable font size</TD>
+              <TD>
+                <ul className="list-disc">
+                  <li>Provide a feature to change font sizes without breaking structure.</li>
+                </ul>
+              </TD>
+            </TR>
+            <TR>
+              <TD>NFR-3.4</TD>
+              <TD>Dark mode</TD>
+              <TD>
+                <ul className="list-disc">
+                  <li>Provide a feature to switch to dark mode.</li>
+                </ul>
+              </TD>
+            </TR>
+          </TBody>
+        </Table>
+      </TableWrapper>
+
+      </Accordion>
+            <br />
 
       <H2 id="heading 2">Architecture</H2>
       <P>Based on the system analysis, a modular system comprising client, server, and database layers was constructed and developed, as illustrated in <b>Fig. 1</b>. The design focused on several key aspects:</P>
@@ -438,12 +539,13 @@ function Software() {
 
       <img src={software_2} alt={"RGBradford UML diagram"} className="w-2/3 h-auto mx-auto" />
       <p className="text-sm text-center mt-2"><b>Fig. 2</b> RGBradford physical level ER diagram (database model) </p>
+            <br />
 
     <H2 id="heading 4">Experimental Validation</H2>
       
     <P>The RGBradford application underwent experimental validation to ensure its accuracy and reliability as an alternative to traditional spectrophotometric methods. The system was validated by performing parallel measurements: protein samples were analyzed using both the RGBradford image-based method and a conventional microplate reader (spectrophotometer) as the gold standard reference.</P>
 
-    <H3 id="subheading 2">Early Testing Stage</H3>
+    <H3 id="subheading 4">Early Testing Stage</H3>
 
     <P>During initial validation experiments, we observed discrepancies between RGBradford and plate reader measurements, particularly for wells located at the plate’s periphery. </P>
     <P>Upon troubleshooting, we identified <Strong>optical distortion</Strong> as the primary source of measurement error, as can be seen in <Strong>Fig. 3.</Strong> Perspective distortion, which is caused by the camera’s the angle and distance of the camera relative to the plate, was the main culprit in introducing these problems:</P>
@@ -455,14 +557,14 @@ function Software() {
     <img src={software_3} alt={"Picture of optical distortion seen in the picture of a Bradford assay plate photograph"} className="w-full h-max-100 mx-auto" />
     <p className="text-sm text-center mt-2"><b>Fig. 3</b> RGBradford physical level ER diagram (database model) </p>
 
-    <H3 id="subheading 3">Algorithm Optimisation and Takeaways</H3>
+    <H3 id="subheading 5">Algorithm Optimisation and Takeaways</H3>
 
     <P>​​Based on our findings, a critical modification was added to the image analysis algorithm to exclude edge defects from selection by reducing <Strong>ROI (Region of Interest) diameter</Strong>. Early testing also helped to identify the best practices for taking photos of the Bradford assays, which we outlined in our project’s GitLab repository’s README.md file <ScrollLink to={"reference-4"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[4]</ScrollLink>￼￼. </P>
     <P>Additionally, experimental validation helped to understand the software’s limitations and outline improvements, which could be implemented in future versions of the project. </P>
 
-    <H3 id="subheading 4">Final Testing Stage</H3>
+    <H3 id="subheading 6">Final Testing Stage</H3>
 
-    <P>After optimizing the software tool to version 1.0.0, it was once again compared to the results of a spectrophotometer.</P>
+    <P>After optimizing the software tool to <b>version 1.0.0</b>, it was once again compared to the results of a spectrophotometer.</P>
     <P>This time, the results were significantly better. The assay was conducted on three different samples, which can be seen in the table below. We identified these <b>key improvements</b>:</P>
     <UL>
     <LI><b>Strong correlation between RGBradford and plate reader measurements</b>, a notable improvement over the previous version’s limited results.  </LI>
@@ -493,9 +595,96 @@ function Software() {
     </TBody>
     </Table>
     </TableWrapper>
+          <br />
 
-    <H2 id="heading 5">API documentation</H2>
+    <H2 id="heading 5">API Documentation</H2>
     <ApiDocumentation />
+
+    <H2 id="heading 6">Limitations and Suggested Future Improvements</H2>
+    <Accordion>
+      <TableWrapper title="Image pre-processing">
+        <P>Although the ROI modification substantially improved accuracy, <Strong>optical distortion remains a fundamental challenge</Strong> <Strong>for image-based analysis</Strong>:</P>
+        <UL>
+        <LI>Edge wells still show slightly higher variability than central wells.  </LI>
+        <LI>Camera-to-camera variation occurs due to different lens characteristics.  </LI>
+        <LI>Lighting conditions impact the consistency of color measurements.  </LI>
+        <LI>Manual positioning causes minor angular distortion.</LI>
+        </UL>
+        <P>To further enhance measurement accuracy and system robustness, we have identified <Strong>several preprocessing improvements</Strong> for future development, outlined below.</P>
+
+        <Table>
+          <THead>
+            <TR><TH>Number</TH><TH>Name</TH><TH>Description</TH></TR>
+          </THead>
+          <TBody>
+            <TR>
+              <TD>F-1.1</TD>
+              <TD>Automated distortion correction</TD>
+              <TD>
+                <ul className="list-disc">
+                  <li>Implement lens distortion correction algorithms.</li>
+                  <li>Use calibration patterns to characterize specific camera distortion profiles.</li>
+                  <li>Apply geometric transformations to "unwarp" images before analysis.</li>
+                </ul>
+              </TD>
+            </TR>
+            <TR>
+              <TD>F-1.2</TD>
+              <TD>Perspective correction</TD>
+              <TD>
+                <ul className="list-disc">
+                  <li>Detect plate edges or corner markers.</li>
+                  <li>Apply homography transformations to correct perspective distortion.</li>
+                  <li>Ensure image represents truly perpendicular view of plate.</li>
+                </ul>
+              </TD>
+            </TR>
+            <TR>
+              <TD>F-1.3</TD>
+              <TD>Adaptive ROI sizing</TD>
+              <TD>
+                <ul className="list-disc">
+                  <li>Machine learning approach to optimize ROI per well position.</li>
+                </ul>
+              </TD>
+            </TR>
+            <TR>
+              <TD>F-1.4</TD>
+              <TD>Enhanced edge detection</TD>
+              <TD>
+                <ul className="list-disc">
+                  <li>Improve well boundary detection algorithms.</li>
+                  <li>Better distinguish well edges from contents in distorted regions.</li>
+                </ul>
+              </TD>
+            </TR>
+            <TR>
+              <TD>F-1.5</TD>
+              <TD>Color calibration</TD>
+              <TD>
+                <ul className="list-disc">
+                  <li>Implement color reference standards (e.g., ColorChecker card in image).</li>
+                  <li>Normalize color measurements across different cameras and lighting.</li>
+                  <li>Account for camera white balance variations.</li>
+                </ul>
+              </TD>
+            </TR>
+            <TR>
+              <TD>F-1.6</TD>
+              <TD>Quality metrics</TD>
+              <TD>
+                <ul className="list-disc">
+                  <li>Automatically assess image quality (focus, distortion, lighting).</li>
+                  <li>Flag potentially unreliable measurements.</li>
+                  <li>Provide user feedback for image recapture if quality insufficient.</li>
+                </ul>
+              </TD>
+            </TR>
+          </TBody>
+        </Table>
+      </TableWrapper>
+
+    </Accordion>
 
     
   </Paper>
