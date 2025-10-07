@@ -5,7 +5,7 @@ import Footer from "../components/footer/Footer"
 import Hero from "../components/Hero"
 import Paper from "../components/paper"
 import { H2, P, Strong, Em, Figure } from "../components/restyledHTML";
-import { safety_1, safety_2 } from "../static/images";
+import { header_safety, safety_1, safety_2 } from "../static/images";
 
 function Safety() {
   return(
@@ -13,7 +13,7 @@ function Safety() {
   <Navigation />
   <AccessibilityWidget />
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
-  <Hero title="Safety"/>
+  <Hero title="Safety" bg_img={header_safety}/>
   <Paper showSideNav={true}>
     <H2 id="heading 0">Introduction </H2>
     <P><Strong>Safety</Strong> is a <Strong>core value</Strong> of the Vilnius-Lithuania iGEM team. We identified and <Strong>managed potential hazards to ensure the well-being</Strong> of both our team and the environment. Throughout the project, we consulted with our Principal Investigators, Dr. Stephen Knox Jones and Dr. Constantinos Patinios, as well as experienced staff at Vilnius University's Life Sciences Center, and the iGEM Safety and Security Committee. <Strong>We strictly followed all required safety guidelines and recommendations</Strong>.</P>

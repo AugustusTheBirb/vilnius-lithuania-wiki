@@ -7,14 +7,14 @@ import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
 import Carousel from "../components/Carousel"
-import { ship_fig_1, ship_survey_1, ship_survey_2, ship_survey_3, ship_survey_4 } from "../static/images"
+import { header_entrepreneurship, ship_fig_1, ship_survey_1, ship_survey_2, ship_survey_3, ship_survey_4 } from "../static/images"
 function Entrepreneurship() {
   return(
   <>
   <Navigation />
   <AccessibilityWidget />
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
-  <Hero title="Entrepreneurship"/>
+  <Hero title="Entrepreneurship" bg_img={header_entrepreneurship}/>
   <Paper showSideNav={true}>
 <H2 id="heading 0">Introduction</H2>
 <P>The entrepreneurship aspect of our project evaluates <Strong>IXPOSE</Strong> as both a scientific innovation and a practical, sustainable solution with potential impact beyond the competition. <Strong>Tick-borne diseases continue to pose rising challenges for public health, veterinary practice, and ecological stability <ScrollLink to={"reference-1"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[1]</ScrollLink>.</Strong> Current diagnostics and surveillance are often time-consuming, costly, and lack adaptability for fieldwork <ScrollLink to={"reference-2"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[2]</ScrollLink>. <Strong>IXPOSE aims to bridge this gap by combining rapid, RPA-based testing with the unique TIGR-Tas system, while expanding its functionality to tick-borne disease monitoring.</Strong></P>

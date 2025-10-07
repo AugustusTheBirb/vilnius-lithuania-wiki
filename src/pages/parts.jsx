@@ -5,6 +5,7 @@ import Footer from "../components/footer/Footer"
 import Hero from "../components/Hero"
 import Paper from "../components/paper"
 import { H2, H3, P, Strong, Em, Link, TableWrapper, Table, THead, TBody, TR, TH, TD } from "../components/restyledHTML";
+import { header_parts } from "../static/images";
 
 function Parts() {
   return(
@@ -12,7 +13,7 @@ function Parts() {
   <Navigation />
   <AccessibilityWidget />
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
-  <Hero title="Parts"/>
+  <Hero title="Parts" bg_img={header_parts}/>
   <Paper showSideNav={false}>
     <H2 id="heading 0">PART COLLECTION</H2>
 <H3 id="subheading 0">BASIC PARTS</H3>
