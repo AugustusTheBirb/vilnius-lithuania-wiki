@@ -157,6 +157,7 @@ export const
     ship_survey_2 = `https://static.igem.wiki/teams/5780/endusersurvey/2.svg`,
     ship_survey_3 = `https://static.igem.wiki/teams/5780/endusersurvey/3.svg`,
     ship_survey_4 = `https://static.igem.wiki/teams/5780/endusersurvey/4.svg`,
+    description_testavimas = `https://static.igem.wiki/teams/5780/description/testavimo-schema.svg`,
     ship_fig_1 = `https://static.igem.wiki/teams/5780/entrepreneurship/fig-1.webp`,
     animation_streptavidin = `https://static.igem.wiki/teams/5780/animations/streptavidin-animacija-embed.json`,
     animation_control_line = `https://static.igem.wiki/teams/5780/animations/control-animacija-done.json`,

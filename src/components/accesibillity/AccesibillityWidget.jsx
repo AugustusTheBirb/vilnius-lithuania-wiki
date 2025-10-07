@@ -246,13 +246,18 @@ export function AccessibilityWidget({
   };
 
   useEffect(() => {
+    // Initialize font immediately to ensure button state is correct
+    if (typeof window !== "undefined" && !localStorage.getItem("fontFamily")) {
+      localStorage.setItem("fontFamily", "Nunito");
+    }
+
     setTimeout(() => {
       applyTextSize(getSavedProperty("textSize"));
       applyLineHeight(getSavedProperty("lineHeight"));
       applyLetterSpacing(getSavedProperty("letterSpacing"));
 
       applyContrast(localStorage.getItem("contrastMode") || "normal");
-      
+
       if (typeof window !== "undefined") {
         applyFontFamily(
           localStorage.getItem("fontFamily") || "Nunito",

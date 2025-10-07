@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
-
+import { social_in } from "../static/images";
+import { Link } from "./restyledHTML";
 function HexagonGrid({cols, data, gutterSize='1rem'}) {
   const [dynamicCols, setDynamicCols] = useState(cols);
   const [activeItems, setActiveItems] = useState(new Set());
@@ -81,10 +82,10 @@ function HexagonGrid({cols, data, gutterSize='1rem'}) {
                 
                 <div
                 style={{ backgroundColor: 'rgba(0, 0, 0, 0.7)' }}
-                className={`h-1/2 items-center absolute inset-0 bg-opacity-70 text-white flex flex-col p-4 transform transition-transform duration-300 ease-out ${
+                className={`h-1/2 items-center absolute inset-0 bg-opacity-70 text-white flex flex-col p-2 transform transition-transform duration-300 ease-out ${
                   activeItems.has(index) ? 'translate-y-full' : 'translate-y-2/1 group-hover:translate-y-full'
                 }`}>
-                  <h3 className=" font-semibold text-lg mb-2">{item.name}</h3>
+                  <h3 className=" font-semibold text-lg mb-1">{item.name}</h3>
                   <div className="space-y-1">
                     {item.parts.map((part, partIndex) => (
                       <span 
@@ -95,6 +96,7 @@ function HexagonGrid({cols, data, gutterSize='1rem'}) {
                       </span>
                     ))}
                   </div>
+                  {item.linkedInLink && (<Link href={item.linkedInLink}><img src={social_in} className="w-10 hover:scale-105"  alt="" /></Link>)}
                 </div>
               </div>
             </li>
