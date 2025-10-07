@@ -172,4 +172,20 @@ export const
     landing_years = `https://static.igem.wiki/teams/5780/landing/years.webp`,
     software_1=`https://static.igem.wiki/teams/5780/software/software-architecture-1.svg`,
     software_2=`https://static.igem.wiki/teams/5780/software/software-uml-2.svg`,
-    software_3=`https://static.igem.wiki/teams/5780/software/software-3.webp`;
+    software_3=`https://static.igem.wiki/teams/5780/software/software-3.webp`,
+    software_car_1=`https://static.igem.wiki/teams/5780/software/software-car-1.webp`,
+    software_car_2=`https://static.igem.wiki/teams/5780/software/software-car-2.webp`,
+    software_car_3=`https://static.igem.wiki/teams/5780/software/software-car-3.webp`,
+    software_car_4=`https://static.igem.wiki/teams/5780/software/software-car-4.webp`,
+    software_car_5=`https://static.igem.wiki/teams/5780/software/software-car-5.webp`,
+    software_car_6=`https://static.igem.wiki/teams/5780/software/software-car-6.webp`,
+    software_car_7=`https://static.igem.wiki/teams/5780/software/software-car-7.webp`,
+    software_car_8=`https://static.igem.wiki/teams/5780/software/software-car-8.webp`,
+    software_car_9=`https://static.igem.wiki/teams/5780/software/software-car-9.webp`,
+    software_car_10=`https://static.igem.wiki/teams/5780/software/software-car-10.webp`,
+    software_car_11=`https://static.igem.wiki/teams/5780/software/software-car-11.webp`,
+    software_car_12=`https://static.igem.wiki/teams/5780/software/software-car-12.webp`,
+    software_car_13=`https://static.igem.wiki/teams/5780/software/software-car-13.webp`,
+    software_car_14=`https://static.igem.wiki/teams/5780/software/software-car-14.webp`,
+    software_car_15=`https://static.igem.wiki/teams/5780/software/software-car-15.webp`;
+

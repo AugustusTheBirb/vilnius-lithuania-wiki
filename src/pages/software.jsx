@@ -4,10 +4,11 @@ import { AccessibilityWidget } from "../components/accesibillity/AccesibillityWi
 import Footer from "../components/footer/Footer"
 import Hero from "../components/Hero"
 import Paper from "../components/paper"
+import Carousel from "../components/Carousel";
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
 import Accordion from "../components/Accordion";
-import { software_1, software_2, software_3 } from "../static/images";
+import { software_1, software_2, software_3, software_car_1, software_car_2, software_car_3, software_car_4, software_car_5, software_car_6, software_car_7, software_car_8, software_car_9, software_car_10, software_car_11, software_car_12, software_car_13, software_car_14, software_car_15} from "../static/images";
 import openapiSpec from "../static/openapi.json";
 
 function ApiDocumentation() {
@@ -29,7 +30,7 @@ function ApiDocumentation() {
       <SwaggerUI
         spec={openapiSpec}
         defaultModelsExpandDepth={0}
-        docExpansion="none"
+        docExpansion="list"
       />
     </div>
   );
@@ -53,7 +54,55 @@ function Software() {
     <P>Existing solutions (such as the “ReadPlate 3.0” macro for “ImageJ” <ScrollLink to={"reference-3"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[3]</ScrollLink>) presented considerable <Strong>usability and accessibility challenges</Strong>, prompting us to develop a more accessible solution. Researchers and students, especially those in resource-limited settings, educational institutions, and small laboratories, require an affordable and accessible method to perform Bradford protein assays without investing in expensive spectrophotometric equipment, ideally using an everyday device. </P>
     <H3>Purpose</H3>
     <P>The purpose of this project is to <b>create a user-friendly, easily accessible tool for conducting the Bradford assay experiment, eliminating the need for expensive lab equipment in areas where it may not be affordable.</b> </P>
-    
+
+
+    <H2 id="heading 1">Usage</H2>
+      <H3 id="subheading 0">Web client</H3>
+      <P>Having user-friendliness and accessibility as our main goals, the team’s software tool has been made easily available via a web client at <Link href="https://rgbradford-frontend.onrender.com/">https://rgbradford-frontend.onrender.com/</Link>. </P>
+      <P>A demonstration of the web client can be seen below. A video tutorial can be found in the application itself. </P>
+      <Carousel images={[software_car_1, software_car_2,  software_car_3, software_car_4, software_car_5, software_car_6, software_car_7, software_car_8, software_car_9, software_car_10, software_car_11, software_car_12, software_car_13, software_car_14, software_car_15]}></Carousel>
+      <H3 id="subheading 1">Local hosting</H3>
+      <P>The application is also available for download and easy local hosting in our project’s <Link href="https://gitlab.igem.org/2025/software-tools/vilnius-lithuania">Gitlab repository</Link>.</P>
+      <P>No additional software is needed, as the application was containerized with Docker for quick deployment, which automatically installs the database and needed dependencies. The only prerequisites are:</P>
+      <UL>
+      <LI>Docker downloaded and running  </LI>
+      <LI>Git (to clone the repository)</LI>
+      <br/>
+      </UL>
+
+         <P><Strong>1. Clone the repository:</Strong></P>
+       <pre className="bg-[#0d1117] text-[#e6edf3] p-4 rounded-md my-2">
+      <code>
+                  git clone
+                  https://gitlab.igem.org/2025/software-tools/vilnius-lithuania.git
+      <br />
+                  cd vilnius-lithuania
+      </code>
+    </pre>
+    <br/>
+
+      <P><Strong>2. Build and run the entire application (frontend, backend, and database)with a single command:</Strong></P>
+     <pre className="bg-[#0d1117] text-[#e6edf3] p-4 rounded-md my-2">
+      <code>
+                  docker-compose up --build
+      </code>
+    </pre>
+     <br/>
+
+      <P><Strong>3. Access the application:</Strong></P>
+  
+      <ul className="list-disc ml-6">
+        <li>
+          <P><Strong>Frontend:</Strong> <Link href="http://localhost:3000">http://localhost:3000</Link>  </P>
+        </li>
+        <li>
+          <P><Strong>Backend API:</Strong>  <Link href="http://localhost:8080">http://localhost:8080</Link> </P>
+        </li>
+        <li>
+          <P><Strong>API Documentation:</Strong> <Link href="http://localhost:8080/swagger-ui.html">http://localhost:8080/swagger-ui.html</Link></P>
+        </li>
+      </ul>
+
       <Accordion>
        <TableWrapper title="User Authentication">
           <Table>
@@ -369,7 +418,7 @@ function Software() {
 
       </Accordion>
 
-      <H2 id="heading 1">Architecture</H2>
+      <H2 id="heading 2">Architecture</H2>
       <P>Based on the system analysis, a modular system comprising client, server, and database layers was constructed and developed, as illustrated in <b>Fig. 1</b>. The design focused on several key aspects:</P>
       <UL>
       <LI><Strong>Expandability</Strong>: The system utilizes Docker containerization for easy installation and deployment. This approach allows future iGEM teams to download and expand on it, making integration with existing synthetic biology software easier. Users who prefer not to use the web application can download the system locally with one easy command and no major prior configurations or dependencies.  </LI>
@@ -379,7 +428,7 @@ function Software() {
       <img src={software_1} alt={"RGBradford architecture diagram"} className="w-1/3 h-auto mx-auto" />
       <p className="text-sm text-center mt-2"><b>Fig. 1</b> RGBradford architecture diagram </p>
 
-      <H2 id="heading 2">Modeling</H2>
+      <H2 id="heading 3">Modeling</H2>
       <P>The RGBradford system implements a relational database model with a hierarchical structure mirroring the natural organization and workflow of Bradford assay experiments. The physical data model (see <b>Fig. 2</b>) was designed with a focus on <Strong>data integrity, performance, and scientific workflow alignment</Strong>.</P>
       <UL>
       <LI><Strong>Lab workflow:</Strong> After consulting with the wet lab team, we broke down the Bradford assay workflow into key elements: organizing work by projects, where each project consists of a single experimental plate, and each plate contains multiple wells. The information stored in the wells’ table can be used for further analysis and calculations.  </LI>
@@ -390,11 +439,11 @@ function Software() {
       <img src={software_2} alt={"RGBradford UML diagram"} className="w-2/3 h-auto mx-auto" />
       <p className="text-sm text-center mt-2"><b>Fig. 2</b> RGBradford physical level ER diagram (database model) </p>
 
-    <H2 id="heading 3">Experimental Validation</H2>
+    <H2 id="heading 4">Experimental Validation</H2>
       
     <P>The RGBradford application underwent experimental validation to ensure its accuracy and reliability as an alternative to traditional spectrophotometric methods. The system was validated by performing parallel measurements: protein samples were analyzed using both the RGBradford image-based method and a conventional microplate reader (spectrophotometer) as the gold standard reference.</P>
 
-    <H3 id="subheading 0">Early Testing Stage</H3>
+    <H3 id="subheading 2">Early Testing Stage</H3>
 
     <P>During initial validation experiments, we observed discrepancies between RGBradford and plate reader measurements, particularly for wells located at the plate’s periphery. </P>
     <P>Upon troubleshooting, we identified <Strong>optical distortion</Strong> as the primary source of measurement error, as can be seen in <Strong>Fig. 3.</Strong> Perspective distortion, which is caused by the camera’s the angle and distance of the camera relative to the plate, was the main culprit in introducing these problems:</P>
@@ -406,12 +455,12 @@ function Software() {
     <img src={software_3} alt={"Picture of optical distortion seen in the picture of a Bradford assay plate photograph"} className="w-full h-max-100 mx-auto" />
     <p className="text-sm text-center mt-2"><b>Fig. 3</b> RGBradford physical level ER diagram (database model) </p>
 
-    <H3 id="subheading 1">Algorithm Optimisation and Takeaways</H3>
+    <H3 id="subheading 3">Algorithm Optimisation and Takeaways</H3>
 
     <P>​​Based on our findings, a critical modification was added to the image analysis algorithm to exclude edge defects from selection by reducing <Strong>ROI (Region of Interest) diameter</Strong>. Early testing also helped to identify the best practices for taking photos of the Bradford assays, which we outlined in our project’s GitLab repository’s README.md file <ScrollLink to={"reference-4"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[4]</ScrollLink>￼￼. </P>
     <P>Additionally, experimental validation helped to understand the software’s limitations and outline improvements, which could be implemented in future versions of the project. </P>
 
-    <H3 id="subheading 2">Final Testing Stage</H3>
+    <H3 id="subheading 4">Final Testing Stage</H3>
 
     <P>After optimizing the software tool to version 1.0.0, it was once again compared to the results of a spectrophotometer.</P>
     <P>This time, the results were significantly better. The assay was conducted on three different samples, which can be seen in the table below. We identified these <b>key improvements</b>:</P>
@@ -445,7 +494,7 @@ function Software() {
     </Table>
     </TableWrapper>
 
-    <H2 id="heading 4">API documentation</H2>
+    <H2 id="heading 5">API documentation</H2>
     <ApiDocumentation />
 
     
