@@ -7,10 +7,12 @@ import Paper from "../components/paper"
 import { Link as ScrollLink } from "react-scroll";
 import Accordion from "../components/Accordion";
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
-const Carousel = React.lazy(() => import("../components/Carousel"));
 import { inclusivity_1, inclusivity_2, inclusivity_3, inclusivity_4, inclusivity_5, inclusivity_6 } from "../static/images";
-const PdfEmbed = React.lazy(() => import("../components/PdfEmbed"));
+
 function Inclusivity() {
+  const Carousel = React.lazy(() => import("../components/Carousel"));
+  const PdfEmbed = React.lazy(() => import("../components/PdfEmbed"));
+
   const [lang, setLang] = React.useState('en');
 
   return(
