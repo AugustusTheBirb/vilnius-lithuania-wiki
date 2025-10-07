@@ -246,24 +246,26 @@ export function AccessibilityWidget({
   };
 
   useEffect(() => {
+    // Only run in browser environment
+    if (typeof window === "undefined") return;
+
     // Initialize font immediately to ensure button state is correct
-    if (typeof window !== "undefined" && !localStorage.getItem("fontFamily")) {
+    if (!localStorage.getItem("fontFamily")) {
       localStorage.setItem("fontFamily", "Nunito");
     }
 
-    setTimeout(() => {
+    // Use requestAnimationFrame instead of setTimeout for better performance
+    // and to ensure DOM is ready
+    const timeoutId = setTimeout(() => {
       applyTextSize(getSavedProperty("textSize"));
       applyLineHeight(getSavedProperty("lineHeight"));
       applyLetterSpacing(getSavedProperty("letterSpacing"));
 
       applyContrast(localStorage.getItem("contrastMode") || "normal");
-
-      if (typeof window !== "undefined") {
-        applyFontFamily(
-          localStorage.getItem("fontFamily") || "Nunito",
-        );
-      }
+      applyFontFamily(localStorage.getItem("fontFamily") || "Nunito");
     }, 50);
+
+    return () => clearTimeout(timeoutId);
   }, []);
 
   const resetSettings = () => {

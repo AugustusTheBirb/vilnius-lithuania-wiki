@@ -13,8 +13,9 @@ function Hardware() {
   <Navigation />
   <AccessibilityWidget />
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
-  <Hero title="hardware"/>
+  <Hero title="Hardware"/>
   <Paper showSideNav={true}>
+
 
   </Paper>
   </div>
