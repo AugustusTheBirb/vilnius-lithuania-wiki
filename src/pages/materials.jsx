@@ -38,28 +38,28 @@ function Materials() {
 <TR><TH>Fragment name</TH><TH>Characteristics</TH><TH>Source</TH></TR>
 </THead>
 <TBody>
-<TR><TD>Cnt_Ntag</TD><TD>(+) strand of connectase N-terminal tag coding sequence with 5’ CCAT fusion site, 3’ AATG fusion site and flanking SapI cut sies</TD><TD>IDT</TD></TR>
-<TR><TD>Cnt_Ntag_Compl</TD><TD>(-) strand of connectase N-terminal tag coding sequence with 5’ CCAT fusion site, 3’ AATG fusion site and flanking SapI cut sies</TD><TD>IDT</TD></TR>
-<TR><TD>Cnt_Ctag</TD><TD>(+) strand of connectase C-terminal tag coding sequence with 5’ AGGT fusion site, 3’ TTCG fusion site and flanking SapI cut sies</TD><TD>IDT</TD></TR>
-<TR><TD>Cnt_Ctag_Compl</TD><TD>(-) strand of connectase C-terminal tag coding sequence with 5’ AGGT fusion site, 3’ TTCG fusion site and flanking SapI cut sies</TD><TD>IDT</TD></TR>
-<TR><TD>CGGC_TIGRNA1x3_GCTT</TD><TD>(+) strand of TIGRNA1x3 coding sequence with 5’ CGGC fusion site, 3’ GCTT fusion site and flanking SapI cut sies</TD><TD>IDT</TD></TR>
-<TR><TD>CGGC_TIGRNA1x3_GCTT_Compl</TD><TD>(-) strand of TIGRNA1x3 coding sequence with 5’ CGGC fusion site, 3’ GCTT fusion site and flanking SapI cut sies</TD><TD>IDT</TD></TR>
-<TR><TD>AGGT_TIGRNA1x3_GCTT</TD><TD>(+) strand of TIGRNA1x3 coding sequence with 5’ AGGT fusion site, 3’ GCTT fusion site and flanking SapI cut sies</TD><TD>IDT</TD></TR>
-<TR><TD>AGGT_TIGRNA1x3_GCTT_Compl</TD><TD>(-) strand of TIGRNA1x3 coding sequence with 5’ AGGT fusion site, 3’ GCTT fusion site and flanking SapI cut sies</TD><TD>IDT</TD></TR>
+<TR><TD>Cnt_Ntag</TD><TD>(+) strand of connectase N-terminal tag coding sequence with 5’ CCAT fusion site, 3’ AATG fusion site and flanking SapI cut sites</TD><TD>IDT</TD></TR>
+<TR><TD>Cnt_Ntag_Compl</TD><TD>(-) strand of connectase N-terminal tag coding sequence with 5’ CCAT fusion site, 3’ AATG fusion site and flanking SapI cut sites</TD><TD>IDT</TD></TR>
+<TR><TD>Cnt_Ctag</TD><TD>(+) strand of connectase C-terminal tag coding sequence with 5’ AGGT fusion site, 3’ TTCG fusion site and flanking SapI cut sites</TD><TD>IDT</TD></TR>
+<TR><TD>Cnt_Ctag_Compl</TD><TD>(-) strand of connectase C-terminal tag coding sequence with 5’ AGGT fusion site, 3’ TTCG fusion site and flanking SapI cut sites</TD><TD>IDT</TD></TR>
+<TR><TD>CGGC_TIGRNA1x3_GCTT</TD><TD>(+) strand of TIGRNA1x3 coding sequence with 5’ CGGC fusion site, 3’ GCTT fusion site and flanking SapI cut sites</TD><TD>IDT</TD></TR>
+<TR><TD>CGGC_TIGRNA1x3_GCTT_Compl</TD><TD>(-) strand of TIGRNA1x3 coding sequence with 5’ CGGC fusion site, 3’ GCTT fusion site and flanking SapI cut sites</TD><TD>IDT</TD></TR>
+<TR><TD>AGGT_TIGRNA1x3_GCTT</TD><TD>(+) strand of TIGRNA1x3 coding sequence with 5’ AGGT fusion site, 3’ GCTT fusion site and flanking SapI cut sites</TD><TD>IDT</TD></TR>
+<TR><TD>AGGT_TIGRNA1x3_GCTT_Compl</TD><TD>(-) strand of TIGRNA1x3 coding sequence with 5’ AGGT fusion site, 3’ GCTT fusion site and flanking SapI cut sites</TD><TD>IDT</TD></TR>
 </TBody>
 </Table>
 </TableWrapper>
 
-<TableWrapper title="Site Directed Mutagenesis Primers">
+<TableWrapper title="Site-directed Mutagenesis Primers">
 <Table>
 <THead>
 <TR><TH>Primer name</TH><TH>Sequence (5’ → 3’)</TH><TH>Purpose</TH></TR>
 </THead>
 <TBody>
-<TR><TD>TaTasR_remove_BsaI_F</TD><TD>CGG TCG ATT GGT CCC ATG AAG AAC GTA AAC</TD><TD>Site dirrected mutagenesis of pMIIS793 to remove a BsaI cut site</TD></TR>
-<TR><TD>TaTasR_remove_BsaI_R</TD><TD>TTC ATG GGA CCA ATC GAC CGC CAA TAT TGT</TD><TD>Site dirrected mutagenesis of pMIIS793 to remove a BsaI cut site</TD></TR>
-<TR><TD>TaTasR_D11A_remove_BsaI_F</TD><TD>CGG TCG CTT GGT CCC ATG AAG AAC GTA AAC</TD><TD>Site dirrected mutagenesis of pMIIS793 to remove a BsaI cut site and introduce a D11A inactivating mutation in TaTasR gene</TD></TR>
-<TR><TD>TaTasR_D11A_remove_BsaI_R</TD><TD>TTC ATG GGA CCA AGC GAC CGC CAA TAT TGT</TD><TD>Site dirrected mutagenesis of pMIIS793 to remove a BsaI cut site and introduce a D11A inactivating mutation in TaTasR gene</TD></TR>
+<TR><TD>TaTasR_remove_BsaI_F</TD><TD>CGG TCG ATT GGT CCC ATG AAG AAC GTA AAC</TD><TD>Site-directed mutagenesis of pMIIS793 to remove a BsaI cut site</TD></TR>
+<TR><TD>TaTasR_remove_BsaI_R</TD><TD>TTC ATG GGA CCA ATC GAC CGC CAA TAT TGT</TD><TD>Site-directed mutagenesis of pMIIS793 to remove a BsaI cut site</TD></TR>
+<TR><TD>TaTasR_D11A_remove_BsaI_F</TD><TD>CGG TCG CTT GGT CCC ATG AAG AAC GTA AAC</TD><TD>Site-directed mutagenesis of pMIIS793 to remove a BsaI cut site and introduce a D11A inactivating mutation in TaTasR gene</TD></TR>
+<TR><TD>TaTasR_D11A_remove_BsaI_R</TD><TD>TTC ATG GGA CCA AGC GAC CGC CAA TAT TGT</TD><TD>Site-directed mutagenesis of pMIIS793 to remove a BsaI cut site and introduce a D11A inactivating mutation in TaTasR gene</TD></TR>
 </TBody>
 </Table>
 </TableWrapper>
@@ -72,13 +72,13 @@ function Materials() {
 <TBody>
 <TR><TD>StrepTag_CCAT_SapI_F</TD><TD>AAG TGC TCT TCA TCG CCA TGG GCA GCA GCC ATC A</TD><TD>PCR of Twin-StrepII tag to introduce a flanking CCAT fusion sequence and a SapI cut site</TD></TR>
 <TR><TD>StrepTag_GTCA_SapI_R</TD><TD>GAT CGC TCT TCA CTC ATG ACT TTC TCA AAC TGA GGG TGT</TD><TD>PCR of Twin-StrepII tag to introduce a flanking GTCA fusion sequence and a SapI cut site</TD></TR>
-<TR><TD>SumoTag_GTCA_SapI_F</TD><TD>TAG CGC TCT TCA TCG GTC ATG TCG GAC TCA GAA GTC</TD><TD>PCR of Sumo tag to introduce a flanking GTCA fusion sequence and a SapI cut site</TD></TR>
-<TR><TD>SumoTag_TCCA_SapI_R</TD><TD>ATG CGC TCT TCA CTC ATG GAT CCA CCA ATC TGT TCT CT</TD><TD>PCR of Sumo tag to introduce a flanking TCCA fusion sequence and a SapI cut site</TD></TR>
+<TR><TD>SumoTag_GTCA_SapI_F</TD><TD>TAG CGC TCT TCA TCG GTC ATG TCG GAC TCA GAA GTC</TD><TD>PCR of the Sumo tag to introduce a flanking GTCA fusion sequence and a SapI cut site</TD></TR>
+<TR><TD>SumoTag_TCCA_SapI_R</TD><TD>ATG CGC TCT TCA CTC ATG GAT CCA CCA ATC TGT TCT CT</TD><TD>PCR of the Sumo tag to introduce a flanking TCCA fusion sequence and a SapI cut site</TD></TR>
 <TR><TD>Cnt_TCCA_Ntag_SapI_F</TD><TD>ATGCgctcttcatcgTCCATGGCGGGCGCGTTTGAT</TD><TD>PCR of N-terminal Connectase tag to introduce a flanking TCCA fusion sequence and a SapI cut site</TD></TR>
 <TR><TD>Cnt_AATG_Ntag_SapI_R</TD><TD>GCATgctcttcactcaCATTCCAATTTCCACCACCAGC</TD><TD>PCR of N-terminal Connectase tag to introduce a flanking AATG fusion sequence and a SapI cut site</TD></TR>
-<TR><TD>TaTasR_AATG_SapI_F</TD><TD>TTG TGC TCT TCT TCG AAT GGA TAA CGA TAT CAC AAT ATT GG</TD><TD>PCR of TaTasR gene to introduce a flanking AATG fusion sequence and a SapI cut site</TD></TR>
-<TR><TD>TaTasR_AGGT_SapI_R</TD><TD>ATG AGC TCT TCA CTC AAC CTC AGG GCT TGC ATG GCT T</TD><TD>PCR of TaTasR gene to introduce a flanking AGGT fusion sequence and a SapI cut site</TD></TR>
-<TR><TD>TaTasR_AGGT_SapI_no_stop_R</TD><TD>ATG AGC TCT TCA CTC AAC CTC CGG GCT TGC ATG GCT TAA T</TD><TD>PCR of TaTasR gene without stop codon to introduce a flanking AGGT fusion sequence and a SapI cut site</TD></TR>
+<TR><TD>TaTasR_AATG_SapI_F</TD><TD>TTG TGC TCT TCT TCG AAT GGA TAA CGA TAT CAC AAT ATT GG</TD><TD>PCR of the TaTasR gene to introduce a flanking AATG fusion sequence and a SapI cut site</TD></TR>
+<TR><TD>TaTasR_AGGT_SapI_R</TD><TD>ATG AGC TCT TCA CTC AAC CTC AGG GCT TGC ATG GCT T</TD><TD>PCR of the TaTasR gene to introduce a flanking AGGT fusion sequence and a SapI cut site</TD></TR>
+<TR><TD>TaTasR_AGGT_SapI_no_stop_R</TD><TD>ATG AGC TCT TCA CTC AAC CTC CGG GCT TGC ATG GCT TAA T</TD><TD>PCR of the TaTasR gene without stop codon to introduce a flanking AGGT fusion sequence and a SapI cut site</TD></TR>
 <TR><TD>FpTasA_AATG_SapI_F</TD><TD>ATC GGC TCT TCA TCG AAT GGA CAT TCA AAA GAA CAG GAT TCG C</TD><TD>PCR of FpTasA gene to introduce a flanking AATG fusion sequence and a SapI cut site</TD></TR>
 <TR><TD>FpTasA_AGGT_SapI_R</TD><TD>ATG CGC TCT TCA CTC AAC CTC AAG ATG AGT GGT GGG G</TD><TD>PCR of FpTasA gene to introduce a flanking AGGT fusion sequence and a SapI cut site</TD></TR>
 <TR><TD>FpTasA_AGGT_SapI_no_stop_R</TD><TD>ATG CGC TCT TCA CTC AAC CTC CAG ATG AGT GGT GGG GCT T</TD><TD>PCR of FpTasA gene without stop codon to introduce a flanking AGGT fusion sequence and a SapI cut site</TD></TR>
@@ -176,8 +176,8 @@ function Materials() {
 <TR><TD>FL7 <ScrollLink to={"reference-2"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[2]</ScrollLink></TD><TD>GCA TTT TCA ATT TTA GCA AGT GAT G</TD><TD>qPCR amplification of <Em>Borrelia burgdorferi sensu lato</Em> <Em>flaB</Em> gene fragment.</TD></TR>
 <TR><TD>RicF141 <ScrollLink to={"reference-3"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[3]</ScrollLink></TD><TD>TCG GTT CTC TTT CGG CAT TTT A</TD><TD>qPCR amplification of <Em>Rickettsia</Em> <Em>gltA</Em> gene fragment.</TD></TR>
 <TR><TD>RicR548 <ScrollLink to={"reference-3"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[3]</ScrollLink></TD><TD>GCA TAT TTA TCA CCG CTT CAT T</TD><TD>qPCR amplification of <Em>Rickettsia</Em> <Em>gltA</Em> gene fragment.</TD></TR>
-<TR><TD>F-TBE 1 <ScrollLink to={"reference-4"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[4]</ScrollLink></TD><TD>GGG CGG TTC TTG TTC TCC</TD><TD>RT-qPCR amplification of  3’ non-coding region of the TBEV genome</TD></TR>
-<TR><TD>R-TBE 1 <ScrollLink to={"reference-4"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[4]</ScrollLink></TD><TD>ACA CAT CAC CTC CTT GTC AGA CT</TD><TD>RT-qPCR amplification of  3’ non-coding region of the TBEV genome</TD></TR>
+<TR><TD>F-TBE 1 <ScrollLink to={"reference-4"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[4]</ScrollLink></TD><TD>GGG CGG TTC TTG TTC TCC</TD><TD>RT-qPCR amplification of the 3’ non-coding region of the TBEV genome</TD></TR>
+<TR><TD>R-TBE 1 <ScrollLink to={"reference-4"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[4]</ScrollLink></TD><TD>ACA CAT CAC CTC CTT GTC AGA CT</TD><TD>RT-qPCR amplification of the 3’ non-coding region of the TBEV genome</TD></TR>
 </TBody>
 </Table>
 </TableWrapper>
