@@ -8,16 +8,15 @@ import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
 import Accordion from "../components/Accordion";
 import { software_1, software_2, software_3 } from "../static/images";
+import openapiSpec from "../static/openapi.json";
 
 function ApiDocumentation() {
   const [SwaggerUI, setSwaggerUI] = React.useState(null);
 
   React.useEffect(() => {
-    // Only load SwaggerUI in the browser
     import("swagger-ui-react").then((module) => {
       setSwaggerUI(() => module.default);
     });
-    // Load the CSS
     import("swagger-ui-react/swagger-ui.css");
   }, []);
 
@@ -28,16 +27,10 @@ function ApiDocumentation() {
   return (
     <div className="swagger-custom">
       <SwaggerUI
-        url="/openapi.json"
+        spec={openapiSpec}
         defaultModelsExpandDepth={0}
         docExpansion="none"
       />
-      <style>{`
-        .swagger-custom .swagger-ui .info .title,
-        .swagger-custom .swagger-ui .info hgroup.main a {
-          display: none !important;
-        }
-      `}</style>
     </div>
   );
 }
@@ -421,11 +414,11 @@ function Software() {
     <H3 id="subheading 2">Final Testing Stage</H3>
 
     <P>After optimizing the software tool to version 1.0.0, it was once again compared to the results of a spectrophotometer.</P>
-    <P>This time, the results were significantly better. The assay was conducted on three different samples, which can be seen in the table below. We identified these key improvements:</P>
+    <P>This time, the results were significantly better. The assay was conducted on three different samples, which can be seen in the table below. We identified these <b>key improvements</b>:</P>
     <UL>
-    <LI>Strong correlation between RGBradford and plate reader measurements, a notable improvement over the previous version’s limited results.  </LI>
-    <LI>Significantly improved accuracy, with edge discrepancies reduced to acceptable ranges for most wells.  </LI>
-    <LI>Comparable standard curve R2 values between both methods.</LI>
+    <LI><b>Strong correlation between RGBradford and plate reader measurements</b>, a notable improvement over the previous version’s limited results.  </LI>
+    <LI><b>Significantly improved accuracy</b>, with edge discrepancies reduced to acceptable ranges for most wells.  </LI>
+    <LI><b>Comparable standard curve R<sup>2</sup> values</b> between both methods.</LI>
     </UL>
     <P> </P>
     <TableWrapper title="Results of the comparison between spectrophotometer and the RGBradford generated values">
