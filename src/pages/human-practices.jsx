@@ -9,9 +9,13 @@ import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TB
 import IhpTimeline from "../components/ihpTimeline";
 import { ihp_timeline_howto, ihp_impact, ihp_timeline_groups, header_ihp, ihp_stakeholders } from "../static/images";
 import { navigate } from "gatsby";
+import IhpFeedbackCycle from "../components/ihpFeedbackCycle"
 function HumanPractices() {
     const [modalOpen, setModalOpen] = useState(false);
     const [modalContent, setModalContent] = useState({ DESCRIPTION: "", CONTRIBUTION: "", ADJUSTMENT: "", OURNEXTSTEPS: "" });
+
+    const [feedbackModalOpen, setFeedbackModalOpen] = useState(false);
+    const [feedbackModalContent, setFeedbackModalContent] = useState({ title: "", content: "" });
 
     const openModal = (data) => {
         setModalContent(data);
@@ -20,6 +24,15 @@ function HumanPractices() {
 
     const closeModal = () => {
         setModalOpen(false);
+    };
+
+    const openFeedbackModal = (title, content) => {
+        setFeedbackModalContent({ title, content });
+        setFeedbackModalOpen(true);
+    };
+
+    const closeFeedbackModal = () => {
+        setFeedbackModalOpen(false);
     };
 
     const handleInternalLinks = (e) => {
@@ -36,7 +49,7 @@ function HumanPractices() {
       <div className="fixed inset-0 z-[9999] flex items-center justify-center backdrop-blur-md" onClick={closeModal}>
           <div className="bg-white rounded-lg p-8 max-w-2xl max-h-[80vh] overflow-y-auto" onClick={(e) => e.stopPropagation()}>
               <div className="">
-                  
+
               </div>
 
               <div className="space-y-4">
@@ -45,7 +58,7 @@ function HumanPractices() {
                         <H3 className="text-lg font-semibold text-gray-800 mb-2">Description</H3>
                         <button onClick={closeModal} className="border-2 leading-tight px-4 rounded-2xl text-gray-500 hover:text-igem-black text-2xl">&times;</button>
                       </div>
-                      <p className="text-igem-black" dangerouslySetInnerHTML={{ __html: modalContent.DESCRIPTION }} 
+                      <p className="text-igem-black" dangerouslySetInnerHTML={{ __html: modalContent.DESCRIPTION }}
                        onClick={handleInternalLinks}/>
                   </div>
 
@@ -66,6 +79,20 @@ function HumanPractices() {
               </div>
           </div>
       </div>)}
+
+    {feedbackModalOpen && (
+      <div className="fixed inset-0 z-[9999] flex items-center justify-center backdrop-blur-md" onClick={closeFeedbackModal}>
+          <div className="bg-white rounded-lg p-8 max-w-2xl max-h-[80vh] overflow-y-auto" onClick={(e) => e.stopPropagation()}>
+              <div className="flex justify-between items-start mb-4">
+                <H3 className="text-lg font-semibold text-gray-800">{feedbackModalContent.title}</H3>
+                <button onClick={closeFeedbackModal} className="border-2 leading-tight px-4 rounded-2xl text-gray-500 hover:text-igem-black text-2xl">&times;</button>
+              </div>
+              <div className="text-igem-black space-y-4">
+                {feedbackModalContent.content}
+              </div>
+          </div>
+      </div>
+    )}
   <Navigation />
   <AccessibilityWidget />
   <div className=" flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
@@ -107,14 +134,7 @@ function HumanPractices() {
 <P>Surveys were <Strong>conducted with potential end-users</Strong> to understand their needs, expectations, and the challenges they face. By listening to those directly affected, we ensured that our solution remains practical, user-centered, and accessible. <Strong>This step helped us improve the project,</Strong> making it more applicable in real-world settings.</P>
 <H3 id="subheading 2">The feedback cycle</H3>
 <P>The feedback cycle is an ongoing process that ensures <Strong>IXPOSE</Strong> develops in alignment with stakeholders' opinions, practical needs, and real-world challenges. <Strong>Our team implemented this cycle</Strong> because collaboration and openness are essential for creating an innovative, socially responsible project. By engaging in a structured feedback process, we avoided isolated decisions and instead developed solutions informed by diverse perspectives. <Strong>This approach</Strong> also <Strong>promoted transparency, adaptability, and trust,</Strong> turning our project into a dynamic learning process shaped by continuous input and reflection.</P>
-<P><Strong>1. Gathering Initial Opinions</Strong></P>
-<P>The first stage involved actively seeking the views of experts, stakeholders, and community members to identify needs, challenges, and potential risks. Gathering different viewpoints ensured that IXPOSE became comprehensive and focused. The gathered insights provided a solid foundation for further decision-making and highlighted priority areas.</P>
-<P><Strong>2. Integrating Feedback into the Project</Strong></P>
-<P>Once feedback was collected, it was carefully incorporated into the project. Implementation involved introducing new ideas, revising existing plans, and refining our methods to achieve optimal results. The goal was not only to acknowledge contributions but to adapt them in ways that have a tangible impact on the project's course. As a result, the project remains relevant, practical, and aligned with the needs of users and stakeholders.</P>
-<P><Strong>3. Follow-up Meetings</Strong></P>
-<P>After the initial changes, follow-up meetings were held to assess whether the feedback had been effectively integrated and whether the expected outcomes had been achieved. These discussions also enabled the addressing of new questions or challenges. Feedback is thus a continuous process of collaboration and improvement rather than a one-time activity.</P>
-<P><Strong>4. Documentation of Essential Changes</Strong></P>
-<P>Documentation was crucial at every stage of the cycle. All significant decisions, changes, and conclusions were carefully recorded to ensure transparency and accountability. These records helped both our team and external partners to understand the rationale behind actions and their outcomes. Additionally, documentation created a valuable knowledge base that could be leveraged to improve future projects.</P>
+<IhpFeedbackCycle openModal={openFeedbackModal} />
 <H3 id="subheading 3"></H3>
 <H2 id="heading 3">Stakeholders</H2>
 <P>To ensure <Strong>IXPOSE</Strong> is effective, we <Strong>identified a diverse range of stakeholders whose expertise shaped the project’s direction</Strong>. Their input helped align scientific rigor with ethical responsibility, feasibility, and societal relevance. Engaging with specialists, institutions, and communities <Strong>ensured our work addresses immediate challenges</Strong> while remaining sustainable and future-oriented.</P>

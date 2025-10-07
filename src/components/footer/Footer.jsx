@@ -6,9 +6,7 @@ import { header_1_wave_alt } from "../../static/images.js";
 function Footer() {
     return (
       <>
-        <div className="">
 
-        </div>
         <footer className="bg-igem-dblue pb-4 flex flex-col justify-center items-center z-20 relative">
           <Sponsors />
           <Socials />

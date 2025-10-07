@@ -6,16 +6,17 @@ import Footer from "../components/footer/Footer"
 import Hero from "../components/Hero"
 import Paper from "../components/paper"
 import ScrollReveal from "../components/ScrollReveal"
-import { ixpose, landing_lfa, landing_magnifying, landing_protein } from "../static/images"
+import { ixpose, landing_years,landing_lfa, landing_magnifying, landing_protein,landing_anim_7, landing_anim_1,landing_anim_2,landing_anim_3,landing_anim_4,landing_anim_5,landing_anim_6} from "../static/images"
 import AnimatedPath from "../components/AnimatedPath"
+import { navigate } from "gatsby"
 const IndexPage = () => {
   const WaveDivider = ({ flip = false, color = "black", with_bg = true, className = "" }) => (
-    <svg 
-      className={`w-full ${className} ${with_bg ? color === "black" ? "bg-igem-white" : "bg-igem-black" : ""}`}
-      
-      viewBox="0 0 1200 110" 
+    <svg
+      className={`w-full block ${className} ${with_bg ? color === "black" ? "bg-igem-white" : "bg-igem-black" : ""}`}
+      viewBox="0 0 1200 110"
       preserveAspectRatio="none"
       xmlns="http://www.w3.org/2000/svg"
+      style={{ verticalAlign: 'middle', marginBottom: `${color == 'black' ? "-1px" : ""}`, marginTop: `${color == 'white' ? "-1px" : ""}` }}
     >
       <defs>
       <filter id="waveShadow"
@@ -32,12 +33,24 @@ const IndexPage = () => {
       </filter>
     </defs>
       <path
-        filter="url(#waveShadow)"
-        d="M0,50 Q300,10 600,50 T1200,50 L1200,120 L0,120 Z" 
+        filter={color === "black" ? "url(#waveShadow)" : "none"}
+        d="M0,50 Q300,10 600,50 T1200,50 L1200,120 L0,120 Z"
         fill={color === "black" ? "#171717" : "#FFFFFF" }
       />
     </svg>
   );
+
+  const Card = ({color, text, textCol="text-igem-white", to=""}) => {
+    return (<div style={{
+      // backgroundImage: `url(${src})`
+      backgroundColor: color
+    }} 
+    onClick={() => navigate(to)}
+    className="flex cursor-pointer justify-center font-bold hover:scale-105 
+    transition-transform  items-center p-4 aspect-square rounded-full w-full">
+      <p className={`text-xl ${textCol}`}>{text}</p>
+    </div>)
+  }
 
   const PercentageCard = ({percentage, text}) => {
     const [count, setCount] = React.useState(0);
@@ -93,33 +106,63 @@ const IndexPage = () => {
     <>
     <Navigation/>
     <AccessibilityWidget />
-    <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
-      <div className="relative mt-40 md:mt-20 bg-igem-white text-center justify-center items-center text-[clamp(2rem,4rem,8rem)] !text-black">
-        <video className="w-full h-full object-cover" autoPlay loop muted playsInline>
-          <source src="https://video.igem.org/download/streaming-playlists/hls/videos/e61374d7-62ea-4dac-ac6d-eee54cdaaaaa-480-fragmented.mp4" type="video/mp4" />
-        </video>
-        <ScrollReveal className="absolute top-1/4 left-1/4  p-4 md:p-8  rounded-2xl w-1/2" direction="up" distance={50} waitFor={1000} duration={1000}>
-            <img className="w-full"src={ixpose} alt="" />
+    <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full">
+      <div className="bg-igem-black relative mt-20 md:mt-20  justify-center items-center overflow-hidden">
+        <div className="w-full md:max-h-200 overflow-hidden">
+          <div className="w-[120vw] -translate-y-[10vw] aspect-video">
+            <iframe className="w-full h-full" title="Vilnius-Lithuania: Wiki-timelapse (2025)"
+            src="https://video.igem.org/videos/embed/dDTaAmB9zSHseGhdQyWpS8?autoplay=1&amp;loop=1&amp;muted=1&amp;title=0&amp;warningTitle=0&amp;controlBar=0&amp;peertubeLink=0"
+            allow="autoplay; fullscreen"
+            sandbox="allow-same-origin allow-scripts allow-popups allow-forms" ></iframe>
+          </div>
+        </div>
+
+        <ScrollReveal className="backdrop-blur-sm  absolute top-1/2 left-30/100 -translate-x-1/2 -translate-y-1/2 p-4 md:p-8 rounded-2xl w-2/4 md:w-1/2  md:max-w-2xl" direction="up" distance={50} waitFor={2000} duration={1000}>
+            <img  className=" w-full" src={ixpose} alt="" />
         </ScrollReveal>
       </div>
       <div className="w-full relative">
-        <WaveDivider className="-translate-y-30" with_bg={false} color="black"/>
-        <div className="absolute bottom-0 left-0 bg-igem-black h-30 w-full"></div>
+        <WaveDivider className="-translate-y-9 md:-translate-y-29 " with_bg={false} color="black"/>
+        <div className="absolute bottom-0 left-0 bg-igem-black h-10 md:h-30 -mb-1 w-full"></div>
       </div>
-      <div className="w-full gap-4 h-200 bg-igem-black flex flex-col text-center justify-start py-8 items-center text-base !text-white">
-        <h2 className="text-[4rem] font-bold leading-tight flex-shrink-0 px-4">
+      <div className="w-full gap-4 md:gap-10  bg-igem-black flex flex-col text-center justify-start py-8 items-center text-base !text-white">
+        <h2 className="text-[3rem] md:text-[4rem] font-bold leading-tight flex-shrink-0 px-4">
           What is <img className="inline align-middle h-25 mx-1 translate-y-1" src={ixpose} alt="iXpose" /> ?
         </h2>
         <p className="text-xl max-w-200">A breakthrough diagnostic tool, powered by the innovative TIGR-Tas system, designed to detect DNA from any tick-borne pathogen accurately and cost-effectively.</p>
-        <ScrollReveal className="bg-igem-white flex-1 w-3/4" direction="up" distance={50} duration={800} />
-        <ScrollReveal waitFor={800} direction="up" distance={50} duration={800}>
-          <h2 className="text-[4rem] font-bold leading-tight flex-shrink-0 px-4">But why do <span className="text-igem-dred">we need</span> it?</h2>
+        <div className="h-100 grid grid-cols-7 items-center flex-1 w-3/4" direction="up" distance={50} duration={800}>
+          <ScrollReveal direction="up" distance={50} duration={800}>
+              <img src={landing_anim_1} className="mx-auto max-h-70" alt="" />
+          </ScrollReveal>
+          <ScrollReveal direction="up" waitFor={800} distance={50} duration={800}>
+              <img src={landing_anim_2} className="w-50 my-auto" alt="" />
+          </ScrollReveal>
+          <ScrollReveal direction="up" waitFor={1600} distance={50} duration={800}>
+              <img src={landing_anim_3} className="mx-auto max-h-70" alt="" />
+          </ScrollReveal>
+          <ScrollReveal direction="up" waitFor={2400} distance={50} duration={800}>
+              <img src={landing_anim_4} className="w-50 my-auto" alt="" />
+          </ScrollReveal>
+          <ScrollReveal direction="up" waitFor={3200} distance={50} duration={800}>
+              <img src={landing_anim_5}  className="mx-auto max-h-70" alt="" />
+          </ScrollReveal>
+          <ScrollReveal direction="up" waitFor={4000} distance={50} duration={800}>
+              <img src={landing_anim_6}  className="w-50 my-auto" alt="" />
+          </ScrollReveal>
+          <ScrollReveal direction="up" waitFor={4800} distance={50} duration={800}>
+              <img src={landing_anim_7}  className="ml-4 mx-auto max-h-70" alt="" />
+          </ScrollReveal>
+        </div>
+        <ScrollReveal waitFor={5600} direction="up" distance={50} duration={800}>
+          <h2 className="text-[3rem] md:text-[4rem] font-bold leading-tight flex-shrink-0 px-4">But why do <span className="text-igem-dred">we need</span> it?</h2>
         </ScrollReveal>
       </div>
       <WaveDivider color="white"/>
       <div className="w-full gap-2 px-2 md:gap-16 md:px-16 md:h-200 bg-igem-white flex flex-col md:flex-row text-center justify-center py-8 items-center text-base !text-white">
         <p className="!text-xl md:!text-2xl align-bottom flex-1 text-black  ">The tick <span className="text-igem-dred italic">Ixodes ricinus</span>, once active only seasonally, has become a year-round threat in temperate regions as its range and activity expand due to climate change.</p>
-        <div className="bg-igem-dblue flex w-full md:w-[50vw] h-120"> graph</div>
+        <div className=" w-full md:w-[50vw] h-120">
+          <img className="w-full mx-auto my-auto translate-x-4" src={landing_years} alt="" />
+        </div>
       </div>
       <WaveDivider color="black" />
       <div className="w-full gap-16 px-2 md:px-16 bg-igem-black flex flex-col text-center justify-center py-8 items-center text-base !text-white">
@@ -183,8 +226,32 @@ const IndexPage = () => {
         </ScrollReveal>
       </div>
       <WaveDivider color="black" />
+      <div className=" leading-tight w-full gap-2 px-2 md:px-16 bg-igem-black grid text-center justify-center py-8 items-center text-white">
+        <h1 className="font-bold p-4 text-[2.5rem] leading-tight text-center">Our Mission</h1>
+        <p className="max-w-200 mb-4 text-xl md:text-2xl text-center">Our mission is to create a tool that would <strong>facilitate scientists' collection of statistics on tick-borne diseases</strong>, which would enable the <strong>planning of national public health strategies</strong> and <strong>better inform investment in diagnostics and treatment</strong></p>  
+        <div className="grid-rows-2 md:grid-rows-1 grid grid-cols-3 md:grid-cols-5 gap-4 ">
+          <Card color="var(--color-igem-dblue)" to="design" text="Design"></Card>
+          <Card color="var(--color-igem-blue)" to="engineering" text="Engineering"></Card>
+          <Card color="var(--color-igem-white)" to="results" textCol="text-igem-black" text="Results"></Card>
+          <div className="col-span-3 md:col-span-2 grid grid-cols-[1fr_2fr_2fr_1fr] md:grid-cols-2 gap-4">
+            <div className="w-full md:hidden"></div>
+            <Card color="var(--color-igem-red)" to="human-practices" text="IHP"></Card>
+            <Card color="var(--color-igem-dred)" to="software" text="Software"></Card>
+            <div className="w-full md:hidden"></div>
+          </div>
+        </div>
+      </div>
+      
     </div>
-    
+              <svg
+          id="Layer_1"
+          data-name="Layer 1"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 1920 200"
+          preserveAspectRatio="none"
+          className="pt-8 bg-igem-black h-10 -mb-1 col-span-full md:h-30 w-full z-10 relative "        >
+          <path d="M1919 64.9c-56.6-21.4-140.3-47.6-211.6-53.8-155-13.6-231.1 16.1-379.3 60.2-152.1 45.3-314.9 53.6-470.8 24.2-73.2-13.8-144.5-35.8-217.3-51.8-211.1-46.3-433.2-40.6-641.8 15.5V254s1921.3-0 1921.3-0" fill="var(--color-igem-dblue)" />
+        </svg>
     <Footer />
     
     </>
