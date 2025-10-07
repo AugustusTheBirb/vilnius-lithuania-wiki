@@ -112,12 +112,13 @@ const IndexPage = () => {
           <div className="w-[120vw] -translate-y-[10vw] aspect-video">
             <iframe className="w-full h-full" title="Vilnius-Lithuania: Wiki-timelapse (2025)"
             src="https://video.igem.org/videos/embed/dDTaAmB9zSHseGhdQyWpS8?autoplay=1&amp;loop=1&amp;muted=1&amp;title=0&amp;warningTitle=0&amp;controlBar=0&amp;peertubeLink=0"
-            allow="autoplay; fullscreen"
-            sandbox="allow-same-origin allow-scripts allow-popups allow-forms" ></iframe>
+            allow="autoplay; fullscreen; picture-in-picture"
+            sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
+            playsInline />
           </div>
         </div>
 
-        <ScrollReveal className="backdrop-blur-sm  absolute top-1/2 left-30/100 -translate-x-1/2 -translate-y-1/2 p-4 md:p-8 rounded-2xl w-2/4 md:w-1/2  md:max-w-2xl" direction="up" distance={50} waitFor={2000} duration={1000}>
+        <ScrollReveal className="  absolute top-1/2 left-30/100 -translate-x-1/2 -translate-y-1/2 p-4 md:p-8 rounded-2xl w-2/4 md:w-1/2  md:max-w-2xl" direction="up" distance={50} waitFor={2000} duration={1000}>
             <img  className=" w-full" src={ixpose} alt="" />
         </ScrollReveal>
       </div>
@@ -125,7 +126,7 @@ const IndexPage = () => {
         <WaveDivider className="-translate-y-9 md:-translate-y-29 " with_bg={false} color="black"/>
         <div className="absolute bottom-0 left-0 bg-igem-black h-10 md:h-30 -mb-1 w-full"></div>
       </div>
-      <div className="w-full gap-4 md:gap-10  bg-igem-black flex flex-col text-center justify-start py-8 items-center text-base !text-white">
+      <div className="w-full gap-4 md:gap-10  bg-igem-black flex flex-col text-center justify-start py-8 items-center text-base !text-igem-white">
         <h2 className="text-[3rem] md:text-[4rem] font-bold leading-tight flex-shrink-0 px-4">
           What is <img className="inline align-middle h-25 mx-1 translate-y-1" src={ixpose} alt="iXpose" /> ?
         </h2>
@@ -158,14 +159,14 @@ const IndexPage = () => {
         </ScrollReveal>
       </div>
       <WaveDivider color="white"/>
-      <div className="w-full gap-2 px-2 md:gap-16 md:px-16 md:h-200 bg-igem-white flex flex-col md:flex-row text-center justify-center py-8 items-center text-base !text-white">
-        <p className="!text-xl md:!text-2xl align-bottom flex-1 text-black  ">The tick <span className="text-igem-dred italic">Ixodes ricinus</span>, once active only seasonally, has become a year-round threat in temperate regions as its range and activity expand due to climate change.</p>
+      <div className="w-full gap-2 px-2 md:gap-16 md:px-16 md:h-200 bg-igem-white flex flex-col md:flex-row text-center justify-center py-8 items-center text-base !text-igem-white">
+        <p className="!text-xl md:!text-2xl align-bottom flex-1 text-igem-black  ">The tick <span className="text-igem-dred italic">Ixodes ricinus</span>, once active only seasonally, has become a year-round threat in temperate regions as its range and activity expand due to climate change.</p>
         <div className=" w-full md:w-[50vw] h-120">
           <img className="w-full mx-auto my-auto translate-x-4" src={landing_years} alt="" />
         </div>
       </div>
       <WaveDivider color="black" />
-      <div className="w-full gap-16 px-2 md:px-16 bg-igem-black flex flex-col text-center justify-center py-8 items-center text-base !text-white">
+      <div className="w-full gap-16 px-2 md:px-16 bg-igem-black flex flex-col text-center justify-center py-8 items-center text-base !text-igem-white">
         <ul className="grid overflow-visible gap-y-4 gap-2 md:gap-8 grid-cols-3">
           <p className="col-span-3 text-[clamp(1.5rem,2rem,3rem)] mb-16 leading-tight">The magnitude of the threat has already been exposed in Northern Europe</p>
           <div className="flex justify-center items-center">
@@ -192,7 +193,7 @@ const IndexPage = () => {
           <p className="mt-8 col-span-3 text-[2.5rem] leading-tight">However, in Lithuania, the complete picture is still unclear.</p>
           <div className="flex col-span-3 justify-center">
             <AnimatedPath
-                  viewBox="0 0 865.02 662.29"
+                  viewBox="0 0 900.02 700.29"
                   strokeWidth="20px"
                   className="max-w-3/4 md:max-w-100"
                   pathData="M50.63,88.82c4.21-7.86.27-19.14,6.62-25.41,5.63-5.55,15.22-3.02,22.54-6.01,9.66-3.94,13.04-16.24,21.69-22.07,14.24-9.6,35.26,2.25,50.17-6.29,10.21-5.85,16.08-20.48,27.83-20.13,5.12.16,9.57,3.37,14.32,5.3,18.8,7.34,54.87-6.47,65.31,14.75,1.64,3.33,5.89,4.4,9,2.36l10.83-7.1c3.72-2.44,8.7-1.62,11.41,1.89,12.77,16.53,25.92,21.28,39.44,1.46,9.84-7.16,22.4,3.54,34.08,6.94,15.31,4.45,31.75-4.53,47.43-1.64,19.97,3.67,36.76,25.91,56.03,19.48,5.46-1.82,10.74-5.95,16.32-4.55,13.72,7.85,15.7,13.57,31.11,1.19,14.96-12.15,29.4-24.94,43.26-38.34,3.83-3.7,10.17-2.44,12.29,2.45,6.52,15.05,7.47,33.26,19,44.93,22.4,22.66,66.01,4,89.92,25.07,5.27,4.64,8.94,10.78,13.2,16.37,21.93,28.77,59.51,43.01,79.47,73.18,3.48,5.27,6.59,11.17,11.99,14.44,9.63,5.83,25.56,2.92,27.81,15.92,1.46.54-6.34,59.06-6.11,61.58-5.11,24.78,30.13,27.7,46.64,20.98,8.07,1.69,3.69,14.92-3.92,18.07-7.62,3.16-17.69,3.67-21.33,11.07-2.77,5.63-.19,12.81-3.07,18.38-9.34,18.12-46.49-12.75-54.45,8.31-1.29,3.42-1.29,7.15-.5,10.72,3.49,15.83-10.73,31.79-26.43,31.61-10.98-1.72-22.55-2.1-29.01,8.7-12.79,16.81-16.35,40.22-9.16,60.07,2.71,7.46,6.86,14.64,7.2,22.57,1.05,24.61-31.1,37.29-33.05,61.14-.1,1.17.98,2.13,2.12,1.89,17-3.53,33.95,13.19,33.55,30.97-.42,18.56-21.95,33.26-39.39,26.9-16.24-5.92-29.98-23.08-22.41-37.1.91-1.69-.09-3.81-1.98-4.18-20.86-4.03-29.06,24.4-45.61,33.26-4.91,3.11-11.08,4.86-16.91,4.7-7.29-.2-13.29,5.5-13.76,12.78-.91,14.1-6.72,27.48-22.09,29.19-10.07.5-21.07-7.11-29.45-1.5-3.75,2.51-5.57,6.98-8.35,10.53-8.6,11-25.14,11.76-38.66,8.25-13.52-3.51-26.35-10.28-40.29-10.99-24.33-.66-61.55,19.31-76.55-9.11-6.54-15.2,6.03-34.11-1.64-48.78-3.14-6.02-9.1-9.94-14.82-13.61-18.01-11.55-36.02-23.1-54.03-34.66-6.31-5.22-11.04-1.87-16.57,2.35-9.8,4.91-18.71-8.22-21.26-18.88-3.8-22.49-13.31-56.68,3.4-75.16,6.8-6.21,17.42-8.01,22.31-15.81,7.75-12.38-4.69-27.24-15.8-36.71-9.7-8.28-19.86-21.42-16.39-32.35.75-2.36-1.07-4.77-3.54-4.81-28.09-.46-55.55,6.41-82.64,12.58-5.17-.2-9.75-3.2-14.03-6.1-16.08-10.88-32.15-21.76-48.23-32.64-9.75-6.6-20.41-14.87-23.78-25.52-1.18-3.72-4.88-5.93-8.73-5.3-11.77,1.93-24.42-2.8-17.25-15.25,8.84-14.31,11.33-32.24,7.27-48.52-.85-3.39-5.64-3.47-6.68-.13-7.1,22.82-19.75,43.91-36.6,60.88-.51.51-1.37.03-1.2-.67,15.36-65.56,20.78-133.44,16-200.61-.15-2.09,1.87-3.64,3.85-2.95,6.61,2.3,19.06,5.64,22.27-.34Z"
@@ -205,7 +206,7 @@ const IndexPage = () => {
         </ul>
       </div>
       <WaveDivider color="white" />
-      <div className="leading-tight w-full gap-2 px-2 md:px-16 bg-igem-white grid grid-cols-1 md:grid-cols-2 text-center justify-center py-8 items-center text-base text-black">
+      <div className="leading-tight w-full gap-2 px-2 md:px-16 bg-igem-white grid grid-cols-1 md:grid-cols-2 text-center justify-center py-8 items-center text-base text-igem-black">
         <div className="w-full mb-4 col-span-full">
           <h1 className="font-bold p-4 text-[2.5rem] leading-tight text-center">Enabling Field-Ready Diagnostics</h1>
           <p className="text-2xl text-center">We integrate these foundational technologies to create a rapid, precise, and field-deployable detection tool</p>
@@ -226,7 +227,7 @@ const IndexPage = () => {
         </ScrollReveal>
       </div>
       <WaveDivider color="black" />
-      <div className=" leading-tight w-full gap-2 px-2 md:px-16 bg-igem-black grid text-center justify-center py-8 items-center text-white">
+      <div className=" leading-tight w-full gap-2 px-2 md:px-16 bg-igem-black grid text-center justify-center py-8 items-center text-igem-white">
         <h1 className="font-bold p-4 text-[2.5rem] leading-tight text-center">Our Mission</h1>
         <p className="max-w-200 mb-4 text-xl md:text-2xl text-center">Our mission is to create a tool that would <strong>facilitate scientists' collection of statistics on tick-borne diseases</strong>, which would enable the <strong>planning of national public health strategies</strong> and <strong>better inform investment in diagnostics and treatment</strong></p>  
         <div className="grid-rows-2 md:grid-rows-1 grid grid-cols-3 md:grid-cols-5 gap-4 ">

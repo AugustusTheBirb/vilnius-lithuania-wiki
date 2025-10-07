@@ -10,7 +10,7 @@ const AccordionItem = ({ title, content, isOpen, onToggle }) => {
         className="w-full flex rounded-xl items-center justify-between px-6 py-4 text-left hover:bg-gray-100 transition-colors"
         onClick={onToggle}
       >
-        <span className="font-bold text-2xl text-gray-900">{title}</span>
+        <span className="font-bold text-2xl text-igem-black">{title}</span>
         <span className={`text-2xl w-4 h-4 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`}>
           <svg xmlns="http://www.w3.org/2000/svg" preserveAspectRatio='none' viewBox="0 0 20 13">
             <path d="M0 0 10 10 20 0 20 3 10 13 0 3" fill="#000000"/>
