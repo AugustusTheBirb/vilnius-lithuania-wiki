@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
-const Carousel = ({ images }) => {
+const Carousel = ({ images, className}) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [direction, setDirection] = useState(1);
 
@@ -22,7 +22,7 @@ const Carousel = ({ images }) => {
   };
 
   return (
-    <div className="overflow-visible relative p-4 pb-9 h-[min(70vh,40rem)] my-6 rounded-2xl shadow-lg  bg-gray-100">
+    <div className={`overflow-visible relative p-4 pb-9 h-[min(70vh,40rem)] my-6 rounded-2xl shadow-lg  bg-gray-100 ${className}`}>
       <div className="overflow-hidden rounded-xl px-4 relative flex justify-center align-center w-full h-full">
         <AnimatePresence mode="wait" custom={direction}>
           <motion.img
