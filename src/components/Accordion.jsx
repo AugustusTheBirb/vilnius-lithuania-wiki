@@ -17,9 +17,11 @@ const AccordionItem = ({ title, content, isOpen, onToggle }) => {
           </svg>
         </span>
       </button>
-      <div className={`overflow-x-scroll lg:overflow-auto  ${isOpen ? "h-auto py-4" : "h-0 overflow-hidden"} px-6  rounded-xl bg-gray-50"`}>
-        {content}
-      </div>
+      {isOpen && (
+        <div className="overflow-x-scroll lg:overflow-auto h-auto py-4 px-6 rounded-xl bg-gray-50">
+          {content}
+        </div>
+      )}
     </div>
   );
 };

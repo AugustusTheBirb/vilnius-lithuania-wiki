@@ -321,7 +321,7 @@ function IhpTimeline({className, openModal}) {
       <stop offset="0" stop-color="#c02327"/>
       <stop offset="1" stop-color="#761214"/>
     </linearGradient>
-    <linearGradient id="linear-gradient-2" x1="359.03" y1="674.3" x2="581.73" y2="674.3" gradientUnits="userSpaceOnUse">
+    <linearGradient id="linear-gradient-2"  gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#6699ba"/>
       <stop offset="1" stop-color="#003049"/>
     </linearGradient>

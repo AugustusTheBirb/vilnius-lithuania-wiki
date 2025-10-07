@@ -3,7 +3,7 @@ import Sponsors from "./Sponsors.jsx"
 import Socials from "./Socials.jsx";
 import { header_1_wave_alt } from "../../static/images.js";
 
-function Footer() {
+const Footer = React.memo(function Footer() {
     return (
       <>
 
@@ -20,10 +20,12 @@ function Footer() {
               className="underline text-sm leading-4"
               id="license"
               href="https://gitlab.igem.org/2025/vilnius-lithuania"
+              rel="noopener noreferrer"
+              target="_blank"
             >
               gitlab.igem.org/2025/vilnius-lithuania
             </a>
-            . 
+            .
           </p>
           <p className="text-white text-center text-base">
           If you wish to contact us about making the website more accesible or provide feedback you can do so at <span className="underline">it.vu.igem@gmail.com</span>
@@ -31,6 +33,6 @@ function Footer() {
         </footer>
       </>
     );
-}
+});
 
 export default Footer
