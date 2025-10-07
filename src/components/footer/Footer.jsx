@@ -28,7 +28,7 @@ const Footer = React.memo(function Footer() {
             .
           </p>
           <p className="text-white text-center text-base">
-          If you wish to contact us about making the website more accesible or provide feedback you can do so at <span className="underline">it.vu.igem@gmail.com</span>
+          If you wish to contact us about making the website more accessible or provide feedback you can do so at <span className="underline">it.vu.igem@gmail.com</span>
           </p>
         </footer>
       </>

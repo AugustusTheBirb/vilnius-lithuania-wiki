@@ -74,7 +74,7 @@ function HexagonGrid({cols, data, gutterSize='1rem'}) {
                 onClick={() => toggleItem(index)}
                 >
                 <img
-                  className="w-full h-full"
+                  className="w-full "
                   src={item.image}
                   alt=""
                   loading="lazy"

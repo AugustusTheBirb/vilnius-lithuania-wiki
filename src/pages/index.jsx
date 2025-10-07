@@ -6,7 +6,7 @@ import Footer from "../components/footer/Footer"
 import Hero from "../components/Hero"
 import Paper from "../components/paper"
 import ScrollReveal from "../components/ScrollReveal"
-import { ixpose, landing_years,landing_lfa, landing_magnifying, landing_protein,landing_anim_7, landing_anim_1,landing_anim_2,landing_anim_3,landing_anim_4,landing_anim_5,landing_anim_6} from "../static/images"
+import { header_design,header_engineering, header_results, header_ihp, ixpose, landing_years,landing_lfa, landing_magnifying, landing_protein,landing_anim_7, landing_anim_1,landing_anim_2,landing_anim_3,landing_anim_4,landing_anim_5,landing_anim_6} from "../static/images"
 import AnimatedPath from "../components/AnimatedPath"
 import { navigate } from "gatsby"
 const IndexPage = () => {
@@ -48,7 +48,7 @@ const IndexPage = () => {
     onClick={() => navigate(to)}
     className="flex cursor-pointer justify-center font-bold hover:scale-105 
     transition-transform  items-center p-4 aspect-square rounded-full w-full">
-      <p className={`text-xl ${textCol}`}>{text}</p>
+      <p className={`text-md md:text-xl ${textCol}`}>{text}</p>
     </div>)
   }
 
@@ -158,10 +158,12 @@ const IndexPage = () => {
         </ScrollReveal>
       </div>
       <WaveDivider color="white"/>
-      <div className="w-full gap-2 px-2 md:gap-16 md:px-16 md:h-200 bg-igem-white flex flex-col md:flex-row text-center justify-center py-8 items-center text-base !text-igem-white">
-        <p className="!text-xl md:!text-2xl align-bottom flex-1 text-igem-black  ">The tick <span className="text-igem-dred italic">Ixodes ricinus</span>, once active only seasonally, has become a year-round threat in temperate regions as its range and activity expand due to climate change</p>
+      <div className="w-full gap-2 px-2 md:gap-16 md:px-16  bg-igem-white grid grid-cols1 md:grid-cols-2 text-center justify-center py-8 items-center text-base !text-igem-white">
+        <div className="max-w-140 ">
+          <p className="!text-xl mx-auto md:!text-2xl align-bottom flex-1 text-igem-black">The tick <span className="text-igem-dred italic">Ixodes ricinus</span>, once active only seasonally, has become a year-round threat in temperate regions as its range and activity expand due to climate change</p>
+        </div>
         <div className=" w-full md:w-[50vw] h-120">
-          <img className="w-full mx-auto my-auto translate-x-4" src={landing_years} alt="" />
+          <img className="max-h-100 mx-auto w-full object-contain translate-x-4" src={landing_years} alt="" />
         </div>
       </div>
       <WaveDivider color="black" />
@@ -226,9 +228,9 @@ const IndexPage = () => {
         </ScrollReveal>
       </div>
       <WaveDivider color="black" />
-      <div className=" leading-tight w-full gap-2 px-2 md:px-16 bg-igem-black grid text-center justify-center py-8 items-center text-igem-white">
-        <h1 className="font-bold p-4 text-[2.5rem] leading-tight text-center">Our Mission</h1>
-        <p className="max-w-200 mb-4 text-xl md:text-2xl text-center">Our mission is to create a tool that would <strong>facilitate scientists' collection of statistics on tick-borne diseases</strong>, which would enable the <strong>planning of national public health strategies</strong> and <strong>better inform investment in diagnostics and treatment</strong></p>  
+      <div className=" leading-tight flex flex-col w-full gap-2 px-2 md:px-16 bg-igem-black text-center justify-center py-8 items-center text-igem-white">
+        <h1 className="font-bold p-4  text-[2.5rem] leading-tight text-center">Our Mission</h1>
+        <p className="max-w-200 mb-16 text-xl md:text-2xl text-center">Our mission is to create a tool that would <strong>facilitate scientists' collection of statistics on tick-borne diseases</strong>, which would enable the <strong>planning of national public health strategies</strong> and <strong>better inform investment in diagnostics and treatment</strong></p>  
         <div className="grid-rows-2 md:grid-rows-1 grid grid-cols-3 md:grid-cols-5 gap-4 ">
           <Card color="var(--color-igem-dblue)" to="design" text="Design"></Card>
           <Card color="var(--color-igem-blue)" to="engineering" text="Engineering"></Card>

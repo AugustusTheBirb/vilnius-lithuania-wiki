@@ -6,7 +6,7 @@ import Hero from "../components/Hero"
 import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
-import { gd_1,gd_2,gd_3,gd_4,gd_5,gd_6 } from "../static/images";
+import { header_graphic, gd_1,gd_2,gd_3,gd_4,gd_5,gd_6 } from "../static/images";
 
 function GraphicDesign() {
   return(
@@ -14,7 +14,7 @@ function GraphicDesign() {
   <Navigation />
   <AccessibilityWidget />
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
-  <Hero title="Graphic Design"/>
+  <Hero title="Graphic Design" bg_img={header_graphic}/>
   <Paper showSideNav={true}>
     <H2 id="heading 0">Introduction</H2>
 <P><Strong>Graphic design</Strong> plays a crucial role in effectively communicating our project. It bridges complex <Strong>scientific concepts to diverse audiences</Strong>, including both scientific and general ones. We created a cohesive <Strong>visual identity</Strong> featuring a defined <Strong>color palette</Strong>, custom <Strong>graphic elements</Strong>, and a distinctive <Strong>logo</Strong> to ensure our project is easily recognizable. With this design approach, we can transform complex data into explicit, visually engaging materials, <Strong>making our research more understandable and accessible to all</Strong>.</P>
