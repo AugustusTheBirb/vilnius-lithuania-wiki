@@ -208,27 +208,27 @@ const IndexPage = () => {
       <div className="leading-tight w-full gap-2 px-2 md:px-16 bg-igem-white grid grid-cols-1 md:grid-cols-2 text-center justify-center py-8 items-center text-base text-igem-black">
         <div className="w-full mb-4 col-span-full">
           <h1 className="font-bold p-4 text-[2.5rem] leading-tight text-center">Enabling Field-Ready Diagnostics</h1>
-          <p className="text-2xl text-center">We integrate these foundational technologies to create a rapid, precise, and field-deployable detection tool</p>
+          <p className="text-2xl text-center">We integrated these foundational technologies to develop a rapid, precise, and field-deployable detection tool using</p>
         </div>
         <div className="mb-10 w-full leading-tight grid gap-4 grid-cols-1 md:grid-cols-2 text-2xl col-span-full">
           <ScrollReveal className="flex flex-col justify-center" direction="up" distance={50} duration={800}>
               <img src={landing_magnifying} className=" mx-auto mb-4 w-50 " alt="" />
-              <p className="w-80 text-center mx-auto ">Novel RNA-guided DNA-targeting TIGR-Tas system which is <strong>PAM independent</strong></p>
+              <p className="w-80 text-center mx-auto ">Novel RNA-guided DNA-targeting TIGR-Tas system, which is <strong>PAM independent</strong></p>
           </ScrollReveal>
           <ScrollReveal className="flex flex-col justify-center" waitFor={800} direction="up" distance={50} duration={800}>
               <img src={landing_protein} className=" mx-auto mb-4 w-50 " alt="" />
-              <p className="w-80 text-center mx-auto ">Specific protein labeling using <strong>connectase enzyme</strong></p>
+              <p className="w-80 text-center mx-auto ">Specific protein labeling using <strong>the connectase enzyme</strong></p>
           </ScrollReveal>
         </div>
         <ScrollReveal className="w-full leading-tight col-span-full text-2xl" waitFor={1000} direction="up" distance={50} duration={800}>
           <img src={landing_lfa} className=" mx-auto mb-4 w-100 " alt="" />
-          <p>Using <strong>Lateral flow assays</strong> and <strong>Isothermal DNA amplification</strong> field conditions</p>
+          <p> <strong>Lateral flow assay</strong> and <strong>Isothermal DNA amplification</strong> </p>
         </ScrollReveal>
       </div>
       <WaveDivider color="black" />
       <div className=" leading-tight w-full gap-2 px-2 md:px-16 bg-igem-black grid text-center justify-center py-8 items-center text-igem-white">
         <h1 className="font-bold p-4 text-[2.5rem] leading-tight text-center">Our Mission</h1>
-        <p className="max-w-200 mb-4 text-xl md:text-2xl text-center">Our mission is to create a tool that would <strong>facilitate scientists' collection of statistics on tick-borne diseases</strong>, which would enable the <strong>planning of national public health strategies</strong> and <strong>better inform investment in diagnostics and treatment</strong></p>  
+        <p className="max-w-200 mb-4 text-xl md:text-2xl text-center">Our mission is to create a tool that <strong>facilitate scientists' collection of statistics on tick-borne diseases</strong>, enabling the <strong>planning of national public health strategies</strong> and <strong>better inform investment in diagnostics and treatment</strong></p>  
         <div className="grid-rows-2 md:grid-rows-1 grid grid-cols-3 md:grid-cols-5 gap-4 ">
           <Card color="var(--color-igem-dblue)" to="design" text="Design"></Card>
           <Card color="var(--color-igem-blue)" to="engineering" text="Engineering"></Card>

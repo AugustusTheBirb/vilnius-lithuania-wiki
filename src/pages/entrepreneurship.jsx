@@ -105,7 +105,7 @@ function Entrepreneurship() {
 </TBody>
 </Table>
 </TableWrapper>
-<H2 id="heading 4">Competitive analysis</H2>
+<H2 id="heading 4">Competitive Analysis</H2>
 <H3>Our Advantages</H3>
 <P>Our most significant advantage is that our tests do not require sample transportation to laboratories. Since our tool is RPA-based, we are not dependent on thermocyclers or high-end equipment <ScrollLink to={"reference-6"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[6]</ScrollLink>. In contrast, our competitors’ products rely on PCR. Additionally, RPA-based tests do not require specialized equipment, making them more <Strong>cost-effective</Strong> <ScrollLink to={"reference-6"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[6]</ScrollLink>. Another important point is our use of bead-based DNA extraction, which yields cleaner and more efficient nucleic acid extraction, resulting in <Strong>greater detection accuracy</Strong> <ScrollLink to={"reference-7"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[7]</ScrollLink>. Many competitors cannot extract DNA as effectively, resulting in less reliable results. Moreover, our assay is <Strong>time-efficient</Strong>, with the entire process can be completed in under 60 minutes. Finally, a PAM-independent system allows targeting a <Strong>broader range of sequences</Strong> <ScrollLink to={"reference-8"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[8]</ScrollLink>, whereas other tests focus on a limited number of predetermined targets.</P>
 <H3>Current Competition</H3>
