@@ -36,9 +36,9 @@ function Results() {
 <H2 id="heading 2">Recombinase Polymerase Amplification</H2>
 <H3 id="subheading 0">Borrelia Detection</H3>
 <P>According to the first primer design strategy, 27 primer pairs targeting either <Em><Strong>tuf,</Strong> <Strong>flgG</Strong>,</Em> and <Em><Strong>rpsM</Strong></Em> genes were tested under a range of reaction conditions, including different template/polymerase concentrations, temperatures, and pAll_Targets template forms (circular or linearized plasmid). Despite this systematic optimization effort, <Strong>no detectable amplification</Strong> was obtained for any primer pair tested.</P>
-<P>All primer pair variants used in these RPA reactions are shown in the table below</P> 
+<P>All primer pair variants used in these RPA reactions are shown in the table below.</P> 
 <Accordion>
-  <TableWrapper title="Table 1. Primer pairs targeting tuf, flgG, and rpsM genes of Borrelia spp.">
+  <TableWrapper title="Primer pairs targeting <em>tuf, flgG,</em> and <em>rpsM</em> genes of <em>Borrelia</em> spp.">
 <Table>
 <THead>
 <TR><TH>Primer name</TH><TH>EfTuTarget1REV</TH><TH>FlgGTarget1-1REV</TH><TH>FlgGTarget1-2REV</TH><TH>FlgGTarget2-1REV</TH><TH>FlgGTarget2-2REV</TH><TH>FlgGTarget2-3REV</TH><TH>FlgGTarget2-4REV</TH><TH>FlgGTarget2-5REV</TH><TH>FlgGTarget3-1REV</TH><TH>FlgGTarget3-2REV</TH><TH>FlgGTarget4-1REV</TH><TH>FlgGTarget4-2REV</TH><TH>FlgGTarget4-3REV</TH><TH>FlgGTarget4-4REV</TH><TH>30S-S13Target1REV</TH><TH>30S-S13Target2REV</TH><TH>30S-S13Target3REV</TH></TR>
@@ -72,6 +72,23 @@ function Results() {
 <Figure src={results_5} alt="Agarose gel analysis of PCR amplification results with all nine primer pairs used to amplify <Em>flaB</Em> gene fragments from <Em>B. bavariensis</Em>. The presence (+) or absence (–) of template DNA is indicated above each lane. GeneRuler 50 bp DNA Ladder was used." caption="Agarose gel analysis of PCR amplification results with all nine primer pairs used to amplify <Em>flaB</Em> gene fragments from <Em>B. bavariensis</Em>. The presence (+) or absence (–) of template DNA is indicated above each lane. GeneRuler 50 bp DNA Ladder was used." figNumber={5} />
 <P>To address this, we modified the RPA protocol by <Strong>extending the reaction time</Strong> from 20 to 60 minutes. Under these adjusted conditions, amplification was successfully achieved. Products of approximately 125 bp were observed in the 1-1, 2-3, 3-1, 3-2 and 3-3 lanes (<Strong>Fig. 6</Strong>). This marked the first positive RPA result in our project and confirmed the <Em>flaB</Em> gene as a suitable target for <Em>Borrelia</Em> detection. </P>
 <Figure src={rpa_3} alt="Agarose gel analysis of RPA amplification of <Em>flaB</Em> gene fragment from <Em>B. bavariensis</Em>. <Strong>A</Strong> - RPA reactions performed with six different primer pairs (1-1 to 2-3). <Strong>B</Strong> - RPA reactions performed with the remaining three primer pairs (3–1 to 3–3). The presence (+) or absence (–) of template DNA is indicated above each lane. GeneRuler 50 bp DNA Ladder was used." caption="Agarose gel analysis of RPA amplification of <Em>flaB</Em> gene fragment from <Em>B. bavariensis</Em>. <Strong>A</Strong> - RPA reactions performed with six different primer pairs (1-1 to 2-3). <Strong>B</Strong> - RPA reactions performed with the remaining three primer pairs (3–1 to 3–3). The presence (+) or absence (–) of template DNA is indicated above each lane. GeneRuler 50 bp DNA Ladder was used." figNumber={6} />
+<P>All primer pair variants used in these RPA reactions are shown in the table below.</P> 
+
+<Accordion>
+  <TableWrapper title="Primer pairs targeting the <em>flaB</em> gene of <em>Borrelia</em> spp.">
+<Table>
+<THead>
+<TR><TH>Primer name</TH><TH>flaB REV 1</TH><TH>flaB REV 2</TH><TH>flaB REV 3</TH></TR>
+</THead>
+<TBody>
+<TR><TD>flaB FWD 1</TD><TD>1-1</TD><TD>1-2</TD><TD>1-3</TD></TR>
+<TR><TD>flaB FWD 2</TD><TD>2-1</TD><TD>2-2</TD><TD>2-3</TD></TR>
+<TR><TD>flaB FWD 3</TD><TD>3-1</TD><TD>3-2</TD><TD>3-3</TD></TR>
+</TBody>
+</Table>
+</TableWrapper>
+
+</Accordion>
 <H3 id="subheading 1">Rickettsia Differentiation</H3>
 <P>For <Em>Rickettsia</Em> spp., the goal was to design primers capable of amplifying conserved <Strong>species-specific target sequences</Strong> within each genome. To accomplish this, four <Em>Rickettsia</Em> species (<Em>R. slovaca, R. japonica, R. helvetica, R. monacensis</Em>) were selected for primer design targeting three loci (<Em><Strong>nuoG</Strong></Em>, <Em><Strong>virB6</Strong></Em>, <Em><Strong>ruvC</Strong></Em>).</P>
 <P>Since the previous 1-hour reactions with <Em>Borrelia</Em> template and primer pairs produced non-specific amplification products, a 40-minute reaction time was selected for subsequent experiments. Testing <Em>Rickettsia</Em> target sequences with representative primer pairs showed clear amplification differences between loci, but non-specific products were also observed (<Strong>Fig. 7</Strong>):</P>
@@ -106,6 +123,23 @@ function Results() {
 </OL>
 <Figure src={rpa_6} alt="Agarose gel analysis of RPA amplification of <Em>Rickettsia_slovaca</Em>_target_1 with primer pair 1-1 using a new RPA kit. <Strong>A</Strong> - RPA reactions performed with different betaine concentrations using only plasmid DNA as a template. <Strong>B</Strong> - RPA reactions performed with different betaine concentrations using plasmid + gDNA background as the template. The presence (+) or absence (–) of template DNA is indicated above each lane. GeneRuler 50 bp DNA Ladder was used." caption="Agarose gel analysis of RPA amplification of <Em>Rickettsia_slovaca</Em>_target_1 with primer pair 1-1 using a new RPA kit. <Strong>A</Strong> - RPA reactions performed with different betaine concentrations using only plasmid DNA as a template. <Strong>B</Strong> - RPA reactions performed with different betaine concentrations using plasmid + gDNA background as the template. The presence (+) or absence (–) of template DNA is indicated above each lane. GeneRuler 50 bp DNA Ladder was used." figNumber={9} />
 <P>According to Qubit fluorometer measurements, the amplified product concentrations varied across samples: <Strong>115.5 nM</Strong> for 0 M (+), <Strong>12.4 nM</Strong> for 0.5 M (+), <Strong>26 nM</Strong> for 0.75 M (+), and <Strong>13.2 nM</Strong> for 1 M (+), indicating differences in amplification efficiency depending on reaction conditions. Our future work will focus on optimizing RPA reactions with <Strong>more stable reagents</Strong> and improving amplification efficiency when using <Strong>tick genomic gDNA or homogenate samples</Strong>.</P>
+<P>All primer pair variants used in these RPA reactions are shown in the table below.</P> 
+<Accordion>
+  <TableWrapper title="Primer pairs targeting <em>nuoG, virB6,</em> and <em>ruvC</em> genes of <em>Rickettsia</em> spp.">
+    <Table>
+    <THead>
+    <TR><TH>Primer name</TH><TH>Ric Rv 1-1</TH><TH>Ric Rv 1-2</TH><TH>Ric Rv 2-1</TH><TH>Ric Rv 3-1</TH></TR>
+    </THead>
+    <TBody>
+    <TR><TD>Ric Fw 1-1</TD><TD>1-1</TD><TD>1-2</TD><TD></TD><TD></TD></TR>
+    <TR><TD>Ric Fw 2-1</TD><TD></TD><TD></TD><TD>2-2</TD><TD></TD></TR>
+    <TR><TD>Ric Fw 3-1</TD><TD></TD><TD></TD><TD></TD><TD>3-3</TD></TR>
+    </TBody>
+    </Table>
+  </TableWrapper>
+
+</Accordion>
+
 <H2 id="heading 3">Site-directed Mutagenesis</H2>
 <P>For our first attempt at RNP expression we intended to use plasmids <Strong>pMIIS793</Strong> and <Strong>pMIIS794,</Strong> which contain coding sequences for a <Strong>TaTasR</Strong> protein and <Strong>TIGRNA1x3</Strong> respectively. TIGRNA1x3 is comprised of three repeats of TIGRNA1 which targets TTGCCTTAGGGGCTTGCA sequence. After being transcribed, these TIGRNAs are processed into functional 36 nt species, referred to as TIGRNA1x1. The plasmids were kindly provided to us by Max Wilkinson from Zhang Lab, MIT (see <Link href="https://2025.igem.wiki/vilnius-lithuania/materials/">Materials</Link>).  </P>
 <P>Before we started expressing TaTasR RNPs, it was necessary to ensure that parts we were using adhered to <Strong>iGEM TIIS assembly standard</Strong>. Since <Strong>pMIIS793</Strong> contained an <Strong>illegal BsaI cut site in taTasR gene</Strong>, we decided to introduce a silent mutation by <Strong>site directed mutagenesis (SDM)</Strong>. Additionally, we saw this as an opportunity to simultaneously create <Strong>dTaTasR</Strong> <Strong>- a catalytically inactive TaTasR mutant</Strong> which was described <ScrollLink to={"reference-1"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[1]</ScrollLink>. Therefore pMIIS793 was amplified with two sets of primers:</P>

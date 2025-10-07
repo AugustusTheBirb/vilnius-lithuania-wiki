@@ -31,7 +31,7 @@ function Materials() {
 </TBody>
 </Table>
 </TableWrapper>
-<TableWrapper title="DNA fragments for Golden Gate Assembly">
+<TableWrapper title="DNA Fragments for Golden Gate Assembly">
 <Table>
 <THead>
 <TR><TH>Fragment name</TH><TH>Characteristics</TH><TH>Source</TH></TR>
@@ -49,7 +49,7 @@ function Materials() {
 </Table>
 </TableWrapper>
 
-<TableWrapper title="Site Directed Mutagenesis primers">
+<TableWrapper title="Site Directed Mutagenesis Primers">
 <Table>
 <THead>
 <TR><TH>Primer name</TH><TH>Sequence (5’ → 3’)</TH><TH>Purpose</TH></TR>
@@ -63,7 +63,7 @@ function Materials() {
 </Table>
 </TableWrapper>
 
-<TableWrapper title="Golden Gate Assembly primers">
+<TableWrapper title="Golden Gate Assembly Primers">
 <Table>
 <THead>
 <TR><TH>Primer name</TH><TH>Sequence (5’ → 3’)</TH><TH>Purpose</TH></TR>
@@ -92,7 +92,7 @@ function Materials() {
 </Table>
 </TableWrapper>
 
-<TableWrapper title="Tas target amplification primers">
+<TableWrapper title="Tas Target Amplification Primers">
 <Table>
 <THead>
 <TR><TH>Primer name</TH><TH>Sequence (5’ → 3’)</TH><TH>Purpose</TH></TR>
@@ -107,7 +107,7 @@ function Materials() {
 </Table>
 </TableWrapper>
 
-<TableWrapper title="RPA primers">
+<TableWrapper title="RPA Primers">
 <Table>
 <THead>
 <TR><TH>Primer name</TH><TH>Sequence (5’ → 3’)</TH><TH>Purpose</TH></TR>
@@ -165,7 +165,7 @@ function Materials() {
 </TBody>
 </Table>
 </TableWrapper>
-<TableWrapper title="qPCR primers">
+<TableWrapper title="qPCR Primers">
 <Table>
 <THead>
 <TR><TH>Primer name</TH><TH>Sequence (5’ → 3’)</TH><TH>Purpose</TH></TR>
