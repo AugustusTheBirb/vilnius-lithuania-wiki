@@ -8,14 +8,27 @@ import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
 import Accordion from "../components/Accordion";
 import { software_1, software_2, software_3 } from "../static/images";
-import SwaggerUI from "swagger-ui-react";
-import "swagger-ui-react/swagger-ui.css";
 
 function ApiDocumentation() {
+  const [SwaggerUI, setSwaggerUI] = React.useState(null);
+
+  React.useEffect(() => {
+    // Only load SwaggerUI in the browser
+    import("swagger-ui-react").then((module) => {
+      setSwaggerUI(() => module.default);
+    });
+    // Load the CSS
+    import("swagger-ui-react/swagger-ui.css");
+  }, []);
+
+  if (!SwaggerUI) {
+    return <div>Loading API documentation...</div>;
+  }
+
   return (
     <div className="swagger-custom">
-      <SwaggerUI 
-        url="/openapi.json" 
+      <SwaggerUI
+        url="/openapi.json"
         defaultModelsExpandDepth={0}
         docExpansion="none"
       />
