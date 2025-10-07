@@ -3,8 +3,6 @@ import '../styles/global.css'
 import Navigation from "../components/navigation/Navigation"
 import { AccessibilityWidget } from "../components/accesibillity/AccesibillityWidget"
 import Footer from "../components/footer/Footer"
-import Hero from "../components/Hero"
-import Paper from "../components/paper"
 import ScrollReveal from "../components/ScrollReveal"
 import { ixpose, landing_years,landing_lfa, landing_magnifying, landing_protein,landing_anim_7, landing_anim_1,landing_anim_2,landing_anim_3,landing_anim_4,landing_anim_5,landing_anim_6} from "../static/images"
 import AnimatedPath from "../components/AnimatedPath"

@@ -5,8 +5,8 @@ import Footer from "../components/footer/Footer"
 import Hero from "../components/Hero"
 import Paper from "../components/paper"
 import { Link as ScrollLink } from "react-scroll";
-import Accordion from "../components/Accordion";
-import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
+import { H2, P, Strong, Em, Link, UL, OL, LI } from "../components/restyledHTML";
+import Carousel from "../components/Carousel"
 import { inclusivity_1, inclusivity_2, inclusivity_3, inclusivity_4, inclusivity_5, inclusivity_6 } from "../static/images";
 
 function Inclusivity() {

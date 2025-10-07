@@ -7,7 +7,7 @@ import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
 import Carousel from "../components/Carousel"
-import { ship_fig_1, ship_survey_1, ship_survey_2, ship_survey_3, ship_survey_4, } from "../static/images"
+import { ship_fig_1, ship_survey_1, ship_survey_2, ship_survey_3, ship_survey_4 } from "../static/images"
 function Entrepreneurship() {
   return(
   <>

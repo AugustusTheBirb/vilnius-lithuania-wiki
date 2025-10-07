@@ -5,7 +5,7 @@ import Footer from "../components/footer/Footer"
 import Hero from "../components/Hero"
 import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
-import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
+import { H2, H3, P, Strong, Em, Link, OL, LI } from "../components/restyledHTML";
 import IhpTimeline from "../components/ihpTimeline";
 import { ihp_timeline_howto, ihp_impact, ihp_timeline_groups, header_ihp, ihp_stakeholders } from "../static/images";
 import { navigate } from "gatsby";
