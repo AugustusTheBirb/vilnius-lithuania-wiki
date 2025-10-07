@@ -547,7 +547,7 @@ Requirements specification serves as the foundation for successful project execu
 
     <H3 id="subheading 4">Early Testing Stage</H3>
 
-    <P>During initial validation experiments, we observed discrepancies between RGBradford and plate reader measurements, particularly for wells located at the plate’s periphery. </P>
+    <P>During initial validation experiments, we observed discrepancies between RGBradford and plate reader measurements, particularly for wells located at the plate's periphery. </P>
     <P>Upon troubleshooting, we identified <Strong>optical distortion</Strong> as the primary source of measurement error, as can be seen in <Strong>Fig. 3.</Strong> Perspective distortion, which is caused by the camera’s the angle and distance of the camera relative to the plate, was the main culprit in introducing these problems:</P>
     <OL>
     <LI><Strong>Edge Effects</Strong>: Wells at the plate edges experienced more severe distortion than central wells due to being further away from the camera.  </LI>
@@ -559,15 +559,15 @@ Requirements specification serves as the foundation for successful project execu
 
     <H3 id="subheading 5">Algorithm Optimisation and Takeaways</H3>
 
-    <P>​​Based on our findings, a critical modification was added to the image analysis algorithm to exclude edge defects from selection by reducing <Strong>ROI (Region of Interest) diameter</Strong>. Early testing also helped to identify the best practices for taking photos of the Bradford assays, which we outlined in our project’s GitLab repository’s README.md file <ScrollLink to={"reference-4"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[4]</ScrollLink>￼￼. </P>
-    <P>Additionally, experimental validation helped to understand the software’s limitations and outline improvements, which could be implemented in future versions of the project. </P>
+    <P>Based on our findings, a critical modification was added to the image analysis algorithm to exclude edge defects from selection by reducing <Strong>ROI (Region of Interest) diameter</Strong>. Early testing also helped to identify the best practices for taking photos of the Bradford assays, which we outlined in our project’s GitLab repository’s README.md file <ScrollLink to={"reference-4"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[4]</ScrollLink>. </P>
+    <P>Additionally, experimental validation helped to understand the software's limitations and outline improvements, which could be implemented in future versions of the project. </P>
 
     <H3 id="subheading 6">Final Testing Stage</H3>
 
     <P>After optimizing the software tool to <b>version 1.0.0</b>, it was once again compared to the results of a spectrophotometer.</P>
     <P>This time, the results were significantly better. The assay was conducted on three different samples, which can be seen in the table below. We identified these <b>key improvements</b>:</P>
     <UL>
-    <LI><b>Strong correlation between RGBradford and plate reader measurements</b>, a notable improvement over the previous version’s limited results.  </LI>
+    <LI><b>Strong correlation between RGBradford and plate reader measurements</b>, a notable improvement over the previous version's limited results.  </LI>
     <LI><b>Significantly improved accuracy</b>, with edge discrepancies reduced to acceptable ranges for most wells.  </LI>
     <LI><b>Comparable standard curve R<sup>2</sup> values</b> between both methods.</LI>
     </UL>
@@ -575,12 +575,12 @@ Requirements specification serves as the foundation for successful project execu
     <TableWrapper title="Results of the comparison between spectrophotometer and the RGBradford generated values">
     <Table>
     <THead>
-    <TR><TH></TH><TH>Plate reader results (mg/mL)</TH><TH>RGBradford application results (mg/mL)</TH><TH>Difference (mg/mL)</TH></TR>
+    <TR><TH>Sample</TH><TH>Plate reader results (mg/mL)</TH><TH>RGBradford application results (mg/mL)</TH><TH>Difference (mg/mL)</TH></TR>
     </THead>
     <TBody>
     <TR><TD><Strong>Sample 1</Strong></TD><TD>0.70850</TD><TD>0.65599</TD><TD>0.05251</TD></TR>
     <TR><TD><Strong>Sample 2</Strong></TD><TD>0.25971</TD><TD>0.25404</TD><TD>0.00567</TD></TR>
-    <TR><TD><Strong>Sample 3</Strong></TD><TD>−0.01042</TD><TD>0.02152</TD><TD>0.03195</TD></TR>
+    <TR><TD><Strong>Sample 3</Strong></TD><TD>0.01042</TD><TD>0.02152</TD><TD>0.03195</TD></TR>
     </TBody>
     </Table>
     </TableWrapper>
@@ -602,7 +602,7 @@ Requirements specification serves as the foundation for successful project execu
 
     <H2 id="heading 6">Limitations and Suggested Future Improvements</H2>
     <Accordion>
-      <TableWrapper title="Image pre-processing">
+      <TableWrapper title="Image Pre-processing">
         <P>Although the ROI modification substantially improved accuracy, <Strong>optical distortion remains a fundamental challenge</Strong> <Strong>for image-based analysis</Strong>:</P>
         <UL>
         <LI>Edge wells still show slightly higher variability than central wells.  </LI>
@@ -685,6 +685,15 @@ Requirements specification serves as the foundation for successful project execu
       </TableWrapper>
 
     </Accordion>
+
+    <H2 id="heading 7">References</H2>
+    <OL>
+    <LI id="reference-1">W. B. I. L. U. Clara L Kielkopf, "Bradford Assay for Determining Protein Concentration," <Em>Cold Spring Harb Protocols,</Em> vol. 2020, no. 4, 2020.  </LI>
+    <LI id="reference-2">D. C. Moreira, "RGBradford: Protein Quantitation with a Smartphone Camera," <Em>Journal of Visualized Experiments,</Em> vol. 199, 2023.  </LI>
+    <LI id="reference-3">J. M. Delfino, "ImageJ ReadPlate 3.0," 2020. <Link href=". Available: https://imagej.net/ij/plugins/readplate/index.htmlhttps://imagej.net/ij/plugins/readplate/index.html"> https://imagej.net/ij/plugins/readplate/index.html</Link>. </LI>
+    <LI id="reference-4">A. R. Augustė Tumaitė, "RGBraford - application for protein quanititation," 2025. <Link href=". Available: https://gitlab.igem.org/2025/software-tools/vilnius-lithuaniahttps://gitlab.igem.org/2025/software-tools/vilnius-lithuania">https://gitlab.igem.org/2025/software-tools/vilnius-lithuania</Link>. </LI>
+    </OL>
+
 
     
   </Paper>

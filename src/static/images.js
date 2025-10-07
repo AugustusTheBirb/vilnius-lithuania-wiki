@@ -170,7 +170,7 @@ export const
     landing_anim_6 = `https://static.igem.wiki/teams/5780/landing/6.webp`,
     landing_anim_7 = `https://static.igem.wiki/teams/5780/landing/7.svg`,
     landing_years = `https://static.igem.wiki/teams/5780/landing/years.webp`,
-    software_1=`https://static.igem.wiki/teams/5780/software/software-architecture-1.svg`,
+    software_1=`https://static.igem.wiki/teams/5780/software/rgbradford-arch-diagram.svg`,
     software_2=`https://static.igem.wiki/teams/5780/software/software-uml-2.svg`,
     software_3=`https://static.igem.wiki/teams/5780/software/software-3.webp`,
     software_car_1=`https://static.igem.wiki/teams/5780/software/software-car-1.webp`,
