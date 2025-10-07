@@ -8,7 +8,7 @@ import Carousel from "../components/Carousel";
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
 import Accordion from "../components/Accordion";
-import { software_1, software_2, software_3, software_car_1, software_car_2, software_car_3, software_car_4, software_car_5, software_car_6, software_car_7, software_car_8, software_car_9, software_car_10, software_car_11, software_car_12, software_car_13, software_car_14, software_car_15} from "../static/images";
+import {header_software, software_1, software_2, software_3, software_car_1, software_car_2, software_car_3, software_car_4, software_car_5, software_car_6, software_car_7, software_car_8, software_car_9, software_car_10, software_car_11, software_car_12, software_car_13, software_car_14, software_car_15} from "../static/images";
 import openapiSpec from "../static/openapi.json";
 
 function ApiDocumentation() {
@@ -42,7 +42,7 @@ function Software() {
   <Navigation />
   <AccessibilityWidget />
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
-  <Hero title="Software"/>
+  <Hero title="Software" bg_img={header_software}/>
   <Paper showSideNav={true}>
 
     <H2 id="heading 0">Introduction</H2>

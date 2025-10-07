@@ -19,8 +19,8 @@ const AccordionItem = React.memo(({ title, content, isOpen, onToggle }) => {
       </button>
       {isOpen && (
         <div
-          className="overflow-x-scroll lg:overflow-auto h-auto py-4 px-6 rounded-xl bg-gray-50"
-          style={{ contentVisibility: 'auto' }}
+          className="overflow-x-auto h-auto py-4 px-6 rounded-xl bg-gray-50"
+          style={{ contentVisibility: 'auto', transform: 'translateZ(0)' }}
         >
           {content}
         </div>

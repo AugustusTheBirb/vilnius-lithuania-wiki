@@ -56,7 +56,7 @@ export const LI = ({ children, id }) => (
 
 // Table Components
 export const TableWrapper = ({ children, title }) => (
-  <div className="overflow-x-auto my-6 rounded-2xl shadow-lg block w-full" style={{ webkitOverflowScrolling: "touch", contentVisibility: "auto" }}>
+  <div className="overflow-x-auto my-6 rounded-2xl shadow-lg block w-full" style={{ contentVisibility: "auto", transform: "translateZ(0)", willChange: "scroll-position" }}>
     {children}
   </div>
 );
@@ -76,7 +76,7 @@ export const TBody = ({ children }) => (
 );
 
 export const TR = ({ children }) => (
-  <tr className="border-b border-gray-200 even:bg-gray-100">
+  <tr className="border-b border-gray-200 even:bg-gray-100" style={{ contain: "layout style paint", willChange: "transform" }}>
     {children}
   </tr>
 );

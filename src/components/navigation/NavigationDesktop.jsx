@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { navigationData } from "./navigationData.js";
 import {header_1_wave_alt, header_waves_alt, ixpose } from "../../static/images.js";
 import { navigate } from "gatsby";
+import { Link as ScrollLink } from "react-scroll";
 
 function NavigationDesktop() {
   const [activeDropdown, setActiveDropdown] = useState(null);
@@ -15,7 +16,6 @@ function NavigationDesktop() {
       setActiveDropdown(index);
     }
   };
-
 
   function useWindowWidth() {
   const [width, setWidth] = useState(typeof window !== 'undefined' ? window.innerWidth : 0);
@@ -167,6 +167,33 @@ function NavigationDesktop() {
         alt="wave1"
         className={` ${width < 1700 ? width < 1300 ? "h-140" : "h-155" : "h-170"} absolute top-0 left-0  w-full object-cover z-20`}
       />
+
+      <ScrollLink
+          to="top"
+          smooth={true}
+          duration={500}
+          offset={-100}
+      >
+          <motion.button
+              className="fixed border-2 border-white bottom-6 right-6 z-50 bg-igem-dblue text-white p-4 rounded-full shadow-lg hover:bg-igem-dblue-highlight transition-colors"
+              initial={{ opacity: 0, scale: 0 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0, scale: 0 }}
+              transition={{ duration: 0.3 }}
+              aria-label="Back to top"
+          >
+              <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  className="h-6 w-6"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+              >
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 10l7-7m0 0l7 7m-7-7v18" />
+              </svg>
+          </motion.button>
+      </ScrollLink>
+
     </nav>
   );
 }
