@@ -1,13 +1,13 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useCallback, useMemo } from 'react';
 
-const AccordionItem = ({ title, content, isOpen, onToggle }) => {
-
+const AccordionItem = React.memo(({ title, content, isOpen, onToggle }) => {
   return (
     <div
-      className="overflow-hidden  rounded-xl border-2 border-black my-2"
+      className="overflow-hidden rounded-xl border-2 border-black my-2"
+      style={{ contain: 'layout style' }}
     >
       <button
-        className="w-full flex rounded-xl items-center justify-between px-6 py-4 text-left hover:bg-gray-100 transition-colors"
+        className="w-full flex rounded-xl items-center justify-between px-6 py-4 text-left hover:bg-gray-100"
         onClick={onToggle}
       >
         <span className="font-bold text-2xl text-igem-black" dangerouslySetInnerHTML={{__html: title}}></span>
@@ -18,18 +18,23 @@ const AccordionItem = ({ title, content, isOpen, onToggle }) => {
         </span>
       </button>
       {isOpen && (
-        <div className="overflow-x-scroll lg:overflow-auto h-auto py-4 px-6 rounded-xl bg-gray-50">
+        <div
+          className="overflow-x-scroll lg:overflow-auto h-auto py-4 px-6 rounded-xl bg-gray-50"
+          style={{ contentVisibility: 'auto' }}
+        >
           {content}
         </div>
       )}
     </div>
   );
-};
+});
+
+AccordionItem.displayName = 'AccordionItem';
 
 const Accordion = ({ children, allowMultiple = true }) => {
   const [openIndexes, setOpenIndexes] = useState([]);
 
-  const handleToggle = (index) => {
+  const handleToggle = useCallback((index) => {
     if (allowMultiple) {
       setOpenIndexes(prev =>
         prev.includes(index)
@@ -41,21 +46,26 @@ const Accordion = ({ children, allowMultiple = true }) => {
         prev.includes(index) ? [] : [index]
       );
     }
-  };
+  }, [allowMultiple]);
 
-  const childrenArray = React.Children.toArray(children);
+  const childrenArray = useMemo(() => React.Children.toArray(children), [children]);
+
+  const accordionItems = useMemo(() =>
+    childrenArray.map((child, index) => (
+      <AccordionItem
+        key={index}
+        title={child.props.title}
+        content={child.props.children}
+        isOpen={openIndexes.includes(index)}
+        onToggle={() => handleToggle(index)}
+      />
+    )),
+    [childrenArray, openIndexes, handleToggle]
+  );
 
   return (
     <div className="rounded-lg overflow-hidden">
-      {childrenArray.map((child, index) => (
-        <AccordionItem
-          key={index}
-          title={child.props.title}
-          content={child.props.children}
-          isOpen={openIndexes.includes(index)}
-          onToggle={() => handleToggle(index)}
-        />
-      ))}
+      {accordionItems}
     </div>
   );
 };

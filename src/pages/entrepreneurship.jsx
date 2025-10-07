@@ -7,7 +7,7 @@ import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
 import Carousel from "../components/Carousel"
-import { ship_fig_1, ship_survey_1, ship_survey_2, ship_survey_3, ship_survey_4 } from "../static/images"
+import { ship_fig_1, ship_survey_1, ship_survey_2, ship_survey_3, ship_survey_4, ship_map_1, ship_map_2, ship_map_3 } from "../static/images"
 function Entrepreneurship() {
   return(
   <>
@@ -126,6 +126,7 @@ function Entrepreneurship() {
 <P><Strong>IXPOSE has the potential to become a comprehensive monitoring system</Strong>. In the future, it could serve as a <Strong>clinical tool</Strong>, enabling a person to determine if they are infected with a pathogen based on their blood sample. Data collected using this system across Europe or elsewhere could be used to generate maps of pathogen distribution. The data presented in this manner could be used to develop models for preventing tick-borne diseases. The information obtained could also be used to plan the distribution of vaccinations across regions within a country.</P>
 <P><Strong>IXPOSE is a portable device designed for outdoor use</Strong>, reducing the need for sample transportation to specialized laboratories. In the long term, the test system itself could become a universal detection method suitable for other infectious diseases, not just pathogens spread by ticks. By analyzing the results in conjunction with artificial intelligence, this platform can enable the prediction of disease outbreaks.</P>
 <P>In this vision, <Strong>IXPOSE becomes more than just a simple test</Strong>. It is a monitoring system whose operating principles can be applied not only to pathogens spread by ticks, but also to other infectious diseases that pose a threat to our health. The data from this system can also play an essential role in disease prevention, statistics, and data collection.</P>
+<Carousel images={[ship_map_1,ship_map_2,ship_map_3]}/>
 <H2 id="heading 7">One Health Impact</H2>
 <P>The One Health framework acknowledges the interconnection of human, animal, and environmental health (Fig. 1), emphasizing the importance of multi-sectoral collaboration in preventing, detecting, and responding to health threats, such as tick-borne diseases <ScrollLink to={"reference-10"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[10]</ScrollLink>. </P>
 <P><Strong>Tick-borne diseases (TBDs) are an increasing risk in Europe,</Strong> where shifting climates and changes in land use are expanding tick habitats and increasing human exposure to ticks. Traditional surveillance systems often focus mainly on clinical cases, overlooking the ecological and animal reservoir aspects of disease transmission. These gaps can limit the effectiveness of prevention efforts <ScrollLink to={"reference-11"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[11]</ScrollLink>.</P>
