@@ -51,23 +51,23 @@ function Software() {
     <P>The Bradford protein assay is a widely used biochemical technique for measuring protein concentration in biological samples. This method is based on the binding of Coomassie Brilliant Blue dye to proteins, resulting in a color change from brown to blue that is proportional to the protein concentration <ScrollLink to={"reference-1"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[1]</ScrollLink>. The lab team frequently utilized the Bradford assay during the development of the <b>"IXPOSE"</b> project.</P>
     <H3>Motivation</H3>
     <P>This project was inspired by a practical challenge our team faced when the laboratory's spectrophotometer malfunctioned, leaving us unable to use it during a critical week of experiments The software is primarily based on a JoVE (Journal of Visualized Experiments) paper by D. C. Moreira <ScrollLink to={"reference-2"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[2]</ScrollLink>, discovered while searching for a workaround for the aforementioned issue. The paper introduces the <Strong>RGBradford method</Strong> – a technique that uses a smartphone camera to quantify protein concentration through RGB image analysis. It demonstrates that standard Bradford assays can be performed without a spectrophotometer by analyzing the color intensity of wells using commonly available camera technology.</P>
-    <P>Existing solutions (such as the “ReadPlate 3.0” macro for “ImageJ” <ScrollLink to={"reference-3"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[3]</ScrollLink>) posed considerable <Strong>usability and accessibility challenges</Strong>, prompting us to develop a more accessible solution. Researchers and students, especially those in resource-limited settings, educational institutions, and small laboratories, require an affordable and accessible method to perform Bradford protein assays without investing in expensive spectrophotometric equipment, ideally using an everyday device. </P>
+    <P>Existing solutions (such as the “ReadPlate 3.0” macro for “ImageJ” <ScrollLink to={"reference-3"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[3]</ScrollLink>) posed considerable <Strong>usability and accessibility challenges</Strong>, prompting us to develop a more user-friendly solution. Researchers and students, especially those in resource-limited settings, educational institutions, and small laboratories, require an affordable method to perform Bradford protein assays without investing in expensive spectrophotometric equipment, ideally using an everyday device. </P>
     <H3>Purpose</H3>
     <P>The purpose of this project is to <b>create a user-friendly, easily accessible tool for conducting the Bradford assay experiment, eliminating the need for expensive lab equipment in areas where it may not be affordable.</b> </P>
     <br/>
 
     <H2 id="heading 1">Usage</H2>
-      <H3 id="subheading 0">Web client</H3>
+      <H3 id="subheading 0">Web Client</H3>
       <P>Having user-friendliness and accessibility as our main goals, the team’s software tool has been made easily available via a web client at <Link href="https://rgbradford-frontend.onrender.com/">https://rgbradford-frontend.onrender.com/</Link>. </P>
-      <P>A demonstration of the web client can be seen below. A video tutorial can be found in the application itself. </P>
+      <P>A demonstration of the web client is available below. A video tutorial can be found in the application itself. </P>
       <Carousel images={[software_car_1, software_car_2,  software_car_3, software_car_4, software_car_5, software_car_6, software_car_7, software_car_8, software_car_9, software_car_10, software_car_11, software_car_12, software_car_13, software_car_14, software_car_15]}></Carousel>
       <br/>
-      <H3 id="subheading 1">Local hosting</H3>
-      <P>The application is also available for download and easy local hosting in our project’s <Link href="https://gitlab.igem.org/2025/software-tools/vilnius-lithuania">Gitlab repository</Link>.</P>
-      <P>No additional software is needed, as the application was containerized with Docker for quick deployment, which automatically installs the database and needed dependencies. The only prerequisites are:</P>
+      <H3 id="subheading 1">Local Hosting</H3>
+      <P>The application is also available for download and easy local hosting in our project’s <Link href="https://gitlab.igem.org/2025/software-tools/vilnius-lithuania">GitLab repository</Link>.</P>
+      <P>No additional software is needed, as the application was containerized with Docker for quick deployment, which automatically installs the database and needed dependencies. The only prerequisites needed:</P>
       <UL>
-      <LI>Docker downloaded and running  </LI>
-      <LI>Git (to clone the repository)</LI>
+      <LI>Docker downloaded and running. </LI>
+      <LI>Git (to clone the repository).</LI>
       <br/>
       </UL>
 
@@ -82,7 +82,7 @@ function Software() {
     </pre>
     <br/>
 
-      <P><Strong>2. Build and run the entire application (frontend, backend, and database)with a single command:</Strong></P>
+      <P><Strong>2. Build and run the entire application (frontend, backend, and database) with a single command:</Strong></P>
      <pre className="bg-[#0d1117] text-[#e6edf3] p-4 rounded-md my-2">
       <code>
                   docker-compose up --build
@@ -106,10 +106,10 @@ function Software() {
        <br/>
       <H2 id="heading 2">Planning</H2>
       <P>For the RGBradford project, we established both <b>functional requirements</b> (<em>what the system does</em>) and <b>non-functional requirements</b> (<em>how the system performs</em>) to guide development and ensure the final product meets scientific and usability standards.
-Requirements specification serves as the foundation for successful project execution. Defining a clear scope prevents feature creep and keeps development focused on delivering core functionality rather than attempting to build an overly complex system. Additionally, comprehensive requirements documentation <b>enables future iGEM teams to extend functionality</b> systematically while maintaining consistency with the original design vision.
+The requirements specification serves as the foundation for successful project execution. Defining a clear scope prevents feature creep and keeps development focused on delivering core functionality rather than attempting to build an overly complex system. Additionally, comprehensive requirements documentation <b>enables future iGEM teams to extend functionality</b> systematically while maintaining consistency with the original design vision.
 </P>
 
-      <H3 id="subheading 2">Functional requirements</H3>
+      <H3 id="subheading 2">Functional Requirements</H3>
       <Accordion>
        <TableWrapper title="User Authentication">
           <Table>
@@ -426,7 +426,7 @@ Requirements specification serves as the foundation for successful project execu
       </Accordion>
       
             <br />
-      <H3 id="subheading 3">Non-functional requirements</H3>
+      <H3 id="subheading 3">Non-functional Requirements</H3>
 
       <Accordion>
         <TableWrapper title="Performance Requirements">
@@ -532,8 +532,8 @@ Requirements specification serves as the foundation for successful project execu
       <H2 id="heading 3">Modeling</H2>
       <P>The RGBradford system implements a relational database model with a hierarchical structure mirroring the natural organization and workflow of Bradford assay experiments. The physical data model (see <b>Fig. 2</b>) was designed with a focus on <Strong>data integrity, performance, and scientific workflow alignment</Strong>.</P>
       <UL>
-      <LI><Strong>Lab workflow:</Strong> After consulting with the wet lab team, we broke down the Bradford assay workflow into key elements: organizing work by projects, where each project consists of a single experimental plate, and each plate contains multiple wells. The information stored in the wells’ table can be used for further analysis and calculations.  </LI>
-      <LI><Strong>Data isolation:</Strong> Each user's data is completely isolated, preventing unauthorized access to other researchers' experiments.  </LI>
+      <LI><Strong>Lab Workflow:</Strong> After consulting with the wet lab team, we broke down the Bradford assay workflow into key elements: organizing work by projects, where each project consists of a single experimental plate, and each plate contains multiple wells. The information stored in the wells’ table can be used for further analysis and calculations.  </LI>
+      <LI><Strong>Data Isolation:</Strong> Each user's data is completely isolated, preventing unauthorized access to other researchers' experiments.  </LI>
       <LI><Strong>Cascade Delete Logic:</Strong> When a project is deleted, all associated plates, wells, and analyses are automatically removed to maintain referential integrity.</LI>
       </UL>
 
@@ -602,7 +602,7 @@ Requirements specification serves as the foundation for successful project execu
 
     <H2 id="heading 6">Limitations and Suggested Future Improvements</H2>
     <Accordion>
-      <TableWrapper title="Image Pre-processing">
+      <TableWrapper title="Image Preprocessing">
         <P>Although the ROI modification substantially improved accuracy, <Strong>optical distortion remains a fundamental challenge</Strong> <Strong>for image-based analysis</Strong>:</P>
         <UL>
         <LI>Edge wells still show slightly higher variability than central wells.  </LI>
