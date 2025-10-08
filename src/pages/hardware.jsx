@@ -28,7 +28,7 @@ function Hardware() {
 <LI>Drill or a soldering iron.  </LI>
 <LI>Utility knife.</LI>
 </UL>
-<P>Access to a laser cutter is optional, But it can cut acrylic faster and more precisely than a hand saw, thereby drastically reducing the fabrication time and improving part quality.</P>
+<P>Access to a laser cutter is optional, but it can cut acrylic faster and more precisely than a hand saw, thereby drastically reducing the fabrication time and improving part quality.</P>
 <H2 id="heading 3">Bill of Materials</H2>
 <TableWrapper>
 <Table>
@@ -62,7 +62,7 @@ function Hardware() {
 <P>Our hardware serves as a starting point for other iGEM teams to develop vertical electrophoresis systems. Due to makeshift vertical electrophoresis systems being a relatively unexplored field, there are a lot of improvements that could be made:</P>
 <UL>
 <LI>Designing a buildable electrophoresis power supply would make protein electrophoresis more accessible and affordable.  </LI>
-<LI>Choosing other electrode materials, such as gold-plated copper wire, could lower the unit's construction costs. .  </LI>
+<LI>Choosing other electrode materials, such as gold-plated copper wire, could lower the unit's construction costs.  </LI>
 <LI>Adding gel cooling for increased resolution.</LI>
 <LI>Alternative gel casting system designs could improve the usability of the device.  </LI>
 <LI>Bonding spacers to one of the casting plates would shorten the gel preparation time.</LI>
