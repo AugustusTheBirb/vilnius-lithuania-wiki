@@ -5,7 +5,7 @@ import Footer from "../components/footer/Footer"
 import Hero from "../components/Hero"
 import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
-import { H2, Em, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD} from "../components/restyledHTML";
+import { H2, Em, OL, LI, TableWrapper, Link, Strong, Table, THead, TBody, TR, TH, TD} from "../components/restyledHTML";
 import Accordion from "../components/Accordion";
 import { header_materials } from "../static/images";
 function Materials() {
@@ -25,13 +25,17 @@ function Materials() {
 <TBody>
 <TR><TD>pMIIS793</TD><TD>pET backbone (ori pBR322, medium copy, lacI, T7 promoter, KanR), TaTasR expression device</TD><TD>Expression of TaTasR with N-terminal Twin-StrepII-Sumo tag, PCR template for TaTasR gene amplification</TD><TD>Zhang Feng lab, MIT</TD></TR>
 <TR><TD>pMIIS794</TD><TD>pACYC backbone (ori p15A, low copy, CmR), TIGRNA1x3 expression device</TD><TD>Expression of TaTasR TIGRNAs</TD><TD>Zhang Feng lab, MIT</TD></TR>
+<TR><TD>pMIIS644</TD><TD>pACYC backbone (ori p15A, high copy, lacI, T7 promoter, CmR), FpTasA and TIGRNA1x3 expression device</TD><TD>Expression of FpTasA with TIGRNA1x3 expression, PCR template for fpTasA gene amplification</TD><TD>Zhang Feng lab, MIT</TD></TR>
 <TR><TD>Sap1-J04450</TD><TD>ori ColE1_pMB1_pBR322_pUC, high copy, mRFP reporter device, CmR</TD><TD>Backbone for Lvl0 construct assembly</TD><TD>iGEM 2025 Distribution Kit</TD></TR>
 <TR><TD>pET-28b(+)</TD><TD>ori pBR322, medium copy, lacI, T7 promoter, KanR</TD><TD>Backbone for Lvl1 construct assembly</TD><TD>VU LSC Institute of Biochemistry</TD></TR>
 <TR><TD>pJUMP29-1C(sfGFP)</TD><TD>oriV 9 (pBR322/ROP), medium copy, sfGFP reporter device, KanR</TD><TD>Backbone for Lvl1 construct assembly</TD><TD>iGEM 2025 Distribution Kit</TD></TR>
 <TR><TD>pJUMP46-2A(sfGFP)</TD><TD>ori p15A, low copy, sfGFP reporter device, aadA (spectinomycin resistance)</TD><TD>Backbone for TIGRNA expression vector assembly</TD><TD>Ordered from Twist Bioscience as a linear fragment; sequence inspired by iGEM 2025 Distribution Kit</TD></TR>
+<TR><TD>pAll_Targets (<Link href="https://registry.igem.org/parts/bba-25sbjtlq"><Strong>BBa_25SBJTLQ</Strong></Link>)</TD><TD>ori ColE1, high copy, AmpR</TD><TD>Template for RPA reactions containing <Em>flgG</Em>, <Em>tuf,</Em> and <Em>rpsM</Em> genes for primer testing</TD><TD>Twist Bioscience</TD></TR>
+<TR><TD>pET blank (KAN)</TD><TD>pBR322 ori, rop, medium copy, lacI, T7 promoter,  KanR</TD><TD>Backbone for synthesized Lvl1 constructs</TD><TD>Twist Bioscience</TD></TR>
 </TBody>
 </Table>
 </TableWrapper>
+
 <TableWrapper title="DNA Fragments for Golden Gate Assembly">
 <Table>
 <THead>

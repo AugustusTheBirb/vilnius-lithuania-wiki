@@ -65,25 +65,46 @@ const SideNav = React.memo(function SideNav({ className }) {
 
     const observerCallback = (entries) => {
       // Find all visible sections
-      const visibleSections = entries
+      const visibleElements = entries
         .filter(entry => entry.isIntersecting)
         .map(entry => entry.target.id);
 
-      if (visibleSections.length > 0) {
-        // Use the first visible section as current
-        const newCurrentSection = visibleSections[0];
-        setCurrentSection(newCurrentSection);
+      if (visibleElements.length > 0) {
+        // Separate h2 sections from h3 subsections
+        const sectionIds = sections.map(s => s.to);
+        const visibleMainSections = visibleElements.filter(id => sectionIds.includes(id));
 
-        // Update subsection
-        const activeSection = sections.find(obj => obj.to === newCurrentSection);
-        if (activeSection && activeSection.subsections.length > 0) {
-          const subsectionIds = activeSection.subsections.map(s => s.to);
-          const visibleSubsection = subsectionIds.find(id => visibleSections.includes(id));
+        // Determine current section
+        let newCurrentSection;
+        if (visibleMainSections.length > 0) {
+          // If an h2 is visible, use it
+          newCurrentSection = visibleMainSections[0];
+        } else {
+          // If only h3s are visible, find which h2 section they belong to
+          const visibleSubsections = visibleElements;
+          for (const section of sections) {
+            const subsectionIds = section.subsections.map(s => s.to);
+            if (visibleSubsections.some(id => subsectionIds.includes(id))) {
+              newCurrentSection = section.to;
+              break;
+            }
+          }
+        }
 
-          if (visibleSubsection) {
-            setCurrentSubsection(visibleSubsection);
-          } else {
-            setCurrentSubsection(activeSection.subsections[0]?.to || "");
+        if (newCurrentSection) {
+          setCurrentSection(newCurrentSection);
+
+          // Update subsection
+          const activeSection = sections.find(obj => obj.to === newCurrentSection);
+          if (activeSection && activeSection.subsections.length > 0) {
+            const subsectionIds = activeSection.subsections.map(s => s.to);
+            const visibleSubsection = subsectionIds.find(id => visibleElements.includes(id));
+
+            if (visibleSubsection) {
+              setCurrentSubsection(visibleSubsection);
+            } else {
+              setCurrentSubsection(activeSection.subsections[0]?.to || "");
+            }
           }
         }
       }

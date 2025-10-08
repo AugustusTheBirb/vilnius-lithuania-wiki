@@ -519,7 +519,7 @@ The requirements specification serves as the foundation for successful project e
       </Accordion>
             <br />
 
-      <H2 id="heading 2">Architecture</H2>
+      <H2 id="heading 3">Architecture</H2>
       <P>Based on the system analysis, a modular system comprising client, server, and database layers was constructed and developed, as illustrated in <b>Fig. 1</b>. The design focused on several key aspects:</P>
       <UL>
       <LI><Strong>Expandability</Strong>: The system utilizes Docker containerization for easy installation and deployment. This approach allows future iGEM teams to download and expand on it, making integration with existing synthetic biology software easier. Users who prefer not to use the web application can download the system locally with one easy command and no major prior configurations or dependencies.  </LI>
@@ -529,7 +529,7 @@ The requirements specification serves as the foundation for successful project e
       <img src={software_1} alt={"RGBradford architecture diagram"} className="w-1/3 h-auto mx-auto" />
       <p className="text-sm text-center mt-2"><b>Fig. 1</b> RGBradford architecture diagram </p>
 
-      <H2 id="heading 3">Modeling</H2>
+      <H2 id="heading 4">Modeling</H2>
       <P>The RGBradford system implements a relational database model with a hierarchical structure mirroring the natural organization and workflow of Bradford assay experiments. The physical data model (see <b>Fig. 2</b>) was designed with a focus on <Strong>data integrity, performance, and scientific workflow alignment</Strong>.</P>
       <UL>
       <LI><Strong>Lab Workflow:</Strong> After consulting with the wet lab team, we broke down the Bradford assay workflow into key elements: organizing work by projects, where each project consists of a single experimental plate, and each plate contains multiple wells. The information stored in the wells’ table can be used for further analysis and calculations.  </LI>
@@ -541,7 +541,7 @@ The requirements specification serves as the foundation for successful project e
       <p className="text-sm text-center mt-2"><b>Fig. 2</b> RGBradford physical level ER diagram (database model) </p>
             <br />
 
-    <H2 id="heading 4">Experimental Validation</H2>
+    <H2 id="heading 5">Experimental Validation</H2>
       
     <P>The RGBradford application underwent experimental validation to ensure its accuracy and reliability as an alternative to traditional spectrophotometric methods. The system was validated by performing parallel measurements: protein samples were analyzed using both the RGBradford image-based method and a conventional microplate reader (spectrophotometer) as the gold standard reference.</P>
 
@@ -597,10 +597,10 @@ The requirements specification serves as the foundation for successful project e
     </TableWrapper>
           <br />
 
-    <H2 id="heading 5">API Documentation</H2>
+    <H2 id="heading 6">API Documentation</H2>
     <ApiDocumentation />
 
-    <H2 id="heading 6">Limitations and Suggested Future Improvements</H2>
+    <H2 id="heading 7">Limitations and Suggested Future Improvements</H2>
     <Accordion>
       <TableWrapper title="Image Preprocessing">
         <P>Although the ROI modification substantially improved accuracy, <Strong>optical distortion remains a fundamental challenge</Strong> <Strong>for image-based analysis</Strong>:</P>
@@ -686,7 +686,7 @@ The requirements specification serves as the foundation for successful project e
 
     </Accordion>
 
-    <H2 id="heading 7">References</H2>
+    <H2 id="heading 8">References</H2>
     <OL>
     <LI id="reference-1">W. B. I. L. U. Clara L Kielkopf, "Bradford Assay for Determining Protein Concentration," <Em>Cold Spring Harb Protocols,</Em> vol. 2020, no. 4, 2020.  </LI>
     <LI id="reference-2">D. C. Moreira, "RGBradford: Protein Quantitation with a Smartphone Camera," <Em>Journal of Visualized Experiments,</Em> vol. 199, 2023.  </LI>
