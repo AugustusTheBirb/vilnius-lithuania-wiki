@@ -47,19 +47,19 @@ function IhpFeedbackCycle({openModal}) {
     return (
     <svg className="py-4" id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink" viewBox="0 0 968.05 538.43">
   <defs>
-    <linearGradient id="linear-gradient" x1="567.87" y1="558.32" x2="257.65" y2="199.42" gradientUnits="userSpaceOnUse">
+    <linearGradient id="linear-feedback-gradient" x1="567.87" y1="558.32" x2="257.65" y2="199.42" gradientUnits="userSpaceOnUse">
       <stop offset="0" stopColor="#fff"/>
       <stop offset="1" stopColor="#6699ba"/>
     </linearGradient>
-    <linearGradient id="linear-gradient-2" x1="842.79" y1="289.88" x2="396.25" y2="501.33" gradientUnits="userSpaceOnUse">
+    <linearGradient id="linear-feedback-gradient-2" x1="842.79" y1="289.88" x2="396.25" y2="501.33" gradientUnits="userSpaceOnUse">
       <stop offset="0" stopColor="#fff"/>
       <stop offset="1" stopColor="#c02327"/>
     </linearGradient>
-    <linearGradient id="linear-gradient-3" x1="794.44" y1="435.27" x2="542.28" y2="-46.81" gradientUnits="userSpaceOnUse">
+    <linearGradient id="linear-feedback-gradient-3" x1="794.44" y1="435.27" x2="542.28" y2="-46.81" gradientUnits="userSpaceOnUse">
       <stop offset="0" stopColor="#003049"/>
       <stop offset="1" stopColor="#6699ba"/>
     </linearGradient>
-    <linearGradient id="linear-gradient-4" x1="233.62" y1="228.07" x2="603.65" y2="44.45" gradientUnits="userSpaceOnUse">
+    <linearGradient id="linear-feedback-gradient-4" x1="233.62" y1="228.07" x2="603.65" y2="44.45" gradientUnits="userSpaceOnUse">
       <stop offset="0" stopColor="#761214"/>
       <stop offset="1" stopColor="#c02327"/>
     </linearGradient>
@@ -69,7 +69,7 @@ function IhpFeedbackCycle({openModal}) {
       <g>
         <path
           onClick={() => openModal(feedbackContent[1].title, feedbackContent[1].content)}
-          fill="url(#linear-gradient)"
+          fill="url(#linear-feedback-gradient)"
           d="M334.91,167.87l-71.62,100.15h26.12c0,119.01,86.1,217.84,199.4,237.77l-58.04-41.51,68.55-49.02c-67.99-14.53-118.98-74.92-118.98-147.24h26.21l-71.62-100.15Z"
           onMouseEnter={() => setHoveredPath(1)}
           onMouseLeave={() => setHoveredPath(null)}
@@ -77,7 +77,7 @@ function IhpFeedbackCycle({openModal}) {
         />
         <path
           onClick={() => openModal(feedbackContent[2].title, feedbackContent[2].content)}
-          fill="url(#linear-gradient-2)"
+          fill="url(#linear-feedback-gradient-2)"
           d="M430.91,463.61l100.15,71.62v-26.12c119.01,0,217.84-86.1,237.77-199.4l-41.51,58.04-48.39-67.67c-14.53,67.99-75.54,118.1-147.87,118.1v-26.21l-100.15,71.62Z"
           onMouseEnter={() => setHoveredPath(2)}
           onMouseLeave={() => setHoveredPath(null)}
@@ -85,7 +85,7 @@ function IhpFeedbackCycle({openModal}) {
         />
         <path
           onClick={() => openModal(feedbackContent[3].title, feedbackContent[3].content)}
-          fill="url(#linear-gradient-3)"
+          fill="url(#linear-feedback-gradient-3)"
           d="M726.9,367.78l71.62-100.15h-26.12c0-119.01-86.1-217.84-199.4-237.77l58.04,41.51-68.55,49.02c67.99,14.53,118.98,74.92,118.98,147.24h-26.21l71.62,100.15Z"
           onMouseEnter={() => setHoveredPath(3)}
           onMouseLeave={() => setHoveredPath(null)}
@@ -93,7 +93,7 @@ function IhpFeedbackCycle({openModal}) {
         />
         <path
           onClick={() => openModal(feedbackContent[4].title, feedbackContent[4].content)}
-          fill="url(#linear-gradient-4)"
+          fill="url(#linear-feedback-gradient-4)"
           d="M631.22,71.62L531.07,0v26.12c-119.01,0-217.84,86.1-237.77,199.4l41.51-58.04,49.02,68.55c14.53-67.99,74.92-118.98,147.24-118.98v26.21l100.15-71.62Z"
           onMouseEnter={() => setHoveredPath(4)}
           onMouseLeave={() => setHoveredPath(null)}
