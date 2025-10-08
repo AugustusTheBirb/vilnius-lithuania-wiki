@@ -263,7 +263,7 @@ export const
     engi_cycle_persidengimas=`https://static.igem.wiki/teams/5780/engineering/cycle-persidengimas.webp`,
     engi_design_build=`https://static.igem.wiki/teams/5780/engineering/design-build.webp`,
     engi_learn=`https://static.igem.wiki/teams/5780/engineering/learn.webp`,
-    engi_petri_leksteles=`https://static.igem.wiki/teams/5780/engineering/petri-leksteles.webp`,
+    engi_petri_leksteles=`https://static.igem.wiki/teams/5780/engineering/petri-fixed.webp`,
     engi_restreaking=`https://static.igem.wiki/teams/5780/engineering/restreaking.webp`,
     engi_testengi_=`https://static.igem.wiki/teams/5780/engineering/test.webp`,
     engi_tigrna_constr=`https://static.igem.wiki/teams/5780/engineering/tigrna-constr.webp`,
