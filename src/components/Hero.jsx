@@ -12,7 +12,7 @@ function Hero({title, bg_img}) {
       }}
       className="justify-end flex flex-col items-center h-90 md:h-110 lg:h-140 mb-0">
         <div className="border-4  border-igem-white rounded-2xl">
-          <h1 className="Inter z-50 bg-opacity-10 from-igem-dblue to-igem-dblue-highlight bg-gradient-to-br rounded-2xl text-center backdrop-blur-md text-white p-4 md:p-8 text-4xl md:text-6xl lg:text-8xl ">
+          <h1 className="Inter z-50 bg-opacity-10 bg-transparent rounded-2xl text-center backdrop-blur-md text-white p-4 md:p-8 text-4xl md:text-6xl lg:text-8xl ">
             {title}
           </h1>
         </div>
