@@ -21,7 +21,7 @@ export const H3 = ({ children, id }) => (
 
 
 export const H4 = ({ children, id }) => (
-  <h3 className="text-xl text-igem-black font-bold mt-4 mb-2 w-fit" id={id}>
+  <h3 className="text-xl text-igem-black font-bold pl-4 w-fit" id={id}>
     {children}
 
   </h3>

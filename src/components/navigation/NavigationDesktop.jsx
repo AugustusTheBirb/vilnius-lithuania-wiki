@@ -61,7 +61,7 @@ function NavigationDesktop() {
               <li
                 className={`${
                   activeDropdown === index ? "underline" : "font-bold"
-                } text-2xl text-white z-50 hover:"drop-shadow(0 0 3px white)"`}
+                }   text-2xl text-white hover:"drop-shadow(0 0 3px white)"`}
               >
                 <button
                   className={`${
