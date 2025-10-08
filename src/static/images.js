@@ -273,5 +273,25 @@ export const
     engi_restreaking=`https://static.igem.wiki/teams/5780/engineering/restreaking.webp`,
     engi_tigrna_constr=`https://static.igem.wiki/teams/5780/engineering/tigrna-constr.webp`,
     
-    cnt_tagged=`https://static.igem.wiki/teams/5780/design/cloning1.webp`;
+    cnt_tagged=`https://static.igem.wiki/teams/5780/design/cloning1.webp`,
+
+    hardware_20251006_115428=`https://static.igem.wiki/teams/5780/hardware/20251006-115428.webp`,
+    hardware_all_acrylic_parts=`https://static.igem.wiki/teams/5780/hardware/all-acrylic-parts.svg`,
+    hardware_casting_base_seal=`https://static.igem.wiki/teams/5780/hardware/casting-base-seal.svg`,
+    hardware_casting_base=`https://static.igem.wiki/teams/5780/hardware/casting-base.svg`,
+    hardware_casting_plates=`https://static.igem.wiki/teams/5780/hardware/casting-plates.svg`,
+    hardware_electrophoresis_chamber_1=`https://static.igem.wiki/teams/5780/hardware/electrophoresis-chamber-1.svg`,
+    hardware_electrophoresis_chamber_2=`https://static.igem.wiki/teams/5780/hardware/electrophoresis-chamber-2.svg`,
+    hardware_electrophoresis_chamber_3=`https://static.igem.wiki/teams/5780/hardware/electrophoresis-chamber-3.svg`,
+    hardware_electrophoresis_inner_core=`https://static.igem.wiki/teams/5780/hardware/electrophoresis-inner-core.glb`,
+    hardware_electrophoresis_lid_1=`https://static.igem.wiki/teams/5780/hardware/electrophoresis-lid-1.svg`,
+    hardware_electrophoresis_lid_2=`https://static.igem.wiki/teams/5780/hardware/electrophoresis-lid-2.svg`,
+    hardware_gel_casting_stand=`https://static.igem.wiki/teams/5780/hardware/gel-casting-stand.glb`,
+    hardware_assembly_instructions=`https://static.igem.wiki/teams/5780/hardware/hardware-assembly-instructions.pdf`,
+    hardware_img_4098=`https://static.igem.wiki/teams/5780/hardware/img-4098.webp`,
+    hardware_img_4099=`https://static.igem.wiki/teams/5780/hardware/img-4099.webp`,
+    hardware_inner_chamber_seals=`https://static.igem.wiki/teams/5780/hardware/inner-chamber-seals.svg`,
+    hardware_spacers_and_combs=`https://static.igem.wiki/teams/5780/hardware/spacers-and-combs.svg`;
+
+
     
