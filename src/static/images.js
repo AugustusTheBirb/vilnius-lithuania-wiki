@@ -256,7 +256,7 @@ export const
     results_28=`https://static.igem.wiki/teams/5780/results/results-28.webp`,
     description_nic=`https://static.igem.wiki/teams/5780/description/map.webp`,
     engi_build_design_whole=`https://static.igem.wiki/teams/5780/engineering/build-design-whole.webp`,
-    engi_clean_conn_fluor_full=`https://static.igem.wiki/teams/5780/engineering/clean-conn-fluor-full.webp`,
+    engi_clean_conn_fluor_full=`https://static.igem.wiki/teams/5780/engineering/abcfull-fixed.webp`,
     engi_clean_conn_tas_full=`https://static.igem.wiki/teams/5780/engineering/clean-conn-tas-full.webp`,
     engi_conn_fluor=`https://static.igem.wiki/teams/5780/engineering/conn-fluor.webp`,
     engi_cycle_persidengimas=`https://static.igem.wiki/teams/5780/engineering/cycle-persidengimas.webp`,
