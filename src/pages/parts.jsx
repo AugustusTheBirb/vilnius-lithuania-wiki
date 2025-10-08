@@ -4,6 +4,7 @@ import { AccessibilityWidget } from "../components/accesibillity/AccesibillityWi
 import Footer from "../components/footer/Footer"
 import Hero from "../components/Hero"
 import Paper from "../components/paper"
+import { Link as ScrollLink } from "react-scroll";
 import { H2, H3, P, Strong, Em, Link, TableWrapper, Table, THead, TBody, TR, TH, TD } from "../components/restyledHTML";
 import { header_parts } from "../static/images";
 
@@ -15,6 +16,12 @@ function Parts() {
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
   <Hero title="Parts" bg_img={header_parts}/>
   <Paper showSideNav={false}>
+
+<P>Our project, <Strong>IXPOSE,</Strong> integrates a novel and an established biological system to create an innovative framework for nucleic acid detection: the <Strong>TIGR–Tas</Strong> and <Strong>Connectase systems</Strong> (see <ScrollLink to={"subheading 1"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">COMPOSITE PARTS</ScrollLink>).</P>
+<P>The <Strong>TIGR–Tas</Strong> system, <Strong>discovered in 2025</Strong>, represents an entirely new class of <Strong>RNA-guided DNA-targeting effectors</Strong>. Unlike CRISPR-Cas, <Strong>Tas proteins do not require a protospacer adjacent motif (PAM)</Strong>, allowing for more flexible and precise DNA recognition. Each Tas effector forms a complex with a short guide RNA (<Strong>TIGRNA</Strong>), providing highly specific target binding, which reduces false positives and increases diagnostic accuracy. IXPOSE marks <Strong>the first use</Strong> of TIGR-Tas in iGEM and synthetic biology.</P>
+<P>A crucial component in developing a functional <Strong>lateral flow assay</Strong> (LFA) was the <Strong>Connectase</Strong> enzyme, a highly efficient <Strong>protein ligase</Strong> capable of <Strong>site-specific labeling with nearly 100% yield</Strong>. The peptide tag, recognized by Connectase, enables protein conjugation, surface immobilization, and the addition of functional modifications, such as <Strong>biotin, digoxigenin, or fluorophores</Strong>. In our system, Connectase serves as a <Strong>bioconjugation tool</Strong>, enabling the stable linkage of biomolecules and enhancing the modularity and robustness of the diagnostic platform.</P>
+<P>These parts form the basis of the <Strong>IXPOSE</Strong> diagnostic system, a portable, field-ready platform that combines <Strong>TIGR-Tas-based target recognition</Strong> with <Strong>Connectase-mediated molecular coupling</Strong>. ​</P>
+
     <H2 id="heading 0">PART COLLECTION</H2>
 <H3 id="subheading 0">BASIC PARTS</H3>
 <TableWrapper>
