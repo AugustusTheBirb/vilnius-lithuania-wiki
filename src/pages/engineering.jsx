@@ -6,7 +6,7 @@ import Hero from "../components/Hero"
 import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, H4, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
-import { header_engineering } from "../static/images";
+import { cnt_tagged, engi_clean_conn_fluor_full, engi_clean_conn_tas_full, engi_cycle_persidengimas, engi_petri_leksteles, engi_restreaking, header_engineering } from "../static/images";
 
 function Engineering() {
   return(
@@ -16,7 +16,7 @@ function Engineering() {
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
   <Hero title="Engineering" bg_img={header_engineering}/>
   <Paper showSideNav={true}>
-        <P>!</P>
+      <img src={engi_cycle_persidengimas} alt={"alt"} className="w-full mx-auto" />
         <P>While iterative development between successive project versions is essential, the <Strong>IXPOSE</Strong> project pursued <Strong>multiple objectives concurrently</Strong>, resulting in overlapping and interdependent workflows. This approach produced a <Strong>network of interconnected engineering cycles</Strong>, wherein the <Em>Learn</Em> phase of one cycle informed the <Em>Design</Em> phase of another, or the <Em>Build</Em> phase of one directly transitioned into the <Em>Test</Em> phase of the next. Such cross-linked iteration enabled continuous refinement and integration across different project components, enhancing overall system coherence and efficiency.</P>
         <H2 id="heading 0">Recombinase Polymerase Amplification (RPA)</H2>
         <H3 id="subheading 0">1st iteration</H3>
@@ -45,7 +45,7 @@ function Engineering() {
         </TableWrapper>
         <P>Unfortunately, despite testing a wide range of reaction conditions, no amplification could be obtained.</P>
         <H4>Learn</H4>
-        <P>Although amplification was not achieved, these results were still valuable. They demonstrated both the challenges of designing efficient primers and the importance of iterative optimization. RPA is highly sensitive to primer characteristics such as length, GC content, and secondary structures, which may have contributed to the limitations of this initial design <Link href="]https://www.zotero.org/google-docs/?aLEbYu">[1\</Link>.</P>
+        <P>Although amplification was not achieved, these results were still valuable. They demonstrated both the challenges of designing efficient primers and the importance of iterative optimization. RPA is highly sensitive to primer characteristics such as length, GC content, and secondary structures, which may have contributed to the limitations of this initial design <ScrollLink to={"reference-1"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[1]</ScrollLink>.</P>
         <H3 id="subheading 1">2nd iteration</H3>
          <H4>Design</H4>
         <P>After the first iteration, we adopted <Strong>a modified primer design strategy</Strong>. The second <Em>Borrelia</Em> workflow, based on the <Strong>PrimedRPA tool</Strong>, reversed our earlier approach by <Strong>first identifying optimal primers in conserved regions</Strong> and then <Strong>selecting adjacent short target sequences.</Strong></P>
@@ -53,7 +53,7 @@ function Engineering() {
         <UL>
         <LI>Flagellin B gene (<Strong><Em>flaB</Em></Strong>): Nine primer pairs were designed to amplify one conserved target sequence shared across four <Em>Borrelia</Em> species <Strong>(</Strong>see <Link href="?tab=t.gd15wiq1d8np">Results</Link><Strong>)</Strong>.</LI>
         </UL>
-        <P>The <Em>flaB</Em> locus was chosen because it is widely used as a molecular marker and as a target for qPCR primer design in <Em>Borrelia</Em> studies, making it a promising candidate for improved RPA performance <Link href="]https://www.zotero.org/google-docs/?qP7HyQ">[2]</Link>.</P>
+        <P>The <Em>flaB</Em> locus was chosen because it is widely used as a molecular marker and as a target for qPCR primer design in <Em>Borrelia</Em> studies, making it a promising candidate for improved RPA performance <ScrollLink to={"reference-2"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[2]</ScrollLink>.</P>
         <H4>Build and test</H4>
         <P>Nine primer pairs were synthesized and experimentally tested using templates from four <Em>Borrelia</Em> species commonly found in Europe:</P>
         <UL>
@@ -84,7 +84,7 @@ function Engineering() {
            <H4>Design</H4>
         <P>Following the previous iterations, this round focused on evaluating RPA reaction performance in a <Strong>realistic sample environment</Strong>. The goal was to determine whether amplification could be achieved using <Strong>tick genomic DNA (gDNA)</Strong> as the background. The <Em>Rickettsia slovaca</Em> species-specific target (<Em>Rickettsia_slovaca_target_1</Em>) was selected for testing due to its confirmed specificity in prior BLASTN analysis and successful amplification in earlier assays.</P>
            <H4>Build and test</H4>
-        <P>RPA reactions were next tested using purified tick gDNA received from partners at the VU LSC Institute of Biosciences. This gDNA was spiked with <Em>Rickettsia_slovaca_target_1.</Em> The initial reactions did not yield detectable amplification and to improve reaction efficiency, <Strong>betaine</Strong> was tested as an additive. Betaine is known to enhance DNA amplification by reducing secondary structure formation in GC-rich regions and stabilizing DNA strand separation, which can facilitate polymerase activity <Link href="]https://www.zotero.org/google-docs/?hhu9nr">[3\</Link>. RPA reactions were performed using several betaine concentrations; however, amplification was not observed in any of the tested conditions.</P>
+        <P>RPA reactions were next tested using purified tick gDNA received from partners at the VU LSC Institute of Biosciences. This gDNA was spiked with <Em>Rickettsia_slovaca_target_1.</Em> The initial reactions did not yield detectable amplification and to improve reaction efficiency, <Strong>betaine</Strong> was tested as an additive. Betaine is known to enhance DNA amplification by reducing secondary structure formation in GC-rich regions and stabilizing DNA strand separation, which can facilitate polymerase activity <ScrollLink to={"reference-3"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[3]</ScrollLink>. RPA reactions were performed using several betaine concentrations; however, amplification was not observed in any of the tested conditions.</P>
         <P>Based on previous successful results obtained with identical primer-template combinations (3rd iteration), <Strong>reagent instability</Strong> was suspected as the main cause of failure. To address this, we decided to repeat the same reaction using a new commercial RPA kit in order to verify whether reagent degradation was responsible for the observed failures.</P>
            <H4>Learn</H4>
         <P>This iteration demonstrated that <Strong>reagent stability</Strong> is crucial for consistent RPA performance. The results suggested that the commercial RPA kit reagents likely lost activity after repeated use, which could explain previous variability in amplification results.</P>
@@ -112,7 +112,7 @@ function Engineering() {
         <H4>Test</H4>
         <P>To evaluate the catalytic activity of TaTasR, the purified RNP was incubated with a 60 bp double-stranded DNA (dsDNA) substrate containing the TIGRNA1 protospacer sequence, which was fluorescently labeled for detection. The dTaTasR RNP served as a negative control. After one hour of incubation at 37 °C, <Strong>no detectable DNA cleavage activity was observed</Strong> for either sample.</P>
            <H4>Learn</H4>
-        <P>The absence of observable DNA cleavage activity suggested that the <Strong>TaTasR RNP may have been unable to effectively bind the target DNA</Strong>. However, an <Strong>alternative hypothesis</Strong> was considered—that the <Strong>significant impurities detected in the purified RNP preparations arose from endogenous <Em>E. coli</Em> proteins nonspecifically associated with DNA fragments, which may have co-purified</Strong> through unintended interactions with the Tas RNP complexes. </P>
+        <P>The absence of observable DNA cleavage activity suggested that the <Strong>TaTasR RNP may have been unable to effectively bind the target DNA</Strong>. However, an <Strong>alternative hypothesis</Strong> was considered-that the <Strong>significant impurities detected in the purified RNP preparations arose from endogenous <Em>E. coli</Em> proteins nonspecifically associated with DNA fragments, which may have co-purified</Strong> through unintended interactions with the Tas RNP complexes. </P>
         <H3 id="subheading 11">4th iteration</H3>
         <H4>Design</H4>
         <P>It was next decided to purify the TaTasR apoprotein, which lacks bound TIGRNA and is therefore expected to be incapable of binding DNA on its own. If the hypothesis that the impurities observed during RNP purification originated from <Em>E. coli</Em> proteins co-purifying via shared DNA interactions were correct, purification of the apoprotein should yield a cleaner preparation. Moreover, obtaining purified TaTasR apoprotein would allow <Em>in vitro</Em> loading with synthetic TIGRNA1, providing a controlled alternative to potentially inefficient intracellular RNP complex formation and offering a means to generate active RNPs under defined conditions.</P>
@@ -151,15 +151,37 @@ function Engineering() {
             <P>During the C-terminal connectase-mediated ligation workflow, a <Strong>proline aminopeptidase (PAP)</Strong> can be employed to degrade the peptide fragment released from the <Strong>Cnt_Ctag</Strong>, thereby preventing its religation and eliminating the formation of a reversible equilibrium. This enzymatic coupling effectively drives the reaction toward <Strong>complete conversion</Strong>, ensuring efficient biotinylation with 1:1 ratio of protein substrate to biotinylated peptide in reaction mix.  </P>
             </LI>
         </OL>
-        <P><Strong>Fig. 1. A</Strong> - Enzymatic biotinylation workflow utilizing His-tagged connectase to facilitate post-reaction purification. BcPAP (proline aminopeptidase) is employed to degrade the peptide fragment released upon cleavage of the C-terminal connectase tag (Cnt_Ctag), thereby preventing religation and driving the reaction toward completion; <Strong>B</Strong> - Fluorescent labeling of specific proteins directly in crude lysates<Em>,</Em> enabling background-free visualization and quantification of protein expression; <Strong>C</Strong> - Proposed experimental setup for investigating Tas protein-DNA binding dynamics using fluorescence microscopy, where connectase-labeled Tas proteins interact with immobilized, fluorescently labeled DNA targets.</P>
-        <P>To enable the production of connectase-tagged Tas proteins—while adhering to the modular design principles of iGEM and promoting reproducibility and reusability for future teams—we designed a <Strong>Type IIS standard-based cloning strategy</Strong> for the construction of <Strong>expression systems</Strong> encoding TaTasR, dTaTasR, or FpTasA fused to a <Strong>C-terminal Cnt_Ctag</Strong> and a <Strong>TwinStrepII_His purification tag</Strong>, assembled in a pET-28b(+) backbone - one of the most commonly used vectors for protein expression in <Em>E. coli</Em> cells (<Strong>Fig. 2</Strong>).</P>
-        <P><Strong>Fig. 2</Strong>. Cnt_Ctagged Tas protein expression vector assembly scheme.</P>
+
+        <div className="w-full [&_img]:w-full [&_img]:max-w-full [&_img]:max-h-none [&_img]:h-auto">
+        <Figure
+            src={engi_clean_conn_fluor_full}
+            alt=""
+            figNumber={1}
+            caption="<strong>A</strong> – Enzymatic biotinylation workflow utilizing His-tagged connectase to facilitate post-reaction purification. BcPAP (proline aminopeptidase) is employed to degrade the peptide fragment released upon cleavage of the C-terminal connectase tag (Cnt_Ctag), thereby preventing religation and driving the reaction toward completion; <strong>B</strong> – Fluorescent labeling of specific proteins directly in crude lysates, enabling background-free visualization and quantification of protein expression; <strong>C</strong> – Proposed experimental setup for investigating Tas protein–DNA binding dynamics using fluorescence microscopy, where connectase-labeled Tas proteins interact with immobilized, fluorescently labeled DNA targets."
+        />
+        </div>
+
+
+        <P>To enable the production of connectase-tagged Tas proteins-while adhering to the modular design principles of iGEM and promoting reproducibility and reusability for future teams-we designed a <Strong>Type IIS standard-based cloning strategy</Strong> for the construction of <Strong>expression systems</Strong> encoding TaTasR, dTaTasR, or FpTasA fused to a <Strong>C-terminal Cnt_Ctag</Strong> and a <Strong>TwinStrepII_His purification tag</Strong>, assembled in a pET-28b(+) backbone - one of the most commonly used vectors for protein expression in <Em>E. coli</Em> cells (<Strong>Fig. 2</Strong>).</P>
+        <Figure
+            src={cnt_tagged}
+            alt=""
+           
+            caption="<p><strong>Fig. 2</strong> Cnt_Ctagged Tas protein expression vector assembly scheme.</p>"
+        />
+        
         <P>In accordance with the hierarchical architecture of the <Strong>iGEM Type IIS assembly standard</Strong>, the process began with the construction of <Strong>Level 0 (Lvl 0) storage vectors</Strong> via <Strong>Golden Gate (GG) assembly</Strong>, which served as modular components for assembling the final <Strong>Level 1 (Lvl 1) expression constructs</Strong>.</P>
         <H4>Build</H4>
         <P>The Level 0 (Lvl 0) cloning vector <Strong>Sap1-J04450</Strong> was obtained from the <Em>2025 iGEM Distribution Kit</Em>. Subsequently, we amplified individual genetic parts required for construct assembly using PCR. The <Em>taTasR</Em> coding sequence (cds) and the <Strong>TwinStrepII_His purification tag</Strong> were amplified from <Em>pMIIS793_nB</Em>, while the <Em>fpTasA</Em> coding sequence was amplified from <Em>pMIIS644</Em>. Additionally, <Em>pMIIS793_11_nB</Em> served as a template for amplification of d<Em>taTasR</Em> gene.</P>
         <P>The <Strong>TIGRNA1x3 array</Strong> (containing three repeats of TIGRNA1 coding sequence) and <Strong>Cnt_Ctag</Strong> sequences were synthesized as two separate single-stranded DNA (ssDNA) oligonucleotides, which were subsequently annealed to generate double-stranded DNA (dsDNA) fragments compatible with <Strong>Golden Gate Assembly (GGA)</Strong> into the Lvl0 storage vectors.</P>
         <P>The employed cloning vector contains an IPTG-inducible <Strong>RFP reporter cassette</Strong>, which is excised and replaced by the insert of interest during GGA. This feature enabled straightforward visual selection of positive clones, as successful insertion resulted in <Strong>loss of RFP expression</Strong>, producing white colonies. However, because colony coloration was occasionally weak, candidate colonies were restreaked on LB agar plates supplemented with 0.5 mM IPTG to enhance color differentiation (<Strong>Fig. 3</Strong>).</P>
-        <P><Strong>Fig.3.</Strong> Example of positive clone screening based on RFP loss (anti-RFP selection).</P>
+        <Figure
+            src={engi_restreaking}
+            alt=""
+           
+            caption="<p><strong>Fig.3.</strong> Example of positive clone screening based on RFP loss (anti-RFP selection).</p>"
+        />
+        
         <H4>Test</H4>
         <P>Plasmid DNA was purified from the selected white colonies and verified by <Strong>Nanopore sequencing</Strong>. All intended Lvl0 constructs were successfully assembled, with the exception of <Strong>Sap1-Cnt_Ctag</Strong> and <Strong>Sap1-TIGRNA1x3</Strong>.</P>
         <TableWrapper>
@@ -216,7 +238,7 @@ function Engineering() {
         </TableWrapper>
         <H4>Learn</H4>
         <P>We determined that <Strong>Cnt_Ctag</Strong> oligonucleotides failed to hybridize due to the formation of highly stable secondary structures within the ssDNA sequences, which impeded proper annealing.</P>
-        <P>Although the <Strong>Sap1-TIGRNA</Strong> construct lacked one of the three intended array repeats, resulting in a <Strong>TIGRNA1x2</Strong> array instead of <Strong>TIGRNA1x3</Strong>, the total functional RNA length (36 nt per TIGRNA unit) remained sufficient to enable RNP formation and target DNA cleavage. Based on evidence from the original source literature, we concluded that the <Strong>TIGRNA1x2 construct</Strong> would be suitable for downstream <Strong>Lvl1 expression construct assembly</Strong> <Link href="]https://www.zotero.org/google-docs/?kSlILs">[4\</Link>.</P>
+        <P>Although the <Strong>Sap1-TIGRNA</Strong> construct lacked one of the three intended array repeats, resulting in a <Strong>TIGRNA1x2</Strong> array instead of <Strong>TIGRNA1x3</Strong>, the total functional RNA length (36 nt per TIGRNA unit) remained sufficient to enable RNP formation and target DNA cleavage. Based on evidence from the original source literature, we concluded that the <Strong>TIGRNA1x2 construct</Strong> would be suitable for downstream <Strong>Lvl1 expression construct assembly</Strong> <ScrollLink to={"reference-4"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[4]</ScrollLink>.</P>
         <H3 id="subheading 23">2nd iteration</H3>
         <H4>Design</H4>
         <P>Since the annealing of <Strong>Cnt_Ctag</Strong> from complementary single-stranded DNA oligonucleotides was unsuccessful, we decided to modify our strategy and employ <Strong>PCR amplification</Strong> instead. To obtain the required <Strong>Cnt_Ctag</Strong> sequence, we searched for a DNA template containing this element that could serve as a reliable matrix for amplification. Fortunately, the template plasmid was provided by one of our principal investigators, Constantinos Patinios. Following successful construction of the final missing <Strong>Lvl0 vector</Strong>, the plan was to proceed with <Strong>Level 1 (Lvl1) assembly</Strong> by cloning the designed expression construct into a <Strong>pET-28b(+)</Strong> backbone, which had been linearized by PCR for a second round of <Strong>GGA</Strong>.</P>
@@ -262,8 +284,13 @@ function Engineering() {
         <P>To obtain the final expression constructs, we transitioned to the <Strong>pJUMP29-1C(sfGFP)</Strong> cloning vector from the <Em>2025 iGEM Distribution Kit</Em>. This vector carries a <Strong>superfolder GFP (sfGFP)</Strong> reporter gene under the control of the <Strong>constitutive J23119 promoter (<Link href="https://parts.igem.org/Part:BBa_J428326">BBa_J428326</Link>)</Strong>, enabling straightforward visual selection of successful assemblies. Unlike <Strong>pET-28b(+)</Strong>, the <Strong>pJUMP29-1C(sfGFP)</Strong> backbone lacks intrinsic expression elements such as a promoter, ribosome binding site (RBS), or terminator. Consequently, additional components from the kit were required for complete <Strong>Level 1 (Lvl1) Golden Gate Assembly (GGA)</Strong>, including the <Strong>AB_T7_lacO promoter</Strong>, <Strong>BN1_BCD23 RBS</Strong>, and <Strong>EF_T7 terminator</Strong>.</P>
         <H4>Build and Test</H4>
         <P>The required genetic parts were successfully obtained from the distribution kit and incorporated into a revised <Strong>Lvl1 GGA</Strong> workflow. Transitioning to the <Strong>pJUMP46-2A</Strong> construct backbone substantially reduced background colony formation, thereby facilitating more efficient clone screening (<Strong>Fig. 4</Strong>).  </P>
-        <P>!</P>
-        <P><Strong>Fig. 4.</Strong> Reduction of background colony formation and facilitation of clone screening following transition to the pJUMP46-2A backbone.</P>
+         <Figure
+            src={engi_petri_leksteles}
+            alt=""
+           
+            caption="<p><strong>Fig. 4.</strong> Reduction of background colony formation and facilitation of clone screening following transition to the pJUMP46-2A backbone.</p>"
+        />
+    
         <P>However, only one out of three assemblies produced <Strong>non-fluorescent colonies</Strong>, and these were subsequently confirmed as <Strong>false positives</Strong> by <Strong>Nanopore sequencing</Strong>.  The complete assembly results are summarized in a table below.</P>
         <TableWrapper>
   <Table>
@@ -298,7 +325,7 @@ function Engineering() {
   </Table>
 </TableWrapper>
         <H4>Learn</H4>
-        <P>Although replacing the Lvl1 cloning vector markedly simplified the screening process, the overall assembly remained unsuccessful. The likely cause was the <Strong>increased assembly complexity</Strong>, as the reaction involved six inserts of <Strong>highly variable sizes</Strong>, reducing ligation efficiency. While the assembly strategy could potentially be optimized further—for instance, by adjusting insert-to-vector molar ratios or by <Strong>performing stepwise sub-assemblies</Strong> prior to final assembly—time constraints prevented additional optimization. Consequently, the final constructs (<Link href="https://registry.igem.org/parts/bba-25676yxe"><Strong>BBa_25676YXE</Strong></Link>, <Link href="https://registry.igem.org/parts/bba-25676yxehttps://registry.igem.org/parts/bba-25k1l1r0"><Strong>BBa_25676YXE</Strong><Strong>BBa_25K1L1R0</Strong></Link> and <Link href="https://registry.igem.org/parts/bba-25676yxehttps://registry.igem.org/parts/bba-25k1l1r0https://registry.igem.org/parts/bba-25rzkj40"><Strong>BBa_25676YXE</Strong><Strong>BBa_25K1L1R0</Strong><Strong>BBa_25RZKJ40</Strong></Link>) were <Strong>ordered from Twist Bioscience</Strong>, pre-cloned into a <Strong>pET blank (Kan)</Strong> expression vector.</P>
+        <P>Although replacing the Lvl1 cloning vector markedly simplified the screening process, the overall assembly remained unsuccessful. The likely cause was the <Strong>increased assembly complexity</Strong>, as the reaction involved six inserts of <Strong>highly variable sizes</Strong>, reducing ligation efficiency. While the assembly strategy could potentially be optimized further-for instance, by adjusting insert-to-vector molar ratios or by <Strong>performing stepwise sub-assemblies</Strong> prior to final assembly-time constraints prevented additional optimization. Consequently, the final constructs (<Link href="https://registry.igem.org/parts/bba-25676yxe"><Strong>BBa_25676YXE</Strong></Link>, <Link href="https://registry.igem.org/parts/bba-25676yxehttps://registry.igem.org/parts/bba-25k1l1r0"><Strong>BBa_25676YXE</Strong><Strong>BBa_25K1L1R0</Strong></Link> and <Link href="https://registry.igem.org/parts/bba-25676yxehttps://registry.igem.org/parts/bba-25k1l1r0https://registry.igem.org/parts/bba-25rzkj40"><Strong>BBa_25676YXE</Strong><Strong>BBa_25K1L1R0</Strong><Strong>BBa_25RZKJ40</Strong></Link>) were <Strong>ordered from Twist Bioscience</Strong>, pre-cloned into a <Strong>pET blank (Kan)</Strong> expression vector.</P>
         <H2 id="heading 4">Protein Production</H2>
         <H3 id="subheading 25">6th iteration</H3>
         <P>Having obtained the expression vectors for <Strong>Cnt_Ctag-tagged Tas proteins</Strong>, we proceeded to evaluate their performance in subsequent iterations of the <Strong><Em>Protein Production</Em></Strong> <Strong>engineering cycle</Strong>, marking another transition between interconnected engineering cycles as outlined in our design framework.</P>
@@ -339,7 +366,7 @@ function Engineering() {
         <P>Increasing the enzyme concentrations by 100-fold significantly <Strong>enhanced the efficiency of the biotinylation reaction</Strong>, yielding fully modified <Strong>TaTasR_biotin</Strong> suitable for use in subsequent <Strong>lateral flow assay (LFA) experiments</Strong>. This adjustment demonstrates the critical role of enzyme-to-substrate ratios in achieving complete and reproducible protein biotinylation.</P>
         <H2 id="heading 5">LFA</H2>
         <H3 id="subheading 32">2nd iteration</H3>
-        <P>Following extensive optimization of <Strong>TaTasR protein production and biotinylation</Strong>, one of the primary objectives of this project—obtaining <Strong>biotinylated TaTasR</Strong>—was successfully achieved. With all necessary components prepared, the final step was to evaluate the <Strong>lateral flow assay (LFA)</Strong> performance using the <Strong>biotinylated protein</Strong> in combination with <Strong>TIGRNA-guided target sequences</Strong>.</P>
+        <P>Following extensive optimization of <Strong>TaTasR protein production and biotinylation</Strong>, one of the primary objectives of this project-obtaining <Strong>biotinylated TaTasR</Strong>-was successfully achieved. With all necessary components prepared, the final step was to evaluate the <Strong>lateral flow assay (LFA)</Strong> performance using the <Strong>biotinylated protein</Strong> in combination with <Strong>TIGRNA-guided target sequences</Strong>.</P>
         <H4>Test</H4>
         <P>A second LFA run was conducted to determine whether biotinylation improved <Strong>test line signal intensity</Strong>. The assay employed <Strong>FAM-labeled Tomo_target1</Strong> as the specific target and <Strong>Tomo_target3</Strong> as an off-target control to assess binding specificity of the RNP complex.</P>
         <H4>Learn</H4>
@@ -347,10 +374,13 @@ function Engineering() {
         <H3 id="subheading 33">3rd iteration</H3>
         <H4>Design</H4>
         <P>To further improve <Strong>LFA performance</Strong>, particularly with respect to <Strong>signal intensity and target specificity</Strong>, it is necessary to employ an optimized Tas protein exhibiting enhanced DNA-binding fidelity. The currently utilized <Strong>TaTas RNP complex</Strong> demonstrates <Strong>off-target interactions</Strong>, resulting in false-positive signals. To fully demonstrate the flexibility and applicability of the assay, a <Strong>new TIGRNA guide</Strong> will be designed to specifically recognize <Strong><Em>Rickettsia</Em></Strong> <Strong>sp. genomic DNA amplicons</Strong> obtained from the fourth iteration of the <Strong>RPA workflow</Strong>.</P>
-        <P><Link href="]https://www.zotero.org/google-docs/?P7CVRC">[1\</Link>	<Link href="]https://www.zotero.org/google-docs/?P7CVRChttps://www.zotero.org/google-docs/?P7CVRC">[1\R. K. Daher, G. Stewart, M. Boissinot, and M. G. Bergeron, “Recombinase Polymerase Amplification for Diagnostic Applications,” <Em>Clin. Chem.</Em>, vol. 62, no. 7, pp. 947-958, July 2016, doi: 10.1373/clinchem.2015.245829.</Link>   </P>
-        <P><Link href="]https://www.zotero.org/google-docs/?P7CVRC">[2\</Link>	<Link href="]https://www.zotero.org/google-docs/?P7CVRChttps://www.zotero.org/google-docs/?P7CVRC">[2\M. Schwaiger and P. Cassinotti, “Development of a quantitative real-time RT-PCR assay with internal control for the laboratory detection of tick borne encephalitis virus (TBEV) RNA,” <Em>J. Clin. Virol.</Em>, vol. 27, no. 2, pp. 136-145, July 2003, doi: 10.1016/S1386-6532(02)00168-3.</Link>   </P>
-        <P><Link href="]https://www.zotero.org/google-docs/?P7CVRC">[3\</Link>	<Link href="]https://www.zotero.org/google-docs/?P7CVRChttps://www.zotero.org/google-docs/?P7CVRC">[3\J. Wang <Em>et al.</Em>, “Enhancement of a recombinase-aided amplification assay using betaine and pullulan,” <Em>Infect. Med.</Em>, vol. 1, no. 2, pp. 73-80, June 2022, doi: 10.1016/j.imj.2022.06.002.</Link>   </P>
-        <P><Link href="]https://www.zotero.org/google-docs/?P7CVRC">[4\</Link>	<Link href="]https://www.zotero.org/google-docs/?P7CVRChttps://www.zotero.org/google-docs/?P7CVRC">[4\G. Faure <Em>et al.</Em>, “TIGR-Tas: A family of modular RNA-guided DNA-targeting systems in prokaryotes and their viruses,” <Em>Science</Em>, vol. 388, no. 6746, p. eadv9789, May 2025, doi: 10.1126/science.adv9789.</Link> </P>
+        <H2 id="heading 6">References</H2>
+        <OL>
+        <LI id="reference-1">R. K. Daher, G. Stewart, M. Boissinot, and M. G. Bergeron, "Recombinase Polymerase Amplification for Diagnostic Applications," <Em>Clin. Chem.</Em>, vol. 62, no. 7, pp. 947–958, July 2016, doi: <Link href="https://doi.org/10.1373/clinchem.2015.245829">10.1373/clinchem.2015.245829</Link>.</LI>
+        <LI id="reference-2">M. Schwaiger and P. Cassinotti, "Development of a quantitative real-time RT-PCR assay with internal control for the laboratory detection of tick borne encephalitis virus (TBEV) RNA," <Em>J. Clin. Virol.</Em>, vol. 27, no. 2, pp. 136–145, July 2003, doi: <Link href="https://doi.org/10.1016/S1386-6532(02)00168-3">10.1016/S1386-6532(02)00168-3</Link>.</LI>
+        <LI id="reference-3">J. Wang <Em>et al.</Em>, "Enhancement of a recombinase-aided amplification assay using betaine and pullulan," <Em>Infect. Med.</Em>, vol. 1, no. 2, pp. 73–80, June 2022, doi: <Link href="https://doi.org/10.1016/j.imj.2022.06.002">10.1016/j.imj.2022.06.002</Link>.</LI>
+        <LI id="reference-4">G. Faure <Em>et al.</Em>, "TIGR-Tas: A family of modular RNA-guided DNA-targeting systems in prokaryotes and their viruses," <Em>Science</Em>, vol. 388, no. 6746, p. eadv9789, May 2025, doi: <Link href="https://doi.org/10.1126/science.adv9789">10.1126/science.adv9789</Link>.</LI>
+        </OL>
 
   </Paper>
   </div>
