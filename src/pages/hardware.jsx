@@ -63,8 +63,8 @@ function Hardware() {
 <UL>
 <LI>Designing a buildable electrophoresis power supply would make protein electrophoresis more accessible and affordable.  </LI>
 <LI>Choosing other electrode materials, such as gold-plated copper wire, could lower the unit's construction costs. .  </LI>
-<LI>Adding gel cooling for increased resolution.</LI>
-<LI>Alternative gel casting system designs could improve the usability of the device.  </LI>
+<LI>Adding gel cooling to increase resolution.</LI>
+<LI>An alternative gel casting system designs could improve the usability of the device.  </LI>
 <LI>Bonding spacers to one of the casting plates would shorten the gel preparation time.</LI>
 </UL>
 <P>	</P>
