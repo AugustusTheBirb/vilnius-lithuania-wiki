@@ -7,14 +7,14 @@ import Accordion from "../components/Accordion";
 import Paper from "../components/paper"
 import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
-import { fig2, fig3, tigr1, rpa_1, rpa_2, rpa_3, rpa_4, rpa_5_1, rpa_6, results_4, results_5, results_10, results_11, results_12, results_13, results_14ab, results_14c, results_14d, results_15a, results_15b, results_16, results_17, results_18, results_19, results_20, results_21, results_22a, results_22b, results_23, results_24a, results_24b, results_25a, results_25b, results_26a, results_26b, results_26c, results_27, results_28 } from "../static/images";
+import { header_results, fig2, fig3, tigr1, rpa_1, rpa_2, rpa_3, rpa_4, rpa_5_1, rpa_6, results_4, results_5, results_10, results_11, results_12, results_13, results_14ab, results_14c, results_14d, results_15a, results_15b, results_16, results_17, results_18, results_19, results_20, results_21, results_22a, results_22b, results_23, results_24a, results_24b, results_25a, results_25b, results_26a, results_26b, results_26c, results_27, results_28 } from "../static/images";
 function Results() {
   return(
   <>
   <Navigation />
   <AccessibilityWidget />
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
-  <Hero title="Results"/>
+  <Hero title="Results" bg_img={header_results}/>
   <Paper showSideNav={true}>
     <H2 id="heading 0">Introduction</H2>
 <P><Strong>Vilnius-Lithuania iGEM 2025</Strong> team set out on a challenging journey towards developing a <Strong>low-cost, on-site diagnostic</Strong> tool for detecting tick-borne pathogen DNA directly from the ticks. Aiming to support Lithuanian doctors, public health officials, scientists, and ultimately all nature-loving citizens of our home country, we engineered <Strong>IXPOSE</Strong> - a portable, lateral flow assay (LFA)-based <Strong>test device</Strong> designed to  drastically reduce the cost and turnaround time of <Strong>tick-borne disease surveillance</Strong>.</P>

@@ -4,7 +4,7 @@ import Footer from "../components/footer/Footer"
 import Hero from "../components/Hero"
 import Paper from "../components/paper"
 import React, { useState, useEffect } from "react";
-
+import { header_attribution } from "../static/images"
 function Attributions() {
   
   const [iframeHeight, setIframeHeight] = useState(0);
@@ -32,7 +32,7 @@ function Attributions() {
   <Navigation />
   <AccessibilityWidget />
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
-  <Hero title="Attributions"/>
+  <Hero title="Attributions" bg_img={header_attribution}/>
   <Paper showSideNav={false}>
   <iframe
   style={{ height: `${iframeHeight}px` }}
