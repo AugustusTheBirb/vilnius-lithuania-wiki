@@ -218,7 +218,7 @@ export const
     design_1 =`https://static.igem.wiki/teams/5780/design/design1.webp`,
     design_2 =`https://static.igem.wiki/teams/5780/design/bioinf1.webp`,
     tigr1=`https://static.igem.wiki/teams/5780/results/tigr1.webp`,
-    fig2=`https://static.igem.wiki/teams/5780/results/fig2.webp`,
+    fig2=`https://static.igem.wiki/teams/5780/results/fig2-fix.webp`,
     fig3=`https://static.igem.wiki/teams/5780/results/fig3.webp`,
     rpa_1=`https://static.igem.wiki/teams/5780/results/rpa-1.webp`,
     rpa_2=`https://static.igem.wiki/teams/5780/results/rpa-2.webp`,
