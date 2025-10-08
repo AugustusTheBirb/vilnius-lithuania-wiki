@@ -37,5 +37,9 @@ pages:
   artifacts:
     paths:
       - public
+    expire_in: 10 mins
+    exclude:
+      - public/**/*.map
+      - public/page-data/**/*.json
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
