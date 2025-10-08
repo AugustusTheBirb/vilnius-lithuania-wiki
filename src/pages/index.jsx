@@ -6,7 +6,7 @@ import Footer from "../components/footer/Footer"
 import Hero from "../components/Hero"
 import Paper from "../components/paper"
 import ScrollReveal from "../components/ScrollReveal"
-import { header_design,header_engineering, header_results, header_ihp, ixpose, landing_years,landing_lfa, landing_magnifying, landing_protein,landing_anim_7, landing_anim_1,landing_anim_2,landing_anim_3,landing_anim_4,landing_anim_5,landing_anim_6} from "../static/images"
+import { header_design,header_engineering, header_results, header_ihp, ixpose, landing_years,landing_lfa, landing_magnifying, landing_protein,landing_anim_7, landing_anim_1,landing_anim_2,landing_anim_3,landing_anim_4,landing_anim_5,landing_anim_6, header_software} from "../static/images"
 import AnimatedPath from "../components/AnimatedPath"
 import { navigate } from "gatsby"
 const IndexPage = () => {
@@ -40,15 +40,18 @@ const IndexPage = () => {
     </svg>
   );
 
-  const Card = ({color, text, textCol="text-igem-white", to=""}) => {
+  const Card = ({src, text, textCol="text-igem-white", to=""}) => {
     return (<div style={{
-      // backgroundImage: `url(${src})`
-      backgroundColor: color
-    }} 
+      backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${src})`,
+      backgroundSize: 'cover',
+      backgroundPosition: 'center',
+      backgroundRepeat: 'no-repeat'
+      //backgroundColor: color
+    }}
     onClick={() => navigate(to)}
-    className="flex cursor-pointer justify-center font-bold hover:scale-105 
+    className="flex cursor-pointer justify-center font-bold hover:scale-105
     transition-transform  items-center p-4 aspect-square rounded-full w-full">
-      <p className={`text-md md:text-xl ${textCol}`}>{text}</p>
+      <p className={`text-md rounded-md  md:text-xl ${textCol}`}>{text}</p>
     </div>)
   }
 
@@ -232,13 +235,13 @@ const IndexPage = () => {
         <h1 className="font-bold p-4  text-[2.5rem] leading-tight text-center">Our Mission</h1>
         <p className="max-w-200 mb-16 text-xl md:text-2xl text-center">Our mission is to create a tool that would <strong>facilitate scientists' collection of statistics on tick-borne diseases</strong>, which would enable the <strong>planning of national public health strategies</strong> and <strong>better inform investment in diagnostics and treatment</strong></p>  
         <div className="grid-rows-2 md:grid-rows-1 grid grid-cols-3 md:grid-cols-5 gap-4 ">
-          <Card color="var(--color-igem-dblue)" to="design" text="Design"></Card>
-          <Card color="var(--color-igem-blue)" to="engineering" text="Engineering"></Card>
-          <Card color="var(--color-igem-white)" to="results" textCol="text-igem-black" text="Results"></Card>
+          <Card src={header_design} to="design" text="Design"></Card>
+          <Card src={header_engineering} to="engineering" text="Engineering"></Card>
+          <Card src={header_results} to="results" text="Results"></Card>
           <div className="col-span-3 md:col-span-2 grid grid-cols-[1fr_2fr_2fr_1fr] md:grid-cols-2 gap-4">
             <div className="w-full md:hidden"></div>
-            <Card color="var(--color-igem-red)" to="human-practices" text="IHP"></Card>
-            <Card color="var(--color-igem-dred)" to="software" text="Software"></Card>
+            <Card src={header_ihp} to="human-practices" text="IHP"></Card>
+            <Card src={header_software} to="software" text="Software"></Card>
             <div className="w-full md:hidden"></div>
           </div>
         </div>
