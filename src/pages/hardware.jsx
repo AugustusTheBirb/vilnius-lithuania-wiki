@@ -67,7 +67,7 @@ function Hardware() {
 <P>Our hardware serves as a starting point for other iGEM teams to develop vertical electrophoresis systems. Due to makeshift vertical electrophoresis systems being a relatively unexplored field, there are a lot of improvements that could be made:</P>
 <UL>
 <LI>Designing a buildable electrophoresis power supply would make protein electrophoresis more accessible and affordable.  </LI>
-<LI>Other electrode materials, such as gold-plated copper wire, could lower the unit's construction costs. .  </LI>
+<LI>Other electrode materials, such as gold-plated copper wire, could lower the unit's construction costs.</LI>
 <LI>Gel cooling could be added for increased resolution.  </LI>
 <LI>Alternative gel casting system designs could improve the usability of the device.  </LI>
 <LI>Bonding spacers to one of the casting plates would shorten the gel preparation time.</LI>

@@ -161,12 +161,12 @@ const IndexPage = () => {
         </ScrollReveal>
       </div>
       <WaveDivider color="white"/>
-      <div className="w-full gap-2 px-2 md:gap-16 md:px-16  bg-igem-white grid grid-cols1 md:grid-cols-2 text-center justify-center py-8 items-center text-base !text-igem-white">
+      <div className="w-full items-center gap-2 px-2 md:gap-16 md:px-16  bg-igem-white grid grid-cols1 md:grid-cols-2 text-center justify-center py-8 text-base !text-igem-white">
         <div className="max-w-140 ">
           <p className="!text-xl mx-auto md:!text-2xl align-bottom flex-1 text-igem-black">The tick <span className="text-igem-dred italic">Ixodes ricinus</span>, once active only seasonally, has become a year-round threat in temperate regions as its range and activity expand due to climate change</p>
         </div>
-        <div className=" w-full md:w-[50vw] h-120">
-          <img className="max-h-100 mx-auto w-full object-contain translate-x-4" src={landing_years} alt="" />
+        <div className="flex justify-center max-w-200 w-full h-120">
+          <img className="max-h-100 my-auto mx-auto w-full object-contain translate-x-4" src={landing_years} alt="" />
         </div>
       </div>
       <WaveDivider color="black" />
