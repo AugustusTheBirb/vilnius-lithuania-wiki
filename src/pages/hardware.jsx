@@ -8,6 +8,7 @@ import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
 import { header_hardware } from "../static/images";
 import Accordion from "../components/Accordion";
+import { hardware_20251006_115428, hardware_img_4099 } from "../static/images";
 function Hardware() {
   const PdfEmbed = React.lazy(() => import("../components/PdfEmbed"));
   
@@ -18,9 +19,9 @@ function Hardware() {
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
   <Hero title="Hardware" bg_img={header_hardware}/>
   <Paper showSideNav={true}><H2 id="heading 0">Introduction</H2>
-<P>The idea for our hardware project originated from the need for increased protein electrophoresis throughput during our experiments. Although vertical electrophoresis is not a novel technology, commercial vertical electrophoresis units are still expensive, costing hundreds of euros from suppliers. Having observed that there are no open-source alternatives, we decided to address this problem. Our team has designed and built a low-cost system for casting polyacrylamide gels and a vertical electrophoresis chamber for running them as shown in <Strong>Fig. 1</Strong>.</P>
-<Figure images={[]} caption="Pictures of the gel casting system and vertical electrophoresis chamber" figNumber={1}></Figure>
-<P>20251006 and 4099 pics here caption: “Pictures of the gel casting system and vertical electrophoresis chamber”</P>
+<P>The idea for our hardware project originated from the need for increased protein electrophoresis throughput during our experiments. Although vertical electrophoresis is not a novel technology, commercial vertical electrophoresis units are still expensive, costing hundreds of euros from suppliers. Having observed that there are no open-source alternatives, we decided to address this problem. Our team has designed and built a low-cost system for casting polyacrylamide gels and a vertical electrophoresis chamber for running them as shown in <Strong>Fig. 1</Strong> and <Strong>Fig. 2</Strong>.</P>
+  <Figure images={[hardware_20251006_115428]} caption="Picture of the gel casting system" figNumber={1} className="flex-1"></Figure>
+  <Figure images={[hardware_img_4099]} caption="Picture of the vertical electrophoresis chamber" figNumber={2} className="flex-1"></Figure>
 <H2 id="heading 1">Design Considerations</H2>
 <P>Our primary priorities for the system were: cost, material availability, and ease of construction. Cost and availability were improved by repurposing materials used for other functions. For example, platinum laser welding wire was used as a substitute for platinum electrode wire. To simplify construction, we used 3D printing. This allows us to easily create complex geometries that would be difficult to create manually. Unfortunately, since the most common method of printing is prone to microscopic cracks between layers, prints can absorb liquid if they are submerged for a prolonged period. This would cause problems for the submerged part of the electrophoresis chamber. Still, it can be remedied by adding a waterproof coating to the part or by remelting the surface of the print with a compatible solvent.</P>
 <H2 id="heading 2">Required Tools</H2>
@@ -31,7 +32,7 @@ function Hardware() {
 <LI>Drill or a soldering iron.  </LI>
 <LI>Utility knife.</LI>
 </UL>
-<P>Access to a laser cutter is optional, but it can cut acrylic more quickly and precisely than by hand. Therefore, drastically reducing the fabrication time and improving part quality.</P>
+<P>Access to a laser cutter is optional, but it can cut acrylic faster and more precisely than by hand, thereby drastically reducing the fabrication time and improving part quality.</P>
 <H2 id="heading 3">Bill of Materials</H2>
 <TableWrapper>
 <Table>
@@ -79,21 +80,40 @@ function Hardware() {
   </Suspense>
 <Accordion>
   <div className="w-full" title="3D Models">
-  <P><Link href="https://static.igem.wiki/teams/5780/hardware/gel-casting-stand.glb">Gel casting stand 3D model</Link>  </P>
-  <P><Link href="https://static.igem.wiki/teams/5780/hardware/electrophoresis-inner-core.glb">Inner electrophoresis chamber 3D model</Link></P>
+    <TableWrapper>
+      <Table>
+        <THead>
+          <TR><TH>Name</TH><TH>Description</TH></TR>
+        </THead>
+        <TBody>
+          <TR><TD><Link href="https://static.igem.wiki/teams/5780/hardware/gel-casting-stand.glb">Gel casting stand 3D model</Link></TD><TD>3D model file for the gel casting stand</TD></TR>
+          <TR><TD><Link href="https://static.igem.wiki/teams/5780/hardware/electrophoresis-inner-core.glb">Inner electrophoresis chamber 3D model</Link></TD><TD>3D model file for the inner electrophoresis chamber</TD></TR>
+        </TBody>
+      </Table>
+    </TableWrapper>
   </div>
   <div className="w-full" title="Templates">
-    <P><Link href="https://static.igem.wiki/teams/5780/hardware/all-acrylic-parts.svg">All acrylic parts template</Link>  </P>
-    <P><Link href="https://static.igem.wiki/teams/5780/hardware/casting-base.svg">Casting base template</Link>  </P>
-    <P><Link href="https://static.igem.wiki/teams/5780/hardware/casting-plates.svg">Casting plates template</Link>  </P>
-    <P><Link href="https://static.igem.wiki/teams/5780/hardware/casting-base.svg">Casting base seal template</Link>  </P>
-    <P><Link href="https://static.igem.wiki/teams/5780/hardware/spacers-and-combs.svg">Spacers and combs template</Link>  </P>
-    <P><Link href="https://static.igem.wiki/teams/5780/hardware/electrophoresis-chamber-1.svg">Electrophoresis chamber template 1</Link>   </P>
-    <P><Link href="https://static.igem.wiki/teams/5780/hardware/electrophoresis-chamber-2.svg">Electrophoresis chamber template 2</Link>  </P>
-    <P><Link href="https://static.igem.wiki/teams/5780/hardware/electrophoresis-chamber-3.svg">Electrophoresis chamber template 3</Link>  </P>
-    <P><Link href="https://static.igem.wiki/teams/5780/hardware/electrophoresis-lid-1.svg">Electrophoresis lid template 1</Link>  </P>
-    <P><Link href="https://static.igem.wiki/teams/5780/hardware/electrophoresis-lid-2.svg">Electrophoresis lid template 2</Link>  </P>
-    <P><Link href="https://static.igem.wiki/teams/5780/hardware/inner-chamber-seals.svg">Inner chamber seals template</Link>  </P>
+    <P>These templates can be either be printed and cut out with with a coping saw or used with a laser cutter.</P>
+    <TableWrapper>
+      <Table>
+        <THead>
+          <TR><TH>Name</TH><TH>Description</TH></TR>
+        </THead>
+        <TBody>
+          <TR><TD><Link href="https://static.igem.wiki/teams/5780/hardware/all-acrylic-parts.svg">All acrylic parts template</Link></TD><TD>Template for all of the acrylic parts used in the hardware, arranged to fit on 50cm x 50cm square sheet</TD></TR>
+          <TR><TD><Link href="https://static.igem.wiki/teams/5780/hardware/casting-base.svg">Casting base template</Link></TD><TD>Template for baseplate of the gel casting system</TD></TR>
+          <TR><TD><Link href="https://static.igem.wiki/teams/5780/hardware/casting-plates.svg">Casting plates template</Link></TD><TD>Template for the plates that press the gel form together</TD></TR>
+          <TR><TD><Link href="https://static.igem.wiki/teams/5780/hardware/casting-base-seal.svg">Casting base seal template</Link></TD><TD>Template for the rubber casting base seal</TD></TR>
+          <TR><TD><Link href="https://static.igem.wiki/teams/5780/hardware/spacers-and-combs.svg">Spacers and combs template</Link></TD><TD>Template for spacers and combs,includes both 8-well and 15-well combs</TD></TR>
+          <TR><TD><Link href="https://static.igem.wiki/teams/5780/hardware/electrophoresis-chamber-1.svg">Electrophoresis chamber template 1</Link></TD><TD>Template for electrophoresis chamber walls</TD></TR>
+          <TR><TD><Link href="https://static.igem.wiki/teams/5780/hardware/electrophoresis-chamber-2.svg">Electrophoresis chamber template 2</Link></TD><TD>Second template for electrophoresis chamber walls</TD></TR>
+          <TR><TD><Link href="https://static.igem.wiki/teams/5780/hardware/electrophoresis-chamber-3.svg">Electrophoresis chamber template 3</Link></TD><TD>Template for the bottom of the electrophoresis chamber</TD></TR>
+          <TR><TD><Link href="https://static.igem.wiki/teams/5780/hardware/electrophoresis-lid-1.svg">Electrophoresis lid template 1</Link></TD><TD>Template for the first half of the electrophoresis lid</TD></TR>
+          <TR><TD><Link href="https://static.igem.wiki/teams/5780/hardware/electrophoresis-lid-2.svg">Electrophoresis lid template 2</Link></TD><TD>Template for the second half of the electrophoresis lid</TD></TR>
+          <TR><TD><Link href="https://static.igem.wiki/teams/5780/hardware/inner-chamber-seals.svg">Inner chamber seals template</Link></TD><TD>Template for the seals that isolate the two buffer chambers</TD></TR>
+        </TBody>
+      </Table>
+    </TableWrapper>
   </div>
 </Accordion>
 
