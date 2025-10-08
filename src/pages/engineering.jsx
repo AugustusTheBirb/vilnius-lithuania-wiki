@@ -49,9 +49,9 @@ function Engineering() {
         <P>In the initial step in developing our RPA-based detection assay for <Em>Borrelia</Em> pathogens, we designed <Strong>twenty-seven primer pairs</Strong> (see <Link href="?tab=t.gd15wiq1d8np">Results</Link>). Primer design was conducted through a comparative analysis of 15 genomes from four different <Em>Borrelia</Em> species, enabling the identification of conserved target regions suitable for amplification. </P>
         <P>Three genetic loci were selected based on the most conserved regions:</P>
         <UL>
-        <LI><Strong>Elongation factor Tu (<Em>tuf</Em>)</Strong>: One primer pair targeting a single sequence.  </LI>
+        <LI><Strong>Elongation factor Tu gene (<Em>tuf</Em>)</Strong>: One primer pair targeting a single sequence.  </LI>
         <LI><Strong>Flagellar basal-body rod protein gene (<Em>flgG</Em>)</Strong>: Twenty-two primer pairs designed against four slightly different target sequence variants.  </LI>
-        <LI><Strong>30S ribosomal protein S13 (<Em>rpsM</Em>)</Strong>: Four primer pairs targeting one sequence.</LI>
+        <LI><Strong>30S ribosomal protein S13 gene (<Em>rpsM</Em>)</Strong>: Four primer pairs targeting one sequence.</LI>
         </UL>
         <CyclePart cycle="build_test"><H4>Build and test</H4></CyclePart>
         <P>First, we performed RPA reactions according to the manufacturer's protocol. However, <Strong>no detectable amplification was obtained</Strong> for any of the primer pairs tested. To resolve this, we tried to optimize the reaction conditions and evaluated each primer pair under different RPA settings:</P>

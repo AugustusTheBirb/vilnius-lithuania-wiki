@@ -34,7 +34,7 @@ function Results() {
 <Figure src={fig3} alt="Part of a multiple sequence alignment of <Em>Rickettsia</Em> genomes. The highlighted box shows variability across the four species shown" caption="Part of a multiple sequence alignment of <Em>Rickettsia</Em> genomes. The highlighted box shows variability across the four species shown" figNumber={3} />
 <P>For a complete list of generated primers, see <Link href="https://2025.igem.wiki/vilnius-lithuania/materials/"><Strong>Materials</Strong></Link> section.</P>
 <H2 id="heading 2">Recombinase Polymerase Amplification</H2>
-<H3 id="subheading 0">Borrelia Detection</H3>
+<H3 id="subheading 0"><Em>Borrelia</Em> Detection</H3>
 <P>According to the first primer design strategy, 27 primer pairs targeting either <Em><Strong>tuf,</Strong> <Strong>flgG</Strong>,</Em> and <Em><Strong>rpsM</Strong></Em> genes were tested under a range of reaction conditions, including different template/polymerase concentrations, temperatures, and pAll_Targets template forms (circular or linearized plasmid). Despite this systematic optimization effort, <Strong>no detectable amplification</Strong> was obtained for any primer pair tested.</P>
 <P>All primer pair variants used in these RPA reactions are shown in the table below.</P> 
 <Accordion>
@@ -89,7 +89,7 @@ function Results() {
 </TableWrapper>
 
 </Accordion>
-<H3 id="subheading 1">Rickettsia Differentiation</H3>
+<H3 id="subheading 1"><Em>Rickettsia</Em> Differentiation</H3>
 <P>For <Em>Rickettsia</Em> spp., the goal was to design primers capable of amplifying conserved <Strong>species-specific target sequences</Strong> within each genome. To accomplish this, four <Em>Rickettsia</Em> species (<Em>R. slovaca, R. japonica, R. helvetica, R. monacensis</Em>) were selected for primer design targeting three loci (<Em><Strong>nuoG</Strong></Em>, <Em><Strong>virB6</Strong></Em>, <Em><Strong>ruvC</Strong></Em>).</P>
 <P>Since the previous 1-hour reactions with <Em>Borrelia</Em> template and primer pairs produced non-specific amplification products, a 40-minute reaction time was selected for subsequent experiments. Testing <Em>Rickettsia</Em> target sequences with representative primer pairs showed clear amplification differences between loci, but non-specific products were also observed (<Strong>Fig. 7</Strong>):</P>
 <UL>
