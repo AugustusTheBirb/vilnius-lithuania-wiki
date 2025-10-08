@@ -114,55 +114,55 @@ function Materials() {
 <TR><TH>Primer name</TH><TH>Sequence (5’ → 3’)</TH><TH>Purpose</TH></TR>
 </THead>
 <TBody>
-<TR><TD>FlgGTarget1-1FWD</TD><TD>ATG ACC CAT CTC TAG TAT ATG CAT AAG TTC CAT CAG GTA GA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget1-1REV</TD><TD>CAA TCC ACA AAT TTA CTC ACT GAC GTT GCC ATT GAA GGA GA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget1-2FWD</TD><TD>AAT GAC CCA TCT CTA GTA TAT GCA TAA GTT CCA TCA GGT AGA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget1-2REV</TD><TD>AAT CCA CAA ATT TAC TCA CTG ACG TTG CCA TTG AAG GAG A</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget2-1FWD</TD><TD>ATG ACC CAT CTC TAG TAT ATG CAT AAG TTC CAT CAG GTA GAA GAA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget2-1REV</TD><TD>CAA TCC ACA AAT TTA CTC ACT GAC GTT GCC ATT GAA G</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget2-2FWD</TD><TD>AAT GAC CCA TCT CTA GTA TAT GCA TAA GTT CCA TCA GGT AGA AGA A</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget2-2REV</TD><TD>AAT GCA ATC CAC AAA TTT ACT CAC TGA CGT TGC CAT TGA AG</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget2-3FWD</TD><TD>CCC ATC TCT AGT ATA TGC ATA AGT TCC ATC AGG TAG AAG AA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget2-3REV</TD><TD>AAA TGC AAT CCA CAA ATT TAC TCA CTG ACG TTG CCA TTG AAG</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget2-4FWD</TD><TD>ACC CAT CTC TAG TAT ATG CAT AAG TTC CAT CAG GTA GAA GAA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget2-4REV</TD><TD>ATG CAA TCC ACA AAT TTA CTC ACT GAC GTT GCC ATT GAA G</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget2-5FWD</TD><TD>GAC CCA TCT CTA GTA TAT GCA TAA GTT CCA TCA GGT AGA AGA A</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget2-5REV</TD><TD>TGC AAT CCA CAA ATT TAC TCA CTG ACG TTG CCA TTG AAG</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget3-1FWD</TD><TD>ATG ACC CAT CTC TAG TAT ATG CAT AAG TTC CAT CAG GTA GAA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget3-1REV</TD><TD>CAA TCC ACA AAT TTA CTC ACT GAC GTT GCC ATT GAA GGA G</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget3-2FWD</TD><TD>AAT GAC CCA TCT CTA GTA TAT GCA TAA GTT CCA TCA GGT AGA A</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget3-2REV</TD><TD>AAT CCA CAA ATT TAC TCA CTG ACG TTG CCA TTG AAG GAG</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget4-1FWD</TD><TD>ATG ACC CAT CTC TAG TAT ATG CAT AAG TTC CAT CAG GTA GAA G</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget4-1REV</TD><TD>CAA TCC ACA AAT TTA CTC ACT GAC GTT GCC ATT GAA GGA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget4-2FWD</TD><TD>ACC CAT CTC TAG TAT ATG CAT AAG TTC CAT CAG GTA GAA G</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget4-2REV</TD><TD>ATG CAA TCC ACA AAT TTA CTC ACT GAC GTT GCC ATT GAA GGA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget4-3FWD</TD><TD>GAC CCA TCT CTA GTA TAT GCA TAA GTT CCA TCA GGT AGA AG</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget4-3REV</TD><TD>TGC AAT CCA CAA ATT TAC TCA CTG ACG TTG CCA TTG AAG GA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget4-4FWD</TD><TD>TGA CCC ATC TCT AGT ATA TGC ATA AGT TCC ATC AGG TAG AAG</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>FlgGTarget4-4REV</TD><TD>GCA ATC CAC AAA TTT ACT CAC TGA CGT TGC CAT TGA AGG A</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment.</TD></TR>
-<TR><TD>EfTuTarget1FWD</TD><TD>AAC CGA TGT TAC TGG AGT TGT TGC TTT AGA GGG C</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>tuf</Em> gene fragment.</TD></TR>
-<TR><TD>EfTuTarget1REV</TD><TD>CAT AGC TAT TGA AGA GAT CAG CTC AAC AAT AAT ATC AAC ATT ATC ACC</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>tuf</Em> gene fragment.</TD></TR>
-<TR><TD>30S-S13Target1FWD</TD><TD>AAA TGG CTA GAA TAT CGG GAA TAG ATT TAC CAA ATA A</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>rpsM</Em> gene fragment.</TD></TR>
-<TR><TD>30S-S13Target1REV</TD><TD>ACT TCC AAA GCT CTT GTT CTA CCT ATA CCA TAA ATA GAA GTA AGA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>rpsM</Em> gene fragment.</TD></TR>
-<TR><TD>30S-S13Target2FWD</TD><TD>TAA AAT GGC TAG AAT ATC GGG AAT AGA TTT ACC AAA TAA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>rpsM</Em> gene fragment.</TD></TR>
-<TR><TD>30S-S13Target2REV</TD><TD>TTC CAA AGC TCT TGT TCT ACC TAT ACC ATA AAT AGA AGT AAG A</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>rpsM</Em> gene fragment.</TD></TR>
-<TR><TD>30S-S13Target3FWD</TD><TD>ATA AAA TGG CTA GAA TAT CGG GAA TAG ATT TAC CAA ATA A</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>rpsM</Em> gene fragment.</TD></TR>
-<TR><TD>30S-S13Target3REV</TD><TD>TCC AAA GCT CTT GTT CTA CCT ATA CCA TAA ATA GAA GTA AGA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>rpsM</Em> gene fragment.</TD></TR>
-<TR><TD>Borrelia RecA FWD <ScrollLink to={"reference-1"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[1]</ScrollLink></TD><TD>ATTGTATTAGATGAAGCTCTTGGCATTGGTGGA</TD><TD>Isothermal amplification of <Em>Borrelia burgdorferi recA</Em> gene fragment.</TD></TR>
-<TR><TD>Borrelia RecA REV <ScrollLink to={"reference-1"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[1]</ScrollLink></TD><TD>AATAGGATCGAGATCAAGTTCTGCTTCAATA</TD><TD>Isothermal amplification of <Em>Borrelia burgdorferi recA</Em> gene fragment.</TD></TR>
-<TR><TD><Em>flaB</Em> FWD 1</TD><TD>CAA AGA GCA AAT TTA GGT GCT TTC CAA AAT</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flaB</Em> gene fragment.</TD></TR>
-<TR><TD><Em>flaB</Em> REV 1</TD><TD>ATC TGT CAT TGT AGC ATC TTT TAT TTG AGC</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flaB</Em> gene fragment.</TD></TR>
-<TR><TD><Em>flaB</Em> FWD 2</TD><TD>GTG ATC AAA GAG CAA ATT TAG GTG CTT TCC</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flaB</Em> gene fragment.</TD></TR>
-<TR><TD><Em>flaB</Em> REV 2</TD><TD>CAT CTG TCA TTG TAG CAT CTT TTA TTT GAG</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flaB</Em> gene fragment.</TD></TR>
-<TR><TD><Em>flaB</Em> FWD 3</TD><TD>TAA GTG ATC AAA GAG CAA ATT TAG GTG CTT</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flaB</Em> gene fragment.</TD></TR>
-<TR><TD><Em>flaB</Em> REV 3</TD><TD>CTC ATC TGT CAT TGT AGC ATC TTT TAT TTG</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flaB</Em> gene fragment.</TD></TR>
-<TR><TD>Ric Fw 1-1</TD><TD>TTA TAG TAG GTG ACG GTG TAT ATG CAA GAG ATG A</TD><TD>Isothermal amplification of <Em>Rickettsia</Em> spp<Em>.</Em> <Em>nuoG</Em> gene fragment.</TD></TR>
-<TR><TD>Ric Rv 1-1</TD><TD>AGC CCC TGC ATC TCC GTG ATG TCC TTG ATA</TD><TD>Isothermal amplification of <Em>Rickettsia</Em> spp<Em>.</Em> <Em>nuoG</Em> gene fragment.</TD></TR>
-<TR><TD>Ric Rv 1-2</TD><TD>AGC ACC TGA ATC CCC GTG ATG CCT TGA TA</TD><TD>Isothermal amplification of <Em>Rickettsia</Em> spp<Em>.</Em> <Em>nuoG</Em> gene fragment.</TD></TR>
-<TR><TD>Ric Fw 2-1</TD><TD>CAA ATG AAT AGA CCG CTA AGT TAT GTG GCT</TD><TD>Isothermal amplification of <Em>Rickettsia</Em> spp<Em>.</Em> <Em>virB6</Em> gene fragment.</TD></TR>
-<TR><TD>Ric Rv 2-1</TD><TD>GAA TCT ATA CCG TAT TTT CTC TTA ACC TCA</TD><TD>Isothermal amplification of <Em>Rickettsia</Em> spp<Em>.</Em> <Em>virB6</Em> gene fragment.</TD></TR>
-<TR><TD>Ric Fw 3-1</TD><TD>GAT AGT ACT TGG GAT TGA TCC GGC ACT TGG</TD><TD>Isothermal amplification of <Em>Rickettsia</Em> spp<Em>.</Em> <Em>ruvC</Em> gene fragment.</TD></TR>
-<TR><TD>Ric Rv 3-1</TD><TD>CGA TCA GCG ACA TCA TCG CCC CTC TAG CAT ATC C</TD><TD>Isothermal amplification of <Em>Rickettsia</Em> spp<Em>.</Em> <Em>ruvC</Em> gene fragment.</TD></TR>
+<TR><TD>FlgGTarget1-1FWD</TD><TD>ATG ACC CAT CTC TAG TAT ATG CAT AAG TTC CAT CAG GTA GA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget1-1REV</TD><TD>CAA TCC ACA AAT TTA CTC ACT GAC GTT GCC ATT GAA GGA GA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget1-2FWD</TD><TD>AAT GAC CCA TCT CTA GTA TAT GCA TAA GTT CCA TCA GGT AGA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget1-2REV</TD><TD>AAT CCA CAA ATT TAC TCA CTG ACG TTG CCA TTG AAG GAG A</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget2-1FWD</TD><TD>ATG ACC CAT CTC TAG TAT ATG CAT AAG TTC CAT CAG GTA GAA GAA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget2-1REV</TD><TD>CAA TCC ACA AAT TTA CTC ACT GAC GTT GCC ATT GAA G</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget2-2FWD</TD><TD>AAT GAC CCA TCT CTA GTA TAT GCA TAA GTT CCA TCA GGT AGA AGA A</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget2-2REV</TD><TD>AAT GCA ATC CAC AAA TTT ACT CAC TGA CGT TGC CAT TGA AG</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget2-3FWD</TD><TD>CCC ATC TCT AGT ATA TGC ATA AGT TCC ATC AGG TAG AAG AA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget2-3REV</TD><TD>AAA TGC AAT CCA CAA ATT TAC TCA CTG ACG TTG CCA TTG AAG</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget2-4FWD</TD><TD>ACC CAT CTC TAG TAT ATG CAT AAG TTC CAT CAG GTA GAA GAA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget2-4REV</TD><TD>ATG CAA TCC ACA AAT TTA CTC ACT GAC GTT GCC ATT GAA G</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget2-5FWD</TD><TD>GAC CCA TCT CTA GTA TAT GCA TAA GTT CCA TCA GGT AGA AGA A</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget2-5REV</TD><TD>TGC AAT CCA CAA ATT TAC TCA CTG ACG TTG CCA TTG AAG</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget3-1FWD</TD><TD>ATG ACC CAT CTC TAG TAT ATG CAT AAG TTC CAT CAG GTA GAA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget3-1REV</TD><TD>CAA TCC ACA AAT TTA CTC ACT GAC GTT GCC ATT GAA GGA G</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget3-2FWD</TD><TD>AAT GAC CCA TCT CTA GTA TAT GCA TAA GTT CCA TCA GGT AGA A</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget3-2REV</TD><TD>AAT CCA CAA ATT TAC TCA CTG ACG TTG CCA TTG AAG GAG</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget4-1FWD</TD><TD>ATG ACC CAT CTC TAG TAT ATG CAT AAG TTC CAT CAG GTA GAA G</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget4-1REV</TD><TD>CAA TCC ACA AAT TTA CTC ACT GAC GTT GCC ATT GAA GGA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget4-2FWD</TD><TD>ACC CAT CTC TAG TAT ATG CAT AAG TTC CAT CAG GTA GAA G</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget4-2REV</TD><TD>ATG CAA TCC ACA AAT TTA CTC ACT GAC GTT GCC ATT GAA GGA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget4-3FWD</TD><TD>GAC CCA TCT CTA GTA TAT GCA TAA GTT CCA TCA GGT AGA AG</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget4-3REV</TD><TD>TGC AAT CCA CAA ATT TAC TCA CTG ACG TTG CCA TTG AAG GA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget4-4FWD</TD><TD>TGA CCC ATC TCT AGT ATA TGC ATA AGT TCC ATC AGG TAG AAG</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>FlgGTarget4-4REV</TD><TD>GCA ATC CAC AAA TTT ACT CAC TGA CGT TGC CAT TGA AGG A</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flgG</Em> gene fragment</TD></TR>
+<TR><TD>EfTuTarget1FWD</TD><TD>AAC CGA TGT TAC TGG AGT TGT TGC TTT AGA GGG C</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>tuf</Em> gene fragment</TD></TR>
+<TR><TD>EfTuTarget1REV</TD><TD>CAT AGC TAT TGA AGA GAT CAG CTC AAC AAT AAT ATC AAC ATT ATC ACC</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>tuf</Em> gene fragment</TD></TR>
+<TR><TD>30S-S13Target1FWD</TD><TD>AAA TGG CTA GAA TAT CGG GAA TAG ATT TAC CAA ATA A</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>rpsM</Em> gene fragment</TD></TR>
+<TR><TD>30S-S13Target1REV</TD><TD>ACT TCC AAA GCT CTT GTT CTA CCT ATA CCA TAA ATA GAA GTA AGA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>rpsM</Em> gene fragment</TD></TR>
+<TR><TD>30S-S13Target2FWD</TD><TD>TAA AAT GGC TAG AAT ATC GGG AAT AGA TTT ACC AAA TAA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>rpsM</Em> gene fragment</TD></TR>
+<TR><TD>30S-S13Target2REV</TD><TD>TTC CAA AGC TCT TGT TCT ACC TAT ACC ATA AAT AGA AGT AAG A</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>rpsM</Em> gene fragment</TD></TR>
+<TR><TD>30S-S13Target3FWD</TD><TD>ATA AAA TGG CTA GAA TAT CGG GAA TAG ATT TAC CAA ATA A</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>rpsM</Em> gene fragment</TD></TR>
+<TR><TD>30S-S13Target3REV</TD><TD>TCC AAA GCT CTT GTT CTA CCT ATA CCA TAA ATA GAA GTA AGA</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>rpsM</Em> gene fragment</TD></TR>
+<TR><TD>Borrelia RecA FWD <ScrollLink to={"reference-1"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[1]</ScrollLink></TD><TD>ATTGTATTAGATGAAGCTCTTGGCATTGGTGGA</TD><TD>Isothermal amplification of <Em>Borrelia burgdorferi recA</Em> gene fragment</TD></TR>
+<TR><TD>Borrelia RecA REV <ScrollLink to={"reference-1"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[1]</ScrollLink></TD><TD>AATAGGATCGAGATCAAGTTCTGCTTCAATA</TD><TD>Isothermal amplification of <Em>Borrelia burgdorferi recA</Em> gene fragment</TD></TR>
+<TR><TD><Em>flaB</Em> FWD 1</TD><TD>CAA AGA GCA AAT TTA GGT GCT TTC CAA AAT</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flaB</Em> gene fragment</TD></TR>
+<TR><TD><Em>flaB</Em> REV 1</TD><TD>ATC TGT CAT TGT AGC ATC TTT TAT TTG AGC</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flaB</Em> gene fragment</TD></TR>
+<TR><TD><Em>flaB</Em> FWD 2</TD><TD>GTG ATC AAA GAG CAA ATT TAG GTG CTT TCC</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flaB</Em> gene fragment</TD></TR>
+<TR><TD><Em>flaB</Em> REV 2</TD><TD>CAT CTG TCA TTG TAG CAT CTT TTA TTT GAG</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flaB</Em> gene fragment</TD></TR>
+<TR><TD><Em>flaB</Em> FWD 3</TD><TD>TAA GTG ATC AAA GAG CAA ATT TAG GTG CTT</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flaB</Em> gene fragment</TD></TR>
+<TR><TD><Em>flaB</Em> REV 3</TD><TD>CTC ATC TGT CAT TGT AGC ATC TTT TAT TTG</TD><TD>Isothermal amplification of <Em>Borrelia</Em> spp<Em>.</Em> <Em>flaB</Em> gene fragment</TD></TR>
+<TR><TD>Ric Fw 1-1</TD><TD>TTA TAG TAG GTG ACG GTG TAT ATG CAA GAG ATG A</TD><TD>Isothermal amplification of <Em>Rickettsia</Em> spp<Em>.</Em> <Em>nuoG</Em> gene fragment</TD></TR>
+<TR><TD>Ric Rv 1-1</TD><TD>AGC CCC TGC ATC TCC GTG ATG TCC TTG ATA</TD><TD>Isothermal amplification of <Em>Rickettsia</Em> spp<Em>.</Em> <Em>nuoG</Em> gene fragment</TD></TR>
+<TR><TD>Ric Rv 1-2</TD><TD>AGC ACC TGA ATC CCC GTG ATG CCT TGA TA</TD><TD>Isothermal amplification of <Em>Rickettsia</Em> spp<Em>.</Em> <Em>nuoG</Em> gene fragment</TD></TR>
+<TR><TD>Ric Fw 2-1</TD><TD>CAA ATG AAT AGA CCG CTA AGT TAT GTG GCT</TD><TD>Isothermal amplification of <Em>Rickettsia</Em> spp<Em>.</Em> <Em>virB6</Em> gene fragment</TD></TR>
+<TR><TD>Ric Rv 2-1</TD><TD>GAA TCT ATA CCG TAT TTT CTC TTA ACC TCA</TD><TD>Isothermal amplification of <Em>Rickettsia</Em> spp<Em>.</Em> <Em>virB6</Em> gene fragment</TD></TR>
+<TR><TD>Ric Fw 3-1</TD><TD>GAT AGT ACT TGG GAT TGA TCC GGC ACT TGG</TD><TD>Isothermal amplification of <Em>Rickettsia</Em> spp<Em>.</Em> <Em>ruvC</Em> gene fragment</TD></TR>
+<TR><TD>Ric Rv 3-1</TD><TD>CGA TCA GCG ACA TCA TCG CCC CTC TAG CAT ATC C</TD><TD>Isothermal amplification of <Em>Rickettsia</Em> spp<Em>.</Em> <Em>ruvC</Em> gene fragment</TD></TR>
 </TBody>
 </Table>
 </TableWrapper>
@@ -172,10 +172,10 @@ function Materials() {
 <TR><TH>Primer name</TH><TH>Sequence (5’ → 3’)</TH><TH>Purpose</TH></TR>
 </THead>
 <TBody>
-<TR><TD>FL6 Fw <ScrollLink to={"reference-2"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[2]</ScrollLink></TD><TD>TTC AGG GTC TCA AGC GTC TTG GAC T</TD><TD>qPCR amplification of <Em>Borrelia burgdorferi</Em> <Em>sensu lato</Em> <Em>flaB</Em> gene fragment.</TD></TR>
-<TR><TD>FL7 <ScrollLink to={"reference-2"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[2]</ScrollLink></TD><TD>GCA TTT TCA ATT TTA GCA AGT GAT G</TD><TD>qPCR amplification of <Em>Borrelia burgdorferi sensu lato</Em> <Em>flaB</Em> gene fragment.</TD></TR>
-<TR><TD>RicF141 <ScrollLink to={"reference-3"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[3]</ScrollLink></TD><TD>TCG GTT CTC TTT CGG CAT TTT A</TD><TD>qPCR amplification of <Em>Rickettsia</Em> <Em>gltA</Em> gene fragment.</TD></TR>
-<TR><TD>RicR548 <ScrollLink to={"reference-3"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[3]</ScrollLink></TD><TD>GCA TAT TTA TCA CCG CTT CAT T</TD><TD>qPCR amplification of <Em>Rickettsia</Em> <Em>gltA</Em> gene fragment.</TD></TR>
+<TR><TD>FL6 Fw <ScrollLink to={"reference-2"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[2]</ScrollLink></TD><TD>TTC AGG GTC TCA AGC GTC TTG GAC T</TD><TD>qPCR amplification of <Em>Borrelia burgdorferi</Em> <Em>sensu lato</Em> <Em>flaB</Em> gene fragment</TD></TR>
+<TR><TD>FL7 <ScrollLink to={"reference-2"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[2]</ScrollLink></TD><TD>GCA TTT TCA ATT TTA GCA AGT GAT G</TD><TD>qPCR amplification of <Em>Borrelia burgdorferi sensu lato</Em> <Em>flaB</Em> gene fragment</TD></TR>
+<TR><TD>RicF141 <ScrollLink to={"reference-3"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[3]</ScrollLink></TD><TD>TCG GTT CTC TTT CGG CAT TTT A</TD><TD>qPCR amplification of <Em>Rickettsia</Em> <Em>gltA</Em> gene fragment</TD></TR>
+<TR><TD>RicR548 <ScrollLink to={"reference-3"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[3]</ScrollLink></TD><TD>GCA TAT TTA TCA CCG CTT CAT T</TD><TD>qPCR amplification of <Em>Rickettsia</Em> <Em>gltA</Em> gene fragment</TD></TR>
 <TR><TD>F-TBE 1 <ScrollLink to={"reference-4"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[4]</ScrollLink></TD><TD>GGG CGG TTC TTG TTC TCC</TD><TD>RT-qPCR amplification of the 3’ non-coding region of the TBEV genome</TD></TR>
 <TR><TD>R-TBE 1 <ScrollLink to={"reference-4"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[4]</ScrollLink></TD><TD>ACA CAT CAC CTC CTT GTC AGA CT</TD><TD>RT-qPCR amplification of the 3’ non-coding region of the TBEV genome</TD></TR>
 </TBody>

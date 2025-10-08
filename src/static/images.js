@@ -265,4 +265,5 @@ export const
     engi_petri_leksteles=`https://static.igem.wiki/teams/5780/engineering/petri-leksteles.webp`,
     engi_restreaking=`https://static.igem.wiki/teams/5780/engineering/restreaking.webp`,
     engi_testengi_=`https://static.igem.wiki/teams/5780/engineering/test.webp`,
-    engi_tigrna_constr=`https://static.igem.wiki/teams/5780/engineering/tigrna-constr.webp`;
+    engi_tigrna_constr=`https://static.igem.wiki/teams/5780/engineering/tigrna-constr.webp`,
+    cnt_tagged=`https://static.igem.wiki/teams/5780/design/cloning1.webp`;

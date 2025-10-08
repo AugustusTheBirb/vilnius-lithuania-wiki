@@ -28,7 +28,7 @@ function Hardware() {
 <LI>Drill or a soldering iron.  </LI>
 <LI>Utility knife.</LI>
 </UL>
-<P>Access to a laser cutter is optional, But it can cut acrylic faster and more precisely than a hand saw, thereby drastically reducing the fabrication time and improving part quality.</P>
+<P>Access to a laser cutter is optional, but it can cut acrylic faster and more precisely than a hand saw, thereby drastically reducing the fabrication time and improving part quality.</P>
 <H2 id="heading 3">Bill of Materials</H2>
 <TableWrapper>
 <Table>
