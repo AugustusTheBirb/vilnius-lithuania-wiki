@@ -143,6 +143,7 @@ export const
     education_d = `https://static.igem.wiki/teams/5780/bridge/4.svg`,
     education_g = `https://static.igem.wiki/teams/5780/bridge/5.svg`,
     education_e = `https://static.igem.wiki/teams/5780/bridge/6.svg`,
+    protocols = `https://static.igem.wiki/teams/5780/pdf/protocols.pdf`,
     gd_1 = `https://static.igem.wiki/teams/5780/graphicdesign/gd1.webp`,
     gd_2 = `https://static.igem.wiki/teams/5780/graphicdesign/gd2.webp`,
     gd_3 = `https://static.igem.wiki/teams/5780/graphicdesign/gd3.webp`,

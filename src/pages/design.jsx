@@ -22,14 +22,7 @@ function Design() {
   <div className="flex flex-col bg-cover bg-center bg-no-repeat w-full" style={{ background: "linear-gradient(90deg, #003049 0%, #761113 100%)"}}>
   <Hero title="Design" bg_img={header_design}/>
   <Paper showSideNav={true}>
-      <H2>Streptavidin</H2>
-
-      <H2>Anti Dig</H2>
-
-      <H2>Control line</H2>
-
-      <H2>RPA cycle</H2>
-      <H2 id="heading 0">Introduction</H2>
+<H2 id="heading 0">Introduction</H2>
 <P><Strong>Currently</Strong>, monitoring tick-borne diseases relies on methods that are <Strong>expensive</Strong>, <Strong>logistically intensive</Strong>, and <Strong>time-consuming</Strong>. The typical workflow involves collecting ticks in the wild, which is done by specially trained personnel, transporting the samples to a laboratory, homogenizing the samples, extracting DNA, and conducting PCR-based analysis. This process requires <Strong>specialized staff</Strong> with varying expertise and involves <Strong>multiple steps</Strong>, which <Strong>increases overall cost, complexity, and turnaround time</Strong> <ScrollLink to={"reference-1"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[1]</ScrollLink>. </P>
 <P>To develop a <Strong>more affordable</Strong> and <Strong>efficient</Strong> approach capable of yielding larger volumes of crucial <Strong>epidemiological data</Strong>, we propose a <Strong>Lateral flow assay (LFA) based pipeline.</Strong> Our method involves sample collection, homogenization in a tube with garnet beads, direct isothermal amplification of target DNA from the crude homogenate in a separate tube, and application of the sample to an LFA strip. This produces <Strong>a simple qualitative readout</Strong> (<Strong>Fig. 1</Strong>). By omitting DNA extraction and PCR, our tool is suitable for <Strong>field use</Strong>, eliminating the need to transport samples to a laboratory and substantially reducing the analysis cost.  </P>
 
