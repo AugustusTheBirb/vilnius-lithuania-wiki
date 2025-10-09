@@ -87,9 +87,6 @@ function Parts() {
 <TR><TD>fpTasA_CntC_TwinStrepII_His</TD><TD>fpTasA_Cnt_Ctag</TD><TD>Coding</TD><TD><Strong><Link href="https://registry.igem.org/parts/bba-25rzkj40">BBa_25RZKJ40</Link></Strong></TD><TD>New</TD></TR>
 <TR><TD>TwinStrepII_His_SUMO_taTasR</TD><TD>TwinStrepII_Sumo_TaTasR</TD><TD>Coding</TD><TD><Strong><Link href="https://registry.igem.org/parts/bba-25rqhkpw">BBa_25RQHKPW</Link></Strong></TD><TD>New</TD></TR>
 <TR><TD>TwinStrepII_His_SUMO_dtaTasR</TD><TD>TwinStrepII_Sumo_dTaTasR</TD><TD>Coding</TD><TD><Strong><Link href="https://registry.igem.org/parts/bba-25gsvlzn">BBa_25GSVLZN</Link></Strong></TD><TD>New</TD></TR>
-<TR><TD>TwinStrepII_His_SUMO_CntN_taTasR</TD><TD>Ntag_Cnt_taTasR</TD><TD>Coding</TD><TD><Strong><Link href="https://registry.igem.org/parts/bba-25y3lw66">BBa_25Y3LW66</Link></Strong></TD><TD>New</TD></TR>
-<TR><TD>TwinStrepII_His_SUMO_CntN_dtaTasR</TD><TD>Ntag_Cnt_dtaTasR</TD><TD>Coding</TD><TD><Strong><Link href="https://registry.igem.org/parts/bba-25hp80as">BBa_25HP80AS</Link></Strong></TD><TD>New</TD></TR>
-<TR><TD>TwinStrepII_His_SUMO_CntN_fpTasA</TD><TD>Ntag_Cnt_fpTasA</TD><TD>Coding</TD><TD><Strong><Link href="https://registry.igem.org/parts/bba-25ef7dsz">BBa_25EF7DSZ</Link></Strong></TD><TD>New</TD></TR>
 </TBody>
 </Table>
 </TableWrapper>

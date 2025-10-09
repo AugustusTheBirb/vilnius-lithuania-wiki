@@ -1,9 +1,10 @@
-import React, { useState, useCallback, useMemo } from 'react';
+import React, { useState, useCallback, useMemo, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const Carousel = ({ images, className}) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [direction, setDirection] = useState(1);
+  const [containerHeight, setContainerHeight] = useState(null);
 
   const paginate = useCallback((newDirection) => {
     setDirection(newDirection);
@@ -19,6 +20,19 @@ const Carousel = ({ images, className}) => {
     setDirection(index > currentIndex ? 1 : -1);
     setCurrentIndex(index);
   }, [currentIndex]);
+
+  // Preload adjacent images for smooth transitions
+  useEffect(() => {
+    const nextIndex = (currentIndex + 1) % images.length;
+    const prevIndex = (currentIndex - 1 + images.length) % images.length;
+
+    [images[nextIndex], images[prevIndex]].forEach(src => {
+      if (src) {
+        const img = new Image();
+        img.src = src;
+      }
+    });
+  }, [currentIndex, images]);
 
   const indicators = useMemo(() =>
     images?.map((_, i) => (
@@ -36,7 +50,10 @@ const Carousel = ({ images, className}) => {
 
   return (
     <div className={`overflow-visible relative p-4 pb-9 my-6 rounded-2xl shadow-lg bg-gray-100 ${className}`}>
-      <div className="overflow-hidden rounded-xl px-4 relative flex justify-center items-center w-full">
+      <div
+        className="overflow-hidden rounded-xl px-4 relative flex justify-center items-center w-full"
+        style={{ minHeight: containerHeight || 'auto' }}
+      >
         <AnimatePresence mode="wait" custom={direction}>
           <motion.img
             key={currentIndex}
@@ -49,6 +66,11 @@ const Carousel = ({ images, className}) => {
             exit={{ opacity: 0, x: direction * -100 }}
             transition={{ duration: 0.3 }}
             loading="lazy"
+            onLoad={(e) => {
+              if (!containerHeight || e.target.height > containerHeight) {
+                setContainerHeight(e.target.height);
+              }
+            }}
           />
         </AnimatePresence>
       </div>
