@@ -34,8 +34,10 @@ pages:
     - npm:install
   script:
     - ./node_modules/.bin/gatsby build --prefix-paths
+    - find public -name "*.map" -delete
   artifacts:
     paths:
       - public
+    expire_in: 10 mins
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
