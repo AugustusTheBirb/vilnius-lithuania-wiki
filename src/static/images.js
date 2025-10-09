@@ -45,7 +45,7 @@ export const
     team_17 = `https://static.igem.wiki/teams/5780/team/cropped-igem-profiliai-17.webp`,
     team_18 = `https://static.igem.wiki/teams/5780/team/cropped-igem-profiliai-18.webp`,
     team_19 = `https://static.igem.wiki/teams/5780/team/cropped-igem-profiliai-19.webp`,
-    design_3 = `https://static.igem.wiki/teams/5780/results/tigr-full.avif`,
+    design_3 = `https://static.igem.wiki/teams/5780/results/tigr-full-fixed.webp`,
     low_freq_background = `https://static.igem.wiki/teams/5780/backgrounds/imag.webp`,
     design_rpa_final = `https://static.igem.wiki/teams/5780/backgrounds/rpa-anim.svg`,
     high_freq_background = `https://static.igem.wiki/teams/5780/backgrounds/background-grid-stroke.svg`,
