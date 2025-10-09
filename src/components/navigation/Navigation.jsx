@@ -23,7 +23,7 @@ function Navigation() {
 
     return (
         <>
-            {width < 1000 || width > 1920 ? <NavigationMobile />: <NavigationDesktop />}
+            {width < 1000 || width > 4100 ? <NavigationMobile />: <NavigationDesktop />}
         </>
     )
 }

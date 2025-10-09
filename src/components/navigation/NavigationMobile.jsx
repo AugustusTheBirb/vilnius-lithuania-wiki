@@ -31,7 +31,7 @@ function NavigationMobile() {
     return (
         <>
         <nav id="top" className="relative w-full h-20">
-            <div className="p-10 pt-5 w-full flex justify-between z-60">
+            <div className=" bg-igem-dblue p-10 pt-5 w-full flex justify-between z-[60]">
                 <img
                 src={ixpose}
                 alt="ixpose logo"

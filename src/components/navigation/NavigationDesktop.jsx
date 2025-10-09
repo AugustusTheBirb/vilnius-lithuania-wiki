@@ -79,7 +79,7 @@ function NavigationDesktop() {
                 <svg
                   preserveAspectRatio="xMidYMid slice"
                   viewBox="0 0 1920 1080"
-                  className={` ${activeDropdown === index ? "z-40" : "z-30"} ${width < 1700 ? width < 1300 ? "h-140" : "h-155" : "h-170"} absolute top-0 left-0 w-full object-cover`}
+                  className={` ${activeDropdown === index ? "z-40" : "z-30"} ${width < 3700 ? width < 3100 ? width < 2550 ? width < 2100 ? width < 1700 ? width < 1300 ? "h-140" : "h-155" : "h-170" : "h-200" : "h-250" : "h-300" : "h-350"} absolute top-0 left-0 w-full object-cover`}
                 >
                   <path
                     id="curve"
@@ -165,7 +165,7 @@ function NavigationDesktop() {
       <img
         src={header_1_wave_alt}
         alt="wave1"
-        className={` ${width < 1700 ? width < 1300 ? "h-140" : "h-155" : "h-170"} absolute top-0 left-0  w-full object-cover z-20`}
+        className={` ${width < 3700 ? width < 3100 ? width < 2550 ? width < 2100 ? width < 1700 ? width < 1300 ? "h-140" : "h-155" : "h-170" : "h-200" : "h-250" : "h-300" : "h-350"} absolute top-0 left-0  w-full object-cover z-20`}
       />
 
       <ScrollLink

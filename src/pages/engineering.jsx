@@ -8,6 +8,8 @@ import {Link as ScrollLink} from 'react-scroll'
 import { H2, H3, H4, P, Strong, Em, Link, UL, OL, LI, TableWrapper, Table, THead, TBody, TR, TH, TD, Figure } from "../components/restyledHTML";
 import { engi_build, engi_build_test, engi_design, engi_learn, engi_test, engi_design_build,
   cnt_tagged, engi_clean_conn_fluor_full, engi_clean_conn_tas_full, engi_cycle_persidengimas, engi_petri_leksteles, engi_restreaking, header_engineering } from "../static/images";
+import { useEffect } from 'react';
+import { useLocation } from '@reach/router';
 
 const cycleImages = {
   build: engi_build,
@@ -34,6 +36,18 @@ function CyclePart({ cycle, children, ...props }) {
 }
 
 function Engineering() {
+    const location = useLocation();
+
+  useEffect(() => {
+    if (location.hash) {
+      const id = location.hash.substring(1);
+      const element = document.getElementById(id);
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+  }, [location]);
+
   return(
   <>
   <Navigation />
@@ -80,7 +94,7 @@ function Engineering() {
         </UL>
         <P>The <Em>flaB</Em> locus was chosen because it is widely used as a molecular marker and as a target for qPCR primer design in <Em>Borrelia</Em> studies, making it a promising candidate for improved RPA performance <ScrollLink to={"reference-2"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[2]</ScrollLink>.</P>
         <CyclePart cycle="build_test"><H4>Build and test</H4></CyclePart>
-        <P>Nine primer pairs were synthesized and experimentally tested using templates from four <Em>Borrelia</Em> species commonly found in Europe:</P>
+        <P>Nine primer pairs were synthesized and experimentally tested using synthetic templates from four <Em>Borrelia</Em> species commonly found in Europe (see <Link href="/safety" >Safety</Link>):</P>
         <UL>
         <LI><Em>Borrelia bavariensis</Em></LI>
         <LI><Em>Borrelia garinii</Em></LI>
@@ -93,7 +107,7 @@ function Engineering() {
         <H3 id="subheading 2">3rd iteration</H3>
            <CyclePart cycle="design"><H4>Design</H4></CyclePart>
 
-        <P>Following IHP consultations with experts, <Em>Rickettsia</Em> pathogens were selected instead of <Em>Borrelia</Em>, as their prevalence and diversity remain insufficiently studied in Lithuania. Experts also emphasized that <Strong>species-level</Strong> differentiation would provide significant additional value for epidemiological monitoring. Consequently, the objective shifted f<Strong>rom universal detection to species differentiation</Strong>, focusing on identifying variable target sites with up to 70% sequence conservation between species. Four <Em>Rickettsia</Em> species commonly found in Lithuania were selected: <Em>R. slovaca</Em>, <Em>R. japonica</Em>, <Em>R. helvetica</Em>, and <Em>R. monacensis</Em></P>
+        <P>Following <Link href="/human-practices">IHP consultations</Link> with enthomologists and infectologists, <Em>Rickettsia</Em> pathogens were selected instead of <Em>Borrelia</Em>, as their prevalence and diversity remain insufficiently studied in Lithuania. Experts also emphasized that <Strong>species-level</Strong> differentiation would provide significant additional value for epidemiological monitoring. Consequently, the objective shifted f<Strong>rom universal detection to species differentiation</Strong>, focusing on identifying variable target sites with up to 70% sequence conservation between species. Four <Em>Rickettsia</Em> species commonly found in Lithuania were selected: <Em>R. slovaca</Em>, <Em>R. japonica</Em>, <Em>R. helvetica</Em>, and <Em>R. monacensis</Em></P>
         <P>Three genetic loci were chosen based on primer conservancy and species-specific target differences: </P>
         <UL>
         <LI><Strong>NADH dehydrogenase subunit G gene (<Em>nuoG</Em>)</Strong>: Two primer pairs targeting a single, slightly variable target sequence among the four species.  </LI>
@@ -114,7 +128,7 @@ function Engineering() {
            <CyclePart cycle="learn"><H4>Learn</H4></CyclePart>
         <P>This iteration demonstrated that <Strong>reagent stability</Strong> is crucial for consistent RPA performance. The results suggested that the commercial RPA kit reagents likely lost activity after repeated use, which could explain previous variability in amplification results.</P>
         <P>Although <Strong>betaine</Strong> is reported to enhance DNA amplification, it did not appear to improve RPA efficiency with tick gDNA under our experimental conditions.</P>
-        <H2 id="heading 1">Protein Production  </H2>
+        <H2 id="heading 1">Protein Production (TwinStrepII_Sumo_TaTasR)</H2>
         <H3 id="subheading 4">1st iteration</H3>
            <CyclePart cycle="design"><H4>Design</H4></CyclePart>
         <P>Given that lateral flow assay (LFA) test lines are coated with streptavidin, we initially sought to evaluate <Strong>whether TaTasR ribonucleoprotein (RNP) complexes bearing a TwinStrepII_His purification tag could be used directly for signal generation</Strong>. The TwinStrepII peptide exhibits affinity for streptavidin, and therefore, if sufficient binding to the test line could be achieved, this approach would considerably simplify the assay workflow by eliminating the need for additional biotinylation of the protein.</P>
@@ -152,7 +166,7 @@ function Engineering() {
         <P>Although the purified TaTasR apoprotein preparation contained a considerable level of contaminating proteins, <Em>in vitro</Em> reconstitution of the RNP complex with synthetic TIGRNA1 resulted in detectable DNA cleavage activity. This confirmed the DNA-binding competence of the <Em>in vitro</Em>-assembled RNP. Consequently, this reconstitution strategy was selected for testing of our LFA design.</P>
         <CyclePart cycle="build"><H4>Build </H4></CyclePart>
         <P>TaTasR RNP complexes were reconstituted <Em>in vitro</Em> by incubating the purified apoprotein with synthetic TIGRNA1, followed by exposure to a fluorescein amidite (FAM)-labeled double-stranded DNA substrate containing a protospacer sequence complementary to TIGRNA1. The incubation was carried out at room temperature for 30 minutes to allow RNP formation and target binding.</P>
-        <H2 id="heading 2">LFA</H2>
+        <H2 id="heading 2">LFA (TwinStrepII Tag)</H2>
         <H3 id="subheading 9">1st iteration</H3>
         <P>The first five iterations of the <Strong><Em>Protein Production</Em></Strong> engineering cycle enabled the successful generation of an active TaTasR RNP complex capable of binding its target DNA. This functional RNP served as the foundation for testing in the <Strong><Em>Test</Em></Strong> phase of the first iteration of the <Strong><Em>Lateral Flow Assay</Em></Strong> engineering cycle, thereby exemplifying our envisioned modular workflow in which successive engineering cycles build upon and inform one another.</P>
            <CyclePart cycle="test"><H4>Test</H4></CyclePart>
@@ -163,7 +177,7 @@ function Engineering() {
         <H3 id="subheading 10">1st iteration</H3>
         <CyclePart cycle="design"><H4>Design</H4></CyclePart>
         <P>For the biotinylation workflow, we employed <Strong>connectase</Strong>, an archaeal protein ligase that recognizes specific amino acid motifs located at either the N- or C-terminus of a protein and covalently links them to complementary recognition sequences on another peptide or protein. By utilizing <Strong>biotinylated peptides</Strong> containing connectase-recognized motifs, efficient and highly specific enzymatic biotinylation of target proteins can be achieved.  </P>
-        <P>Moreover, <Strong>fluorophore-conjugated peptides</Strong> can be used in conjunction with connectase to generate fluorescently labeled Tas proteins. This approach enables direct visualization and quantitative assessment of protein expression levels in crude lysates, as connectase remains active under complex buffer conditions. Fluorescent labeling also provides opportunities for future <Strong>single-molecule or ensemble fluorescence microscopy experiments</Strong> aimed at investigating Tas protein-DNA binding dynamics. All these applications rely on the presence of a <Strong>connectase recognition tag</Strong> (Cnt tag) engineered into the target protein.  </P>
+        <P>Moreover, <Strong>fluorophore-conjugated peptides</Strong> can be used in conjunction with connectase to generate fluorescently labeled Tas proteins. This approach enables direct visualization and quantitative assessment of protein expression levels in crude lysates, as connectase remains active under complex buffer conditions. Fluorescent labeling also provides opportunities for future <Strong>single-molecule or ensemble fluorescence microscopy experiments</Strong> aimed at investigating Tas protein-DNA binding dynamics, providing insights into TIGR-Tas biology. All these applications rely on the presence of a <Strong>connectase recognition tag</Strong> (Cnt tag) engineered into the target protein.  </P>
         <P>Although connectase tags can be introduced at both protein termini, we selected a C-terminal connectase tag (Cnt_Ctag) for the following reasons:  </P>
         <OL>
             <LI>
@@ -177,12 +191,13 @@ function Engineering() {
             </LI>
         </OL>
 
-        <div className="w-full [&_img]:w-full [&_img]:max-w-full [&_img]:max-h-none [&_img]:h-auto">
+        <div id="fig-1" className="w-full [&_img]:w-full [&_img]:max-w-full [&_img]:max-h-none [&_img]:h-auto">
         <Figure
             src={engi_clean_conn_fluor_full}
             alt=""
+            
             figNumber={1}
-            caption="<strong>A</strong> Enzymatic biotinylation workflow utilizing His-tagged connectase to facilitate post-reaction purification. BcPAP (proline aminopeptidase) is employed to degrade the peptide fragment released upon cleavage of the C-terminal connectase tag (Cnt_Ctag), thereby preventing religation and driving the reaction toward completion; <strong>B</strong> Fluorescent labeling of specific proteins directly in crude lysates, enabling background-free visualization and quantification of protein expression; <strong>C</strong> Proposed experimental setup for investigating Tas protein–DNA binding dynamics using fluorescence microscopy, where connectase-labeled Tas proteins interact with immobilized, fluorescently labeled DNA targets"
+            caption="<strong>A</strong> Enzymatic biotinylation workflow utilizing His-tagged connectase to facilitate post-reaction purification. BcPAP (proline aminopeptidase) is employed to degrade the peptide fragment released upon cleavage of the C-terminal connectase tag (Cnt_Ctag), thereby preventing religation and driving the reaction toward completion; <strong>B</strong> Fluorescent labeling of specific proteins directly in crude lysates, enabling background-free visualization and quantification of protein expression; <strong>C</strong> Proposed experimental setup for investigating Tas protein–DNA binding dynamics, where connectase-labeled Tas proteins interact with immobilized, fluorescently labeled DNA targets and the colocalization time of the two fluorescent signal is measured using fluorescence microscopy"
         />
         </div>
 
@@ -351,7 +366,7 @@ function Engineering() {
 </TableWrapper>
         <CyclePart cycle="learn"><H4>Learn</H4></CyclePart>
         <P>Although replacing the Lvl1 cloning vector markedly simplified the screening process, the overall assembly remained unsuccessful. The likely cause was the <Strong>increased assembly complexity</Strong>, as the reaction involved six inserts of <Strong>highly variable sizes</Strong>, reducing ligation efficiency. While the assembly strategy could potentially be optimized further. For instance, adjusting insert-to-vector molar ratios or <Strong>performing stepwise sub-assemblies</Strong> prior to final assembly-time constraints prevented additional optimization. Consequently, the final constructs (<Link href="https://registry.igem.org/parts/bba-25676yxe"><Strong>BBa_25676YXE</Strong></Link>, <Link href="https://registry.igem.org/parts/bba-25676yxehttps://registry.igem.org/parts/bba-25k1l1r0"><Strong>BBa_25676YXE</Strong><Strong>BBa_25K1L1R0</Strong></Link>, and <Link href="https://registry.igem.org/parts/bba-25676yxehttps://registry.igem.org/parts/bba-25k1l1r0https://registry.igem.org/parts/bba-25rzkj40"><Strong>BBa_25676YXE</Strong><Strong>BBa_25K1L1R0</Strong><Strong>BBa_25RZKJ40</Strong></Link>) were <Strong>ordered from Twist Bioscience</Strong>, pre-cloned into a <Strong>pET blank (Kan)</Strong> expression vector.</P>
-        <H2 id="heading 4">Protein Production</H2>
+        <H2 id="heading 4">Protein Production (TaTasR_Cnt_Ctag)</H2>
         <H3 id="subheading 13">6th iteration</H3>
         <P>Having obtained the expression vectors for <Strong>Cnt_Ctag-tagged Tas proteins</Strong>, we proceeded to evaluate their performance in subsequent iterations of the <Strong><Em>Protein Production</Em></Strong> <Strong>engineering cycle</Strong>, marking another transition between interconnected engineering cycles as outlined in our design framework.</P>
         <CyclePart cycle="test"><H4>Test</H4></CyclePart>
@@ -367,9 +382,9 @@ function Engineering() {
         <P>Expression in <Em>E. coli</Em> <Strong>HMS174</Strong> yielded no detectable protein, whereas expression in <Strong>KRX</Strong> produced an untruncated form of TaTasR_Cnt_Ctag, albeit at insufficient yield for downstream applications. The predicted open reading frame (ORF) associated with the internal RBS was <Strong>30 base pairs in length</Strong> and <Strong>out of frame</Strong> with the main <Strong>TaTasR_Cnt_Ctag</Strong> ORF, suggesting that the observed truncation was unlikely to result from alternative translation initiation. These results instead support <Strong>proteolytic degradation</Strong> as the most probable cause of protein fragmentation.</P>
         <H3 id="subheading 15">8th iteration</H3>
         <CyclePart cycle="design"><H4>Design</H4></CyclePart>
-        <P>As suitable expression conditions that ensured high yield and full-length synthesis of <Strong>TaTasR_Cnt_Ctag</Strong> could not be established, we proceeded with the purification of the available protein using <Strong>Strep-tag affinity chromatography</Strong>. Any truncated variants of the protein were expected to be removed in a subsequent <Strong>size-exclusion chromatography (SEC)</Strong> step.                                                                            </P>
+        <P>As suitable expression conditions that ensured high yield and full-length synthesis of <Strong>TaTasR_Cnt_Ctag</Strong> could not be established, we proceeded with the purification of the available protein using <Strong>Strep-tag affinity chromatography</Strong>. Any truncated variants of the protein were expected to be removed in a subsequent <Strong>size-exclusion chromatography (SEC)</Strong> step.</P>
         <CyclePart cycle="build"><H4>Build</H4></CyclePart>
-        <P><Strong>TaTasR_Cnt_Ctag</Strong> was purified via <Strong>streptavidin affinity chromatography</Strong>, achieving a final purity of approximately <Strong>95%</Strong>, as determined by densitometric analysis of SDS-PAGE gels. Notably, only the full-length form of the protein was recovered following purification, indicating that truncated variants were effectively eliminated.</P>
+        <P><Strong>TaTasR_Cnt_Ctag</Strong> was purified via <Strong>streptavidin affinity chromatography</Strong>, achieving a final purity of approximately <Strong>95%</Strong>, as determined by densitometric analysis of SDS-PAGE gels. Notably, only the full-length form of the protein was recovered following affinity chromatography purification without needing SEC, indicating that truncated variants were effectively eliminated.</P>
         <CyclePart cycle="test"><H4>Test</H4></CyclePart>
         <P>Functional activity of purified <Strong>TaTasR_Cnt_Ctag</Strong> was assessed by <Strong>in vitro reconstitution</Strong> with synthetic <Strong>TIGRNA</Strong> followed by target DNA cleavage assays. In addition, the <Strong>thermostability</Strong> of the protein was systematically examined to evaluate its <Strong>structural integrity</Strong> and <Strong>functional stability</Strong> under elevated temperature conditions.</P>
         <CyclePart cycle="learn"><H4>Learn</H4></CyclePart>
@@ -386,10 +401,10 @@ function Engineering() {
         <CyclePart cycle="design"><H4>Design</H4></CyclePart>
         <P>Faint bands observed in the SDS-PAGE analysis of the initial biotinylation reaction indicated <Strong>suboptimal modification efficiency</Strong>. To address this, the experimental design was revised by increasing the concentrations of <Strong>Connectase</Strong> and <Strong>BcPAP</Strong> by 100-fold, with the objective of enhancing the rate and completeness of <Strong>TaTasR biotinylation</Strong>.</P>
         <CyclePart cycle="build_test"><H4>Build and Test</H4></CyclePart>
-        <P>The revised biotinylation reaction, incorporating a 100-fold increase in <Strong>Connectase</Strong> and <Strong>BcPAP</Strong>, was evaluated and demonstrated <Strong>near-complete biotinylation of TaTasR</Strong> within 2 hours. A <Strong>1 mL preparative-scale reaction</Strong> was subsequently performed, and the reaction mixture was purified using <Strong>nickel-affinity chromatography (Ni-MAC)</Strong>. As expected, the biotinylated protein did <Strong>not bind to the Ni column</Strong>, allowing collection of the <Strong>flow-through</Strong> containing <Strong>TaTasR_biotin</Strong> for downstream applications.</P>
+        <P>The revised biotinylation reaction, incorporating a 100-fold increase in <Strong>Connectase</Strong> and <Strong>BcPAP</Strong>, was evaluated and demonstrated <Strong>near-complete biotinylation of TaTasR</Strong> within 2 hours. A <Strong>1 mL preparative-scale reaction</Strong> was subsequently performed, and the reaction mixture was cleaned from 6xHis-tag bearing connectase, BcPAP and TwinStrepII_His tag bearing unreacted TaTasR_Cnt_Ctag using <Strong>nickel-affinity chromatography (Ni-MAC)</Strong>. As expected, the biotinylated protein did <Strong>not bind to the Ni column</Strong>, allowing collection of the <Strong>flow-through</Strong> containing <Strong>TaTasR_biotin</Strong> for downstream applications.</P>
         <CyclePart cycle="learn"><H4>Learn</H4></CyclePart>
         <P>Increasing the enzyme concentrations by 100-fold significantly <Strong>enhanced the efficiency of the biotinylation reaction</Strong>, yielding fully modified <Strong>TaTasR_biotin</Strong> suitable for use in subsequent <Strong>lateral flow assay (LFA) experiments</Strong>. This adjustment demonstrates the critical role of enzyme-to-substrate ratios in achieving complete and reproducible protein biotinylation.</P>
-        <H2 id="heading 5">LFA</H2>
+        <H2 id="heading 5">LFA (Biotin)</H2>
         <H3 id="subheading 32">2nd iteration</H3>
         <P>Following extensive optimization of <Strong>TaTasR protein production and biotinylation</Strong>, one of the primary objectives of this project, obtaining <Strong>biotinylated TaTasR</Strong>, was successfully achieved. With all necessary components prepared, the final step was to evaluate the <Strong>lateral flow assay (LFA)</Strong> performance using the <Strong>biotinylated protein</Strong> in combination with <Strong>TIGRNA-guided target sequences</Strong>.</P>
         <CyclePart cycle="test"><H4>Test</H4></CyclePart>

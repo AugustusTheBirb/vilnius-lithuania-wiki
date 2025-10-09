@@ -34,7 +34,7 @@ function Design() {
 <P>The general methodology was based on a <Strong>comparative genomics approach</Strong>, starting with the alignment of whole-genome sequences from both genera. The subsequent  analysis was divided into two distinct strategies, each targeting specific diagnostic goals:</P>
 <OL>
 <LI><Strong>Broad-Range Detection (<Em>Borrelia</Em>):</Strong> For <Em>Borrelia</Em>, the aim was to develop a broad-range assay that requires the identification of an 18-nucleotide target site that is 100% conserved across all analyzed species.  </LI>
-<LI><Strong>Species Differentiation (<Em>Rickettsia</Em>):</Strong> For Rickettsia, the objective was to differentiate species, focusing on identifying variable target sites with a maximum of 70% conservation between species.</LI>
+<LI><Strong>Species Differentiation (<Em>Rickettsia</Em>):</Strong> For Rickettsia, the objective was to differentiate species, focusing on identifying variable target sites with a maximum of 70% conservation, a threshold deemed to be sufficient based on literature analysis <ScrollLink to={"reference-11"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[11]</ScrollLink> <ScrollLink to={"reference-12"} smooth={true} duration={500} offset={-20} className="cursor-pointer text-blue-500 hover:underline">[12]</ScrollLink>.</LI>
 </OL>
 <P>After suitable target sites were identified in each workflow, primers for Recombinase Polymerase Amplification <Strong>(RPA)</Strong> were designed to flank the selected regions.</P>
 <H2 id="heading 2">Recombinase Polymerase Amplification</H2>
@@ -111,6 +111,10 @@ function Design() {
 <LI id="reference-8">A. C. Fuchs, “Enzymatic protein fusions with 100% product yield,” Feb. 27, 2025. doi: 10.7554/eLife.102765.2.</LI>
 <LI id="reference-9">W. Liu, H.-X. Liu, L. Zhang, X.-X. Hou, K.-L. Wan, and Q. Hao, “A Novel Isothermal Assay of Borrelia burgdorferi by Recombinase Polymerase Amplification with Lateral Flow Detection,” IJMS, vol. 17, no. 8, p. 1250, Aug. 2016, doi: 10.3390/ijms17081250.</LI>
 <LI id="reference-10">“HybriDetect 2T - Universal Lateral Flow Assay Kit Instruction Manual”, Milenia Biotec GmbH, Giessen, Germany, 2023. <Link href=". Available: https://www.milenia-biotec.comhttps://www.milenia-biotec.com">Online</Link></LI>
+<LI id="reference-11"> Auch, A. F., Von Jan, M., Klenk, H., & Göker, M. (2010). Digital DNA-DNA hybridization for microbial species delineation by means of genome-to-genome sequence comparison. Standards in Genomic Sciences, 2(1), 117–134. https://doi.org/10.4056/sigs.531120 </LI>
+
+<LI id="reference-12">Hackmann, T. (2025). Setting new boundaries of 16S rRNA gene identity for prokaryotic taxonomy. bioRxiv (Cold Spring Harbor Laboratory). https://doi.org/10.1101/2025.02.04.636517</LI>
+
 </OL>
 
   </Paper>

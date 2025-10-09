@@ -690,8 +690,8 @@ The requirements specification serves as the foundation for successful project e
     <OL>
     <LI id="reference-1">W. B. I. L. U. Clara L Kielkopf, "Bradford Assay for Determining Protein Concentration," <Em>Cold Spring Harb Protocols,</Em> vol. 2020, no. 4, 2020.  </LI>
     <LI id="reference-2">D. C. Moreira, "RGBradford: Protein Quantitation with a Smartphone Camera," <Em>Journal of Visualized Experiments,</Em> vol. 199, 2023.  </LI>
-    <LI id="reference-3">J. M. Delfino, "ImageJ ReadPlate 3.0," 2020. <Link href=". Available: https://imagej.net/ij/plugins/readplate/index.htmlhttps://imagej.net/ij/plugins/readplate/index.html"> https://imagej.net/ij/plugins/readplate/index.html</Link>. </LI>
-    <LI id="reference-4">A. R. Augustė Tumaitė, "RGBraford - application for protein quanititation," 2025. <Link href=". Available: https://gitlab.igem.org/2025/software-tools/vilnius-lithuaniahttps://gitlab.igem.org/2025/software-tools/vilnius-lithuania">https://gitlab.igem.org/2025/software-tools/vilnius-lithuania</Link>. </LI>
+    <LI id="reference-3">J. M. Delfino, "ImageJ ReadPlate 3.0," 2020. <Link href="https://imagej.net/ij/plugins/readplate/index.html"> https://imagej.net/ij/plugins/readplate/index.html</Link>. </LI>
+    <LI id="reference-4">A. R. Augustė Tumaitė, "RGBraford - application for protein quanititation," 2025. <Link href="https://gitlab.igem.org/2025/software-tools/vilnius-lithuania">https://gitlab.igem.org/2025/software-tools/vilnius-lithuania</Link>. </LI>
     </OL>
 
 

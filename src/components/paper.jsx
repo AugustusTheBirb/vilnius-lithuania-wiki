@@ -5,11 +5,12 @@ import { white_wave } from "../static/images";
 const Paper = React.memo(function Paper({ children, showSideNav=true}) {
     return (
         <div
-        style={{
-          backgroundImage: `url(${high_freq_background})`,
-          backgroundRepeat: 'repeat-y',
-          backgroundSize: '100% auto'
-        }} className="relative z-10 grid grid-cols-16 w-full justify-center bg-igem-white">
+        // style={{
+        //   backgroundImage: `url(${high_freq_background})`,
+        //   backgroundRepeat: 'repeat-y',
+        //   backgroundSize: '100% auto'
+        // }} 
+        className="relative z-10 grid grid-cols-16 w-full justify-center bg-igem-white">
           <div className="w-full absolute top-0 col-span-full h-40 -translate-y-2 bg-gradient-to-b from-white to-transparent"></div>
 
           {showSideNav && <SideNav />}
