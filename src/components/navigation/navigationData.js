@@ -39,7 +39,8 @@ export const navigationData = [
     category: "Team",
     items: [
       { label: "Team", route: "/team" },
-      { label: "Attributions", route: "/attributions" }
+      { label: "Attributions", route: "/attributions" },
+      { label: "Awards", route: "/awards" }
     ]
   }
 ]
