@@ -26,7 +26,7 @@ const codeStyles = {
 const NotFoundPage = () => {
   return (
     <main style={pageStyles}>
-       <h1>404 :3</h1>
+       <h1>404</h1>
     </main>
   )
 }
